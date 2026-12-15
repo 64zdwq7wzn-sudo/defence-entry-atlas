@@ -1,0 +1,16 @@
+{
+  "name": "defence-entry-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free eligibility and recruitment guide for Indian Army, Navy and Air Force entries, checked against the official notices.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "node tests/run.js && node tests/run_army.js && node tests/run_afcat.js && node tests/run_insights.js && node tests/run_soldier.js && node tests/run_next.js",
+    "test:ui": "python3 tests/ui_story.py && python3 tests/ui_soldier.py && python3 tests/ui_hero.py && python3 tests/ui_feedback.py && python3 tests/ui_time.py && python3 tests/ui_a11y.py && python3 tests/browsertest.py && python3 tests/audit.py",
+    "screens": "python3 tools/screens_views.py"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0"
+  }
+}
