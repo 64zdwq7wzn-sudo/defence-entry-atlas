@@ -1,0 +1,575 @@
+{
+  "note": "Indian Army direct officer entries (no UPSC written exam). Values read from the Army's notices on joinindianarmy.nic.in; every number below was checked on the page image of the notice. Latest notified course is used for the eligibility check.",
+  "entries": [
+    {
+      "id": "TES",
+      "name": "10+2 Technical Entry Scheme",
+      "short": "TES",
+      "tagline": "Straight after Class 12 with PCM: four years of engineering training, then a permanent commission.",
+      "level": "12th",
+      "sexes": [
+        "male"
+      ],
+      "commission": "Permanent",
+      "academy": "Cadet Training Wings (CME Pune / MCTE Mhow / MCEME Secunderabad), then IMA Dehradun",
+      "training": "4 years (3 + 1), engineering degree awarded",
+      "shortlist": "JEE Main Common Rank List cut-off",
+      "cadence": "Twice a year: May–June and October–November (2026 pattern)",
+      "latest": {
+        "course": "TES-57",
+        "starts": "Jul 2027",
+        "window": [
+          "2026-10-14",
+          "2026-11-12"
+        ],
+        "dob_from": "2008-01-01",
+        "dob_to": "2011-01-01",
+        "seats": {
+          "male": 90,
+          "total": 90
+        },
+        "edu": {
+          "min": "tes",
+          "pcm_pct": 60,
+          "jee": "JEE Main 2026"
+        },
+        "cite": "TES-57 notice, Highlights p.15; para 2.2–2.3, 3",
+        "file": "NOTIFICATION_OF_TES-57.pdf",
+        "quirk": "The notice's own title line says 'commencing from Jul 2026'; its highlights, age limit and course name say Jul 2027, which is used here."
+      },
+      "courses": [
+        {
+          "course": "TES-56",
+          "starts": "Jan 2027",
+          "window": [
+            "2026-05-13",
+            "2026-06-12"
+          ],
+          "seats": 90,
+          "dob": [
+            "2007-07-01",
+            "2010-07-01"
+          ]
+        },
+        {
+          "course": "TES-57",
+          "starts": "Jul 2027",
+          "window": [
+            "2026-10-14",
+            "2026-11-12"
+          ],
+          "seats": 90,
+          "dob": [
+            "2008-01-01",
+            "2011-01-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TGC",
+      "name": "Technical Graduate Course",
+      "short": "TGC",
+      "tagline": "For engineering graduates: one year at IMA, then a permanent commission.",
+      "level": "degree",
+      "sexes": [
+        "male"
+      ],
+      "commission": "Permanent",
+      "academy": "Indian Military Academy, Dehradun",
+      "training": "About 12 months",
+      "shortlist": "Cut-off percentage of engineering marks, set per stream",
+      "cadence": "Twice a year: May–June and September–October (2026 pattern)",
+      "latest": {
+        "course": "TGC-145",
+        "starts": "Jul 2027",
+        "window": [
+          "2026-09-30",
+          "2026-10-29"
+        ],
+        "dob_from": "2000-07-01",
+        "dob_to": "2007-06-30",
+        "seats": {
+          "male": 30,
+          "total": 30
+        },
+        "streams": {
+          "Civil": 8,
+          "Computer": 6,
+          "Electrical": 2,
+          "Electronics": 6,
+          "Mechanical": 6,
+          "Misc (e.g. plastic technology)": 2
+        },
+        "edu": {
+          "min": "eng",
+          "final_year": true,
+          "proof_by": "2027-07-01",
+          "branches": [
+            "civil",
+            "computer",
+            "electrical",
+            "electronics",
+            "mechanical",
+            "other"
+          ]
+        },
+        "cite": "TGC-145 notice, para 1, 2.2, 2.3, 3 (pp.22–30)",
+        "file": "NOTIFICATION_OF_TGC-145.pdf"
+      },
+      "courses": [
+        {
+          "course": "TGC-144",
+          "starts": "Jan 2027",
+          "window": [
+            "2026-05-13",
+            "2026-06-11"
+          ],
+          "seats": 30,
+          "dob": [
+            "2000-01-01",
+            "2007-01-01"
+          ]
+        },
+        {
+          "course": "TGC-145",
+          "starts": "Jul 2027",
+          "window": [
+            "2026-09-30",
+            "2026-10-29"
+          ],
+          "seats": 30,
+          "dob": [
+            "2000-07-01",
+            "2007-06-30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SSCT-M",
+      "name": "Short Service Commission (Technical) – Men",
+      "short": "SSC Tech (men)",
+      "tagline": "The biggest direct entry: 350 seats for engineers, 49 weeks at OTA Gaya.",
+      "level": "degree",
+      "sexes": [
+        "male"
+      ],
+      "commission": "Short Service (10 years, extendable to 14; permanent commission option after 10)",
+      "academy": "Officers Training Academy, Gaya",
+      "training": "49 weeks",
+      "shortlist": "Cut-off percentage of engineering marks, set per stream",
+      "cadence": "Twice a year: January–February and July–August (2026 pattern)",
+      "latest": {
+        "course": "SSC(T)-68",
+        "starts": "Apr 2027",
+        "window": [
+          "2026-07-09",
+          "2026-08-07"
+        ],
+        "dob_from": "2000-04-01",
+        "dob_to": "2007-03-31",
+        "seats": {
+          "male": 350,
+          "total": 350
+        },
+        "streams": {
+          "Civil": 75,
+          "Computer": 60,
+          "Electrical": 33,
+          "Electronics": 64,
+          "Mechanical": 101,
+          "Misc (e.g. plastic technology)": 17
+        },
+        "edu": {
+          "min": "eng",
+          "final_year": true,
+          "proof_by": "2027-04-01",
+          "branches": [
+            "civil",
+            "computer",
+            "electrical",
+            "electronics",
+            "mechanical",
+            "other"
+          ]
+        },
+        "cite": "SSC(T)-68 Men notice, Highlights p.20; para 2.2–2.3, 3",
+        "file": "Combined_Notificatin_SSC_T_-68.pdf"
+      },
+      "courses": [
+        {
+          "course": "SSC(T)-67",
+          "starts": "Oct 2026",
+          "window": [
+            "2026-01-07",
+            "2026-02-05"
+          ],
+          "seats": 350,
+          "dob": [
+            "1999-10-01",
+            "2006-09-30"
+          ],
+          "quirk": "Notice prints the end date as '31 Sep 2006', a date that does not exist; read here as 30 Sep 2006, as in the women's notice."
+        },
+        {
+          "course": "SSC(T)-68",
+          "starts": "Apr 2027",
+          "window": [
+            "2026-07-09",
+            "2026-08-07"
+          ],
+          "seats": 350,
+          "dob": [
+            "2000-04-01",
+            "2007-03-31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SSCT-W",
+      "name": "Short Service Commission (Technical) – Women",
+      "short": "SSC Tech (women)",
+      "tagline": "Engineering entry for women, same academy and terms as the men's course.",
+      "level": "degree",
+      "sexes": [
+        "female"
+      ],
+      "commission": "Short Service (10 years, extendable to 14; permanent commission option after 10)",
+      "academy": "Officers Training Academy, Gaya",
+      "training": "49 weeks",
+      "shortlist": "Cut-off percentage of engineering marks, set per stream",
+      "cadence": "Twice a year: January–February and July–August (2026 pattern)",
+      "latest": {
+        "course": "SSCW(T)-68",
+        "starts": "Apr 2027",
+        "window": [
+          "2026-07-08",
+          "2026-08-06"
+        ],
+        "dob_from": "2000-04-01",
+        "dob_to": "2007-03-31",
+        "seats": {
+          "female": 30,
+          "total": 30
+        },
+        "streams": {
+          "Civil": 7,
+          "Computer": 4,
+          "Electrical": 3,
+          "Electronics": 6,
+          "Mechanical": 9,
+          "Widows of defence personnel (any engineering stream)": 1
+        },
+        "edu": {
+          "min": "eng",
+          "final_year": true,
+          "proof_by": "2027-04-01",
+          "branches": [
+            "civil",
+            "computer",
+            "electrical",
+            "electronics",
+            "mechanical"
+          ]
+        },
+        "cite": "SSCW(T)-68 notice, Highlights p.22; para 2.2, 3.1–3.2",
+        "file": "Combined_notification__SSCW_Tech_-68_1_.pdf",
+        "special": "Widows of defence personnel who died in harness: up to 35 years old, children allowed, one seat (B.E./B.Tech in any stream). Not covered by this checker."
+      },
+      "courses": [
+        {
+          "course": "SSCW(T)-67",
+          "starts": "Oct 2026",
+          "window": [
+            "2026-01-06",
+            "2026-02-04"
+          ],
+          "seats": 30,
+          "dob": [
+            "1999-10-01",
+            "2006-09-30"
+          ]
+        },
+        {
+          "course": "SSCW(T)-68",
+          "starts": "Apr 2027",
+          "window": [
+            "2026-07-08",
+            "2026-08-06"
+          ],
+          "seats": 30,
+          "dob": [
+            "2000-04-01",
+            "2007-03-31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NCC-M",
+      "name": "NCC Special Entry – Men",
+      "short": "NCC Special (men)",
+      "tagline": "For graduates with an NCC 'C' certificate: no written exam, shortlisted on bonus marks.",
+      "level": "degree",
+      "sexes": [
+        "male"
+      ],
+      "commission": "Short Service (permanent commission option after 10 years)",
+      "academy": "Officers Training Academy, Chennai",
+      "training": "49 weeks",
+      "shortlist": "Bonus marks out of 100: NCC 'C' grade (A = 50, B = 25) plus graduation percentage (up to 50)",
+      "cadence": "Twice a year: February–March and July–August (2026 pattern)",
+      "latest": {
+        "course": "NCC Special 125",
+        "starts": "Apr 2027",
+        "window": [
+          "2026-07-20",
+          "2026-08-20"
+        ],
+        "dob_from": "2002-01-02",
+        "dob_to": "2008-01-01",
+        "seats": {
+          "male": 70,
+          "total": 70,
+          "note": "63 general + 7 for wards of Army battle casualties"
+        },
+        "edu": {
+          "min": "ncc",
+          "final_year": true,
+          "proof_by": "2027-04-01"
+        },
+        "cite": "NCC Special Entry 125 (Men) notice, Highlights p.17; para 2(b)–(c), 3, 10(a)",
+        "file": "NOTIFICATION_FOR_NCC_SPL_ENTRY_125_MEN_COURSE_APR_2027.pdf",
+        "special": "Wards of Army battle casualties do not need the NCC 'C' certificate (separate seats). Candidates may attend only one SSB: this entry or SSC (Non-Tech) through CDS."
+      },
+      "courses": [
+        {
+          "course": "NCC Special 124",
+          "starts": "Oct 2026",
+          "window": [
+            "2026-02-12",
+            "2026-03-16"
+          ],
+          "seats": 70,
+          "dob": [
+            "2001-07-02",
+            "2007-07-01"
+          ]
+        },
+        {
+          "course": "NCC Special 125",
+          "starts": "Apr 2027",
+          "window": [
+            "2026-07-20",
+            "2026-08-20"
+          ],
+          "seats": 70,
+          "dob": [
+            "2002-01-02",
+            "2008-01-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NCC-W",
+      "name": "NCC Special Entry – Women",
+      "short": "NCC Special (women)",
+      "tagline": "The women's NCC entry: six seats a course, same rules as the men's.",
+      "level": "degree",
+      "sexes": [
+        "female"
+      ],
+      "commission": "Short Service (permanent commission option after 10 years)",
+      "academy": "Officers Training Academy, Chennai",
+      "training": "49 weeks",
+      "shortlist": "Bonus marks out of 100: NCC 'C' grade (A = 50, B = 25) plus graduation percentage (up to 50)",
+      "cadence": "Twice a year: February–March and July–August (2026 pattern)",
+      "latest": {
+        "course": "NCC Special 125",
+        "starts": "Apr 2027",
+        "window": [
+          "2026-07-21",
+          "2026-08-21"
+        ],
+        "dob_from": "2002-01-02",
+        "dob_to": "2008-01-01",
+        "seats": {
+          "female": 6,
+          "total": 6,
+          "note": "5 general + 1 for wards of Army battle casualties"
+        },
+        "edu": {
+          "min": "ncc",
+          "final_year": true,
+          "proof_by": "2027-04-01"
+        },
+        "cite": "NCC Special Entry 125 (Women) notice, Highlights p.17; para 2(b)–(c), 3, 10(a)",
+        "file": "WOMEN_NOTIFICATION_FOR_NCC_SPL_ENTRY_125_COURSE_APR_2027.pdf",
+        "special": "Wards of Army battle casualties do not need the NCC 'C' certificate (separate seat). Candidates may attend only one SSB: this entry or SSC (Non-Tech) through CDS."
+      },
+      "courses": [
+        {
+          "course": "NCC Special 124",
+          "starts": "Oct 2026",
+          "window": [
+            "2026-02-13",
+            "2026-03-16"
+          ],
+          "seats": 6,
+          "dob": [
+            "2001-07-02",
+            "2007-07-01"
+          ]
+        },
+        {
+          "course": "NCC Special 125",
+          "starts": "Apr 2027",
+          "window": [
+            "2026-07-21",
+            "2026-08-21"
+          ],
+          "seats": 6,
+          "dob": [
+            "2002-01-02",
+            "2008-01-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JAG",
+      "name": "JAG Entry (Judge Advocate General)",
+      "short": "JAG",
+      "tagline": "For law graduates: the Army's legal branch, shortlisted on CLAT PG score.",
+      "level": "degree",
+      "sexes": [
+        "male",
+        "female"
+      ],
+      "commission": "Short Service (permanent commission option after 10 years)",
+      "academy": "Officers Training Academy, Chennai",
+      "training": "49 weeks",
+      "shortlist": "CLAT PG score",
+      "cadence": "Twice a year: January–February and July–August (2026 pattern)",
+      "latest": {
+        "course": "JAG 125",
+        "starts": "Apr 2027",
+        "window": [
+          "2026-07-17",
+          "2026-08-17"
+        ],
+        "dob_from": "2000-01-02",
+        "dob_to": "2006-01-01",
+        "seats": {
+          "total": 10,
+          "note": "Combined for men and women"
+        },
+        "edu": {
+          "min": "law",
+          "llb_pct": 55,
+          "clat": "CLAT PG 2026 (held Dec 2025)",
+          "final_year": false
+        },
+        "cite": "JAG Entry 125 notice, Highlights p.14; para 2(b)–(c), 3",
+        "file": "Notification_for_JAG_Entry_Scheme_125th_Course_Apr_2027.pdf"
+      },
+      "courses": [
+        {
+          "course": "JAG 124",
+          "starts": "Oct 2026",
+          "window": [
+            "2026-01-27",
+            "2026-02-27"
+          ],
+          "seats": 8,
+          "dob": [
+            "1999-07-02",
+            "2005-07-01"
+          ]
+        },
+        {
+          "course": "JAG 125",
+          "starts": "Apr 2027",
+          "window": [
+            "2026-07-17",
+            "2026-08-17"
+          ],
+          "seats": 10,
+          "dob": [
+            "2000-01-02",
+            "2006-01-01"
+          ]
+        }
+      ]
+    }
+  ],
+  "ncc_bonus": {
+    "grade": {
+      "A": 50,
+      "B": 25
+    },
+    "grad_bands": [
+      [
+        85,
+        50
+      ],
+      [
+        80,
+        40
+      ],
+      [
+        75,
+        30
+      ],
+      [
+        70,
+        20
+      ],
+      [
+        65,
+        10
+      ],
+      [
+        60,
+        5
+      ]
+    ],
+    "cite": "NCC Special Entry 124 and 125 notices (men and women), para 10(a): identical scale in all four",
+    "note": "The notice gives 'Upto 60%: nil' and '60.00 to 64.99%: 5'. Exactly 60.00% is read here as 5 marks, since that band names 60.00 explicitly."
+  },
+  "upsc_windows": [
+    {
+      "label": "NDA & CDS I 2026",
+      "window": [
+        "2025-12-10",
+        "2025-12-30"
+      ]
+    },
+    {
+      "label": "NDA & CDS II 2026",
+      "window": [
+        "2026-05-20",
+        "2026-06-09"
+      ]
+    },
+    {
+      "label": "NDA & CDS I 2027",
+      "window": [
+        "2026-12-02",
+        "2026-12-22"
+      ]
+    }
+  ],
+  "upsc_2027": {
+    "label": "NDA & CDS II 2027",
+    "window": [
+      "2027-05-12",
+      "2027-06-01"
+    ],
+    "exam": "2027-09-19",
+    "source": "UPSC Annual Calendar 2027 (released 20 May 2026), as reported by Business Today and India TV News on 21 May 2026. Tentative until UPSC's notice."
+  }
+}

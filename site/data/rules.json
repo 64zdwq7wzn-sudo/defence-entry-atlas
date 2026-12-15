@@ -1,0 +1,315 @@
+{
+ "version": "2027-I",
+ "verified": "Read visually from page images of the official UPSC notices, 14 Dec 2026",
+ "exams": [
+  {
+   "id": "NDA-I-2027",
+   "name": "NDA & NA Examination (I), 2027",
+   "notice": "Examination Notice No. 3/2027 NDA-I",
+   "notified": "2026-12-02",
+   "last_date": "2026-12-22",
+   "exam_date": "2027-04-11",
+   "course_start": "2028-01-01",
+   "source": "UPSC NDA & NA (I) 2027 notice, p.1 (dates), p.5 (vacancies), p.7 (age, sex, marital status), p.8 (education)",
+   "url": "https://upsc.gov.in",
+   "fee_note": "Fee and exemptions: see notice",
+   "courses": [
+    {
+     "id": "NDA-ARMY",
+     "name": "NDA – Army wing (159th Course)",
+     "seats": {
+      "male": 198,
+      "female": 10,
+      "total": 208
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "any"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(i)",
+     "short": "Army"
+    },
+    {
+     "id": "NDA-NAVY",
+     "name": "NDA – Navy wing (159th Course)",
+     "seats": {
+      "male": 37,
+      "female": 5,
+      "total": 42
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "pcm"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(ii)",
+     "short": "Navy"
+    },
+    {
+     "id": "NDA-AF-FLY",
+     "name": "NDA – Air Force, Flying",
+     "seats": {
+      "male": 90,
+      "female": 2,
+      "total": 92
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "pcm"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(ii)",
+     "short": "Air Force flying"
+    },
+    {
+     "id": "NDA-AF-GDT",
+     "name": "NDA – Air Force, Ground Duties (Tech)",
+     "seats": {
+      "male": 16,
+      "female": 2,
+      "total": 18
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "pcm"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(ii)",
+     "short": "Air Force ground duties (tech)"
+    },
+    {
+     "id": "NDA-AF-GDNT",
+     "name": "NDA – Air Force, Ground Duties (Non-Tech)",
+     "seats": {
+      "male": 8,
+      "female": 2,
+      "total": 10
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "pcm"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(ii)",
+     "short": "Air Force ground duties (non-tech)"
+    },
+    {
+     "id": "NA-10PLUS2",
+     "name": "Naval Academy – 10+2 Cadet Entry (121st INAC)",
+     "seats": {
+      "male": 21,
+      "female": 3,
+      "total": 24
+     },
+     "dob_from": "2008-07-01",
+     "dob_to": "2011-07-01",
+     "sexes": [
+      "male",
+      "female"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "12th",
+      "stream": "pcm"
+     },
+     "final_year_ok": true,
+     "cite": "p.7 §3(b); p.8 §3(c)(ii)",
+     "short": "Naval Academy 10+2"
+    }
+   ]
+  },
+  {
+   "id": "CDS-I-2027",
+   "name": "Combined Defence Services Examination (I), 2027",
+   "notice": "Examination Notice No. 4/2027-CDS-I",
+   "notified": "2026-12-02",
+   "last_date": "2026-12-22",
+   "exam_date": "2027-04-11",
+   "source": "UPSC CDS (I) 2027 notice, p.1 (dates), p.5 (vacancies), pp.8–9 (age, sex, marital status), p.10 (education)",
+   "url": "https://upsc.gov.in",
+   "fee_note": "Rs 200; female, SC and ST candidates exempt (p.11 §4)",
+   "courses": [
+    {
+     "id": "CDS-IMA",
+     "name": "Indian Military Academy, Dehradun (164th DE Course, Jan 2028)",
+     "seats": {
+      "total": 100,
+      "ncc": 13
+     },
+     "dob_from": "2004-01-01",
+     "dob_to": "2009-01-01",
+     "sexes": [
+      "male"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "degree",
+      "stream": "any"
+     },
+     "final_year_ok": true,
+     "proof_by": "2028-01-01",
+     "cite": "p.5; p.8 §3(b)(i); p.10 §3(c)(i)",
+     "short": "IMA"
+    },
+    {
+     "id": "CDS-INA",
+     "name": "Indian Naval Academy, Ezhimala (Jan 2028)",
+     "seats": {
+      "total": 26,
+      "ncc": 6,
+      "note": "incl. 02 Hydro Branch (one each from CDSE and NCC)"
+     },
+     "dob_from": "2004-01-01",
+     "dob_to": "2009-01-01",
+     "sexes": [
+      "male"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "degree",
+      "stream": "ina"
+     },
+     "final_year_ok": true,
+     "proof_by": "2028-01-01",
+     "cite": "p.5; p.8 §3(b)(ii); p.10 §3(c)(ii)",
+     "short": "INA"
+    },
+    {
+     "id": "CDS-AFA",
+     "name": "Air Force Academy, Hyderabad (223 F(P) Course, Jan 2028)",
+     "seats": {
+      "total": 32,
+      "ncc": 3
+     },
+     "dob_from": "2004-01-01",
+     "dob_to": "2008-01-01",
+     "dob_from_cpl": "2002-01-01",
+     "sexes": [
+      "male"
+     ],
+     "marital": [
+      "unmarried",
+      "married_25plus"
+     ],
+     "edu": {
+      "min": "degree",
+      "stream": "afa"
+     },
+     "final_year_ok": true,
+     "proof_by": "2027-11-13",
+     "cite": "p.5; pp.8–9 §3(b)(iii); p.10 §3(c)(iii)",
+     "short": "AFA"
+    },
+    {
+     "id": "CDS-OTA-M",
+     "name": "Officers' Training Academy, Chennai – SSC (Men) (127th, Apr 2028)",
+     "seats": {
+      "total": 275
+     },
+     "dob_from": "2003-01-01",
+     "dob_to": "2009-01-01",
+     "sexes": [
+      "male"
+     ],
+     "marital": [
+      "unmarried"
+     ],
+     "edu": {
+      "min": "degree",
+      "stream": "any"
+     },
+     "final_year_ok": true,
+     "proof_by": "2028-04-01",
+     "cite": "p.5; p.9 §3(b)(iv); p.10 §3(c)(i)",
+     "short": "OTA men"
+    },
+    {
+     "id": "CDS-OTA-W",
+     "name": "Officers' Training Academy, Chennai – SSC Women (NT) (127th, Apr 2028)",
+     "seats": {
+      "total": 18
+     },
+     "dob_from": "2003-01-01",
+     "dob_to": "2009-01-01",
+     "sexes": [
+      "female"
+     ],
+     "marital": [
+      "unmarried",
+      "widow_issueless",
+      "divorcee_issueless"
+     ],
+     "edu": {
+      "min": "degree",
+      "stream": "any"
+     },
+     "final_year_ok": true,
+     "proof_by": "2028-04-01",
+     "cite": "p.5; p.9 §3(b)(v); p.10 §3(c)(i)",
+     "short": "OTA women"
+    }
+   ]
+  }
+ ],
+ "general_notes": [
+  "Nationality: citizen of India, or a subject of Nepal, or a person of Indian origin who migrated from specified countries; categories other than Indian citizens need a certificate of eligibility from the Government of India (not needed for Gorkha subjects of Nepal). CDS p.8 §3(a); NDA p.7 §3(a).",
+  "CDS: male divorcees and widowers are not treated as unmarried and are not eligible (p.9 NOTE-2).",
+  "CDS: candidates withdrawn, dismissed, removed or invalidated from any defence training academy on disciplinary, administrative or medical grounds are not eligible (p.9 NOTE-1).",
+  "CDS: women are considered only for SSC at OTA (p.5 N.B. (b)(ii)).",
+  "CDS AFA: upper age relaxable to 26 for holders of a valid DGCA Commercial Pilot Licence; candidates below 25 must be unmarried; married candidates aged 25 or above may apply (p.9). This tool works out age 25 as on 1 January 2028, the date the AFA age limit uses.",
+  "NDA: candidates must not marry until training is complete (p.8 NOTE 5).",
+  "Physical and medical standards are not checked by this tool; see the notice appendices."
+ ]
+}

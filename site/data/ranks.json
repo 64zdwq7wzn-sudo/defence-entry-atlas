@@ -1,0 +1,442 @@
+{
+ "officers": [
+  {
+   "lv": "10",
+   "army": "Lieutenant",
+   "navy": "Sub Lieutenant",
+   "iaf": "Flying Officer",
+   "promo": "On commissioning",
+   "retire": null
+  },
+  {
+   "lv": "10B",
+   "army": "Captain",
+   "navy": "Lieutenant",
+   "iaf": "Flight Lieutenant",
+   "promo": "2 years' service",
+   "retire": null
+  },
+  {
+   "lv": "11",
+   "army": "Major",
+   "navy": "Lieutenant Commander",
+   "iaf": "Squadron Leader",
+   "promo": "6 years' service",
+   "retire": null
+  },
+  {
+   "lv": "12A",
+   "army": "Lieutenant Colonel",
+   "navy": "Commander",
+   "iaf": "Wing Commander",
+   "promo": "13 years' service",
+   "retire": "54"
+  },
+  {
+   "lv": "13",
+   "army": "Colonel",
+   "navy": "Captain (under 3 years' seniority)",
+   "iaf": "Group Captain",
+   "promo": "Selection from about 15 years; time-scale Colonel at 26 years",
+   "retire": "54"
+  },
+  {
+   "lv": "13A",
+   "army": "Brigadier",
+   "navy": "Captain (over 3 years' seniority)",
+   "iaf": "Air Commodore",
+   "promo": "Selection, about 23–25 years",
+   "retire": "56"
+  },
+  {
+   "lv": "14",
+   "army": "Major General",
+   "navy": "Rear Admiral",
+   "iaf": "Air Vice Marshal",
+   "promo": "Selection, about 25–32 years",
+   "retire": "58"
+  },
+  {
+   "lv": "15",
+   "army": "Lieutenant General (HAG)",
+   "navy": "Vice Admiral (HAG)",
+   "iaf": "Air Marshal",
+   "promo": "Selection, about 28–36 years",
+   "retire": "60"
+  },
+  {
+   "lv": "16",
+   "army": "Lieutenant General (HAG+)",
+   "navy": "Vice Admiral (HAG+)",
+   "iaf": "Air Marshal (HAG+)",
+   "promo": "Selection (higher Lieutenant General posts)",
+   "retire": "60"
+  },
+  {
+   "lv": "17",
+   "army": "Vice Chief / Army Commander",
+   "navy": "Vice Chief / Commander-in-Chief",
+   "iaf": "VCAS / AOC-in-C",
+   "promo": "Appointment",
+   "retire": "60"
+  },
+  {
+   "lv": "18",
+   "army": "Chief of the Army Staff",
+   "navy": "Chief of the Naval Staff",
+   "iaf": "Air Chief Marshal",
+   "promo": "Appointment",
+   "retire": "62, or 3 years in office, whichever is earlier"
+  }
+ ],
+ "ors": [
+  {
+   "lv": "3",
+   "army": "Sepoy",
+   "navy": "Seaman",
+   "iaf": "Aircraftsman / Leading Aircraftsman",
+   "promo": "Enrolment (soldiers now join as Agniveers first)",
+   "retire": "42, or 19 years' service (Sepoy Group X; Group Y: 48 or 22 years)"
+  },
+  {
+   "lv": "4",
+   "army": "Naik",
+   "navy": "Leading Seaman",
+   "iaf": "Corporal",
+   "promo": "Selection; Level 4 pay assured after 8 years if not promoted (MACP)",
+   "retire": "49, or 24 years' service"
+  },
+  {
+   "lv": "5",
+   "army": "Havildar",
+   "navy": "Petty Officer",
+   "iaf": "Sergeant",
+   "promo": "Selection; Level 5 pay assured after 16 years (MACP)",
+   "retire": "49, or 26 years' service"
+  },
+  {
+   "lv": "5A",
+   "army": "",
+   "navy": "Mechanicians and Artificers",
+   "iaf": "",
+   "promo": "Navy artificer and mechanician cadre",
+   "retire": null
+  },
+  {
+   "lv": "6",
+   "army": "Naib Subedar (JCO)",
+   "navy": "Chief Petty Officer",
+   "iaf": "Junior Warrant Officer",
+   "promo": "Selection; Level 6 pay assured after 24 years (MACP)",
+   "retire": "52, or 28 years' service"
+  },
+  {
+   "lv": "7",
+   "army": "Subedar (JCO)",
+   "navy": "Master Chief Petty Officer II",
+   "iaf": "Warrant Officer",
+   "promo": "Selection",
+   "retire": "52, or 30 years' service"
+  },
+  {
+   "lv": "8",
+   "army": "Subedar Major (JCO)",
+   "navy": "Master Chief Petty Officer I",
+   "iaf": "Master Warrant Officer",
+   "promo": "Selection",
+   "retire": "54, or 34 years' service, or 4 years in the rank"
+  }
+ ],
+ "msp": {
+  "officer": 15500,
+  "officer_upto": "Brigadier and equivalent",
+  "jco_or": 5200
+ },
+ "da": {
+  "rate": 0.63,
+  "from": "2026-07-01",
+  "src": "Ministry of Finance, Department of Expenditure OM dated 29 Oct 2026 (60% to 63% from 1 July 2026), read from the copy on staffnews.in"
+ },
+ "src": {
+  "officers": "Army Officers Pay Rules 2017 (Part B) read from mod.gov.in; Air Force Officers Pay Rules and Navy Officers Pay Regulations 2017 (Part B) read from copies on staffnews.in; entry cells from the 6 July 2017 amendment.",
+  "ors": "Army, Navy and Air Force Pay Rules 2017 for JCOs/ORs (Part B), read from copies on gconnect.in and staffnews.in.",
+  "names": "Navy rank names from joinindiannavy.gov.in (Ranks & Insignia); Air Force airmen ranks from the CASB site."
+ },
+ "rr": {
+  "what": "Rashtriya Rifles is the Indian Army's counter-insurgency force in Jammu & Kashmir, raised on 1 October 1990 with six battalions.",
+  "how": "All its people (100%) come on deputation from the Army's arms and services. There is no direct recruitment: you join the Army, as an officer or an Agniveer, and may later be posted to an RR battalion.",
+  "where": "",
+  "src": "PIB, Ministry of Defence, 30 September 2015 (Rashtriya Rifles silver jubilee)"
+ },
+ "ar": {
+  "what": "Assam Rifles is the oldest paramilitary force in the country, raised in 1835 as the 'Cachar Levy'.",
+  "control": "The Ministry of Home Affairs administers it and the Army has operational control; most of its officers are Army officers on deputation (*).",
+  "join": "Riflemen and Riflewomen (General Duty) are recruited through the Staff Selection Commission's Constable (GD) examination, and technical and tradesman posts through Assam Rifles' own recruitment rallies (*).",
+  "agniveer": "Under the new ex-Agniveer category, 50% of Rifleman vacancies are reserved for former Agniveers, with 3 years' upper-age relaxation.",
+  "src": "PIB, Ministry of Home Affairs (raising as the Cachar Levy, 1835); MHA reply to Lok Sabha Unstarred Question 348, 21 July 2026 (ex-Agniveer reservation). * Control, deputation and rally details are from news and textbook sources; assamrifles.gov.in did not load when checked."
+ },
+ "promo_src": "* Officer time-scale promotions (2, 6 and 13 years, the same in all three services) from Doon Defence Academy and Testbook; selection ranges from Testbook and other coaching sites, which disagree with each other, so treat them as rough. Other-rank promotions depend on vacancies, promotion cadres and selection; the MACP years are from ex-servicemen's guides. Retirement ages are the Army's, from staffnews.in and finance guides (*). The Navy's Captain and Commodore retire at 56, Commander at 54, and Chief Petty Officer and below at 52 (*).",
+ "pension": {
+  "min_officer": 20,
+  "min_pbor": 15,
+  "min_nce": 20,
+  "rate": 0.5,
+  "family_rate": 0.3,
+  "family_min": 9000,
+  "official": "Department of Ex-Servicemen Welfare (desw.gov.in): the minimum qualifying service for pension is 20 years for commissioned officers and 15 years for personnel below officer rank. CGDA pensioners' guide (cgda.nic.in): 20 years for Non-Combatants (Enrolled); service pension for PBOR at 50% of reckonable emoluments. Indian Navy (indiannavy.nic.in): officers' retiring pension at 50% of average emoluments.",
+  "unofficial": "* Family pension at 30% of last pay (minimum ₹9,000 a month), commutation of up to half the pension, and pension counted on basic pay plus Military Service Pay are from ex-servicemen's guides and finance sites."
+ },
+ "careers": {
+  "officers": [
+   {
+    "k": "ts",
+    "label": "Time-scale only",
+    "note": "Never selected: Colonel (time-scale) at 26 years, retires at 54.",
+    "steps": [
+     [
+      0,
+      "10",
+      "Lieutenant"
+     ],
+     [
+      2,
+      "10B",
+      "Captain"
+     ],
+     [
+      6,
+      "11",
+      "Major"
+     ],
+     [
+      13,
+      "12A",
+      "Lieutenant Colonel"
+     ],
+     [
+      26,
+      "13",
+      "Colonel (time-scale)"
+     ]
+    ],
+    "end": 32
+   },
+   {
+    "k": "col",
+    "label": "Colonel",
+    "note": "Selected for Colonel at about 15 years; retires at 54.",
+    "steps": [
+     [
+      0,
+      "10",
+      "Lieutenant"
+     ],
+     [
+      2,
+      "10B",
+      "Captain"
+     ],
+     [
+      6,
+      "11",
+      "Major"
+     ],
+     [
+      13,
+      "12A",
+      "Lieutenant Colonel"
+     ],
+     [
+      15,
+      "13",
+      "Colonel"
+     ]
+    ],
+    "end": 32
+   },
+   {
+    "k": "brig",
+    "label": "Brigadier",
+    "note": "Colonel at 15, Brigadier at about 24; retires at 56.",
+    "steps": [
+     [
+      0,
+      "10",
+      "Lieutenant"
+     ],
+     [
+      2,
+      "10B",
+      "Captain"
+     ],
+     [
+      6,
+      "11",
+      "Major"
+     ],
+     [
+      13,
+      "12A",
+      "Lieutenant Colonel"
+     ],
+     [
+      15,
+      "13",
+      "Colonel"
+     ],
+     [
+      24,
+      "13A",
+      "Brigadier"
+     ]
+    ],
+    "end": 34
+   },
+   {
+    "k": "mg",
+    "label": "Major General",
+    "note": "Brigadier at 24, Major General at about 29; retires at 58.",
+    "steps": [
+     [
+      0,
+      "10",
+      "Lieutenant"
+     ],
+     [
+      2,
+      "10B",
+      "Captain"
+     ],
+     [
+      6,
+      "11",
+      "Major"
+     ],
+     [
+      13,
+      "12A",
+      "Lieutenant Colonel"
+     ],
+     [
+      15,
+      "13",
+      "Colonel"
+     ],
+     [
+      24,
+      "13A",
+      "Brigadier"
+     ],
+     [
+      29,
+      "14",
+      "Major General"
+     ]
+    ],
+    "end": 36
+   },
+   {
+    "k": "lg",
+    "label": "Lieutenant General",
+    "note": "Major General at 29, Lieutenant General at about 33; retires at 60.",
+    "steps": [
+     [
+      0,
+      "10",
+      "Lieutenant"
+     ],
+     [
+      2,
+      "10B",
+      "Captain"
+     ],
+     [
+      6,
+      "11",
+      "Major"
+     ],
+     [
+      13,
+      "12A",
+      "Lieutenant Colonel"
+     ],
+     [
+      15,
+      "13",
+      "Colonel"
+     ],
+     [
+      24,
+      "13A",
+      "Brigadier"
+     ],
+     [
+      29,
+      "14",
+      "Major General"
+     ],
+     [
+      33,
+      "15",
+      "Lieutenant General"
+     ]
+    ],
+    "end": 38
+   }
+  ],
+  "ors": [
+   {
+    "k": "prom",
+    "label": "Promoted on time",
+    "note": "Naik at 8, Havildar at 16 and Naib Subedar at 24 years, the pace of the assured progression; retires as Naib Subedar after 28 years.",
+    "steps": [
+     [
+      0,
+      "3",
+      "Sepoy"
+     ],
+     [
+      8,
+      "4",
+      "Naik"
+     ],
+     [
+      16,
+      "5",
+      "Havildar"
+     ],
+     [
+      24,
+      "6",
+      "Naib Subedar"
+     ]
+    ],
+    "end": 28
+   },
+   {
+    "k": "macp",
+    "label": "Not promoted",
+    "note": "Stays a Sepoy; MACP moves the pay up a level at 8 and 16 years; retires after 19 years.",
+    "steps": [
+     [
+      0,
+      "3",
+      "Sepoy"
+     ],
+     [
+      8,
+      "4",
+      "Sepoy (Level 4 pay, MACP)"
+     ],
+     [
+      16,
+      "5",
+      "Sepoy (Level 5 pay, MACP)"
+     ]
+    ],
+    "end": 19
+   }
+  ]
+ },
+ "careers_note": "* Illustrative paths. Time-scale promotions (2, 6, 13 and 26 years) are fixed; selection years are typical figures from coaching sites, and retirement is worked out assuming commissioning at about 22 (officers) or enrolment at about 21 (soldiers, retiring by age or service, whichever is first). Pay is fixed on promotion by one increment and the next cell in the new level, as in the Pay Rules 2017; annual increments are 3%."
+}

@@ -1,0 +1,1810 @@
+{
+ "note": "All values transcribed by reading the official UPSC PDFs page by page. Recommended counts: NDA from UPSC's cut-off files (and matched to the marks lists); CDS counted from UPSC's marks-of-recommended lists, with the last serial number of every list checked on the page image. NDA 2016–2023: UPSC cut-off files (no 2017 files on UPSC's site); marks lists for 2021–2023 reconciled row by row with the recommended counts.",
+ "nda": [
+  {
+   "cycle": "NDA I 2016",
+   "exam_date": null,
+   "seats": null,
+   "recommended": {
+    "total": 447
+   },
+   "cutoff": {
+    "written": {
+     "all": 288
+    },
+    "final": {
+     "all": 656
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2016_cutoff.pdf p.1 · recommended: PIB press release, 21 Nov 2016†",
+   "flags": {
+    "recommended": "†"
+   }
+  },
+  {
+   "cycle": "NDA II 2016",
+   "exam_date": null,
+   "seats": null,
+   "recommended": {
+    "total": 548
+   },
+   "cutoff": {
+    "written": {
+     "all": 229
+    },
+    "final": {
+     "all": 602
+    },
+    "subject_min_pct": 20
+   },
+   "source": "nda_2_2016_cutoff.pdf p.1 · recommended: PIB press release, 14 Jun 2017†",
+   "flags": {
+    "recommended": "†"
+   }
+  },
+  {
+   "cycle": "NDA I 2017",
+   "exam_date": null,
+   "seats": {
+    "total": 390
+   },
+   "recommended": {
+    "total": 371
+   },
+   "cutoff": {
+    "written": {
+     "all": 342
+    },
+    "final": {
+     "all": 708
+    },
+    "subject_min_pct": 25
+   },
+   "source": "Cut-offs: iasexamportal.com copy of UPSC's NDA (I) 2017 cut-off file*; recommended: PIB press release, 24 Nov 2017†; seats: byjusexamprep.com*",
+   "flags": {
+    "cutoff": "*",
+    "recommended": "†",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA II 2017",
+   "exam_date": null,
+   "seats": {
+    "total": 390
+   },
+   "recommended": {
+    "total": 447
+   },
+   "cutoff": {
+    "written": {
+     "all": 258
+    },
+    "final": {
+     "all": 624
+    },
+    "subject_min_pct": 25
+   },
+   "source": "Cut-offs: ssbcrack.com*; recommended: PIB press release, 9 May 2018†; seats: byjusexamprep.com*",
+   "flags": {
+    "cutoff": "*",
+    "recommended": "†",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA I 2018",
+   "exam_date": null,
+   "seats": {
+    "total": 415
+   },
+   "recommended": {
+    "total": 379
+   },
+   "cutoff": {
+    "written": {
+     "all": 338
+    },
+    "final": {
+     "all": 705
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2018_cutoff.pdf p.1 · recommended and seats: careers360.com, 27 Nov 2018*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA II 2018",
+   "exam_date": null,
+   "seats": {
+    "total": 383
+   },
+   "recommended": {
+    "total": 520
+   },
+   "cutoff": {
+    "written": {
+     "all": 325
+    },
+    "final": {
+     "all": 688
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2018_cutoff.pdf p.1 · recommended: careers360.com and aglasem.com, May 2019*; seats: byjusexamprep.com*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA I 2019",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     0
+    ],
+    "navy": [
+     42,
+     0
+    ],
+    "af": [
+     92,
+     0
+    ],
+    "na": [
+     50,
+     0
+    ],
+    "total": 392
+   },
+   "recommended": {
+    "total": 447
+   },
+   "cutoff": {
+    "written": {
+     "all": 342
+    },
+    "final": {
+     "all": 704
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2019_cutoff.pdf p.1",
+   "flags": {
+    "women": "*"
+   }
+  },
+  {
+   "cycle": "NDA II 2019",
+   "exam_date": null,
+   "seats": {
+    "total": 415
+   },
+   "recommended": {
+    "total": 662
+   },
+   "cutoff": {
+    "written": {
+     "all": 346
+    },
+    "final": {
+     "all": 709
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2019_cutoff.pdf p.1 · recommended: careers360.com, 14 Sep 2020*; seats: careers360.com*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA I 2020",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     0
+    ],
+    "navy": [
+     42,
+     0
+    ],
+    "af": [
+     120,
+     0
+    ],
+    "na": [
+     48,
+     0
+    ],
+    "total": 418,
+    "note": "Air Force 120 including 28 ground duties"
+   },
+   "recommended": {
+    "total": 533
+   },
+   "cutoff": {
+    "written": {
+     "all": 355
+    },
+    "final": {
+     "all": 723
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2020_cutoff.pdf p.1",
+   "flags": {
+    "women": "*"
+   }
+  },
+  {
+   "cycle": "NDA II 2020",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     0
+    ],
+    "navy": [
+     42,
+     0
+    ],
+    "af": [
+     120,
+     0
+    ],
+    "na": [
+     43,
+     0
+    ],
+    "total": 413,
+    "note": "Air Force 120 including 28 ground duties"
+   },
+   "recommended": {
+    "total": 478
+   },
+   "cutoff": {
+    "written": {
+     "all": 355
+    },
+    "final": {
+     "all": 719
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2020_cutoff.pdf p.1 · recommended: odishatv.in and careers360.com quoting UPSC, Jul 2021*; seats: careers360.com and kopykitab.com*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "NDA I 2021",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     0
+    ],
+    "navy": [
+     42,
+     0
+    ],
+    "af": [
+     120,
+     0
+    ],
+    "na": [
+     30,
+     0
+    ],
+    "total": 400,
+    "note": "Air Force 120 including 28 ground duties"
+   },
+   "recommended": {
+    "total": 517
+   },
+   "cutoff": {
+    "written": {
+     "all": 343
+    },
+    "final": {
+     "all": 709
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2021_cutoff.pdf p.1; nda_1_2021_marks.pdf (517 rows)",
+   "flags": {
+    "women": "*"
+   }
+  },
+  {
+   "cycle": "NDA II 2021",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     3
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     30,
+     0
+    ],
+    "total": 400
+   },
+   "recommended": {
+    "total": 462
+   },
+   "cutoff": {
+    "written": {
+     "all": 355
+    },
+    "final": {
+     "all": 726
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2021_cutoff.pdf p.1; nda_2_2021_marks.pdf (462 rows)"
+  },
+  {
+   "cycle": "NDA I 2022",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     3
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     30,
+     0
+    ],
+    "total": 400
+   },
+   "recommended": {
+    "total": 519
+   },
+   "cutoff": {
+    "written": {
+     "all": 360
+    },
+    "final": {
+     "all": 720
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2022_cutoff.pdf p.1; nda_1_2022_marks.pdf (519 rows)"
+  },
+  {
+   "cycle": "NDA II 2022",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     3
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     30,
+     0
+    ],
+    "total": 400
+   },
+   "recommended": {
+    "total": 538
+   },
+   "cutoff": {
+    "written": {
+     "all": 316
+    },
+    "final": {
+     "all": 678
+    },
+    "subject_min_pct": 20
+   },
+   "source": "nda_2_2022_cutoff.pdf p.1; nda_2_2022_marks.pdf (538 rows)"
+  },
+  {
+   "cycle": "NDA I 2023",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     3
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     25,
+     0
+    ],
+    "total": 395
+   },
+   "recommended": {
+    "total": 628
+   },
+   "cutoff": {
+    "written": {
+     "all": 301
+    },
+    "final": {
+     "all": 664
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2023_cutoff.pdf p.1; nda_1_2023_marks.pdf (628 rows)"
+  },
+  {
+   "cycle": "NDA II 2023",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     12
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     25,
+     7
+    ],
+    "total": 395
+   },
+   "recommended": {
+    "total": 699
+   },
+   "cutoff": {
+    "written": {
+     "all": 292
+    },
+    "final": {
+     "all": 656
+    },
+    "subject_min_pct": 20
+   },
+   "source": "nda_2_2023_cutoff.pdf p.1; nda_2_2023_marks.pdf (699 rows)"
+  },
+  {
+   "cycle": "NDA I 2024",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     6
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     30,
+     9
+    ],
+    "total": 400
+   },
+   "recommended": {
+    "total": 641
+   },
+   "cutoff": {
+    "written": {
+     "all": 291
+    },
+    "final": {
+     "all": 654
+    },
+    "subject_min_pct": 20
+   },
+   "source": "nda_1_2024_cutoff.pdf p.1; nda_1_2024_marks.pdf (641 rows)"
+  },
+  {
+   "cycle": "NDA II 2024",
+   "exam_date": null,
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     6
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     34,
+     5
+    ],
+    "total": 404
+   },
+   "recommended": {
+    "total": 792
+   },
+   "cutoff": {
+    "written": {
+     "all": 305
+    },
+    "final": {
+     "all": 673
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2024_cutoff.pdf p.1; nda_2_2024_marks.pdf (792 rows)"
+  },
+  {
+   "cycle": "NDA I 2025",
+   "exam_date": "2025-04-13",
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     6
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     36,
+     5
+    ],
+    "total": 406
+   },
+   "recommended": {
+    "total": 735
+   },
+   "cutoff": {
+    "written": {
+     "all": 334
+    },
+    "final": {
+     "all": 699
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_1_2025_notification.pdf p.4; nda_1_2025_cutoff.pdf p.1; nda_1_2025_marks.pdf (735 rows)"
+  },
+  {
+   "cycle": "NDA II 2025",
+   "exam_date": "2025-09-14",
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     5
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     36,
+     4
+    ],
+    "total": 406
+   },
+   "recommended": {
+    "total": 742,
+    "male": 651,
+    "female": 91
+   },
+   "cutoff": {
+    "written": {
+     "male": 304.9,
+     "female": 358.84
+    },
+    "final": {
+     "male": 666.01,
+     "female": 737.4
+    },
+    "subject_min_pct": 25
+   },
+   "source": "nda_2_2025_notification.pdf p.4; nda_2_2025_cutoff.pdf p.1; nda_2_2025_marks.pdf (651 + 91 rows)"
+  },
+  {
+   "cycle": "NDA I 2026",
+   "exam_date": "2026-04-12",
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     5
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     24,
+     3
+    ],
+    "total": 394
+   },
+   "recommended": {
+    "total": 617,
+    "male": 551,
+    "female": 66
+   },
+   "cutoff": {
+    "written": {
+     "male": 207.83,
+     "female": 287.01
+    },
+    "final": {
+     "male": 577.0,
+     "female": 649.18
+    },
+    "subject_min_pct": 20
+   },
+   "source": "nda_1_2026_notification.pdf p.4; nda_1_2026_cutoff.pdf p.1; nda_1_2026_marks.pdf (551 + 66 rows)"
+  },
+  {
+   "cycle": "NDA II 2026",
+   "exam_date": "2026-09-13",
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     5
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     24,
+     3
+    ],
+    "total": 394
+   },
+   "recommended": null,
+   "cutoff": null,
+   "source": "nda_2_2026_notification.pdf p.5 (results not yet published)"
+  },
+  {
+   "cycle": "NDA I 2027",
+   "exam_date": "2027-04-11",
+   "seats": {
+    "army": [
+     208,
+     10
+    ],
+    "navy": [
+     42,
+     5
+    ],
+    "af_flying": [
+     92,
+     2
+    ],
+    "af_gdt": [
+     18,
+     2
+    ],
+    "af_gdnt": [
+     10,
+     2
+    ],
+    "na": [
+     24,
+     3
+    ],
+    "total": 394
+   },
+   "recommended": null,
+   "cutoff": null,
+   "source": "nda_2027_notification.pdf p.5"
+  }
+ ],
+ "cds": [
+  {
+   "cycle": "CDS I 2016",
+   "exam_date": null,
+   "seats": null,
+   "recommended": {
+    "ota_m": 153,
+    "ota_w": 46
+   },
+   "cutoff": {
+    "written": {
+     "ima": 72,
+     "ina": 63,
+     "afa": 123,
+     "ota_m": 68,
+     "ota_w": 68
+    },
+    "final": {
+     "ima": 214,
+     "ina": 217,
+     "afa": 249,
+     "ota_m": 150,
+     "ota_w": 157
+    },
+    "subject_min_pct": 20
+   },
+   "source": "Cut-offs: ssbcrack.com and iasexamportal.com*; OTA recommended: ibtimes.co.in*",
+   "flags": {
+    "cutoff": "*",
+    "recommended": "*"
+   }
+  },
+  {
+   "cycle": "CDS II 2016",
+   "exam_date": null,
+   "seats": {
+    "ima": 150,
+    "ina": 45
+   },
+   "recommended": {
+    "ima": 168,
+    "ina": 81,
+    "afa": 16
+   },
+   "cutoff": {
+    "written": {
+     "ima": 105,
+     "ina": 90,
+     "afa": 135,
+     "ota_m": 72,
+     "ota_w": 72
+    },
+    "final": {
+     "ima": 227,
+     "ina": 225,
+     "afa": 258,
+     "ota_m": 157,
+     "ota_w": 159
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2016_cutoff.pdf p.1; recommended and IMA/INA seats: PIB press release†",
+   "flags": {
+    "recommended": "†",
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS I 2017",
+   "exam_date": null,
+   "seats": {
+    "ima": 150,
+    "ina": 45,
+    "ota_m": 225,
+    "ota_w": 11
+   },
+   "recommended": {
+    "ima": 124,
+    "ina": 75,
+    "afa": 10
+   },
+   "cutoff": {
+    "written": {
+     "ima": 125,
+     "ina": 118,
+     "afa": 144,
+     "ota_m": 82,
+     "ota_w": 82
+    },
+    "final": {
+     "ima": 249,
+     "ina": 241,
+     "afa": 268,
+     "ota_m": 163,
+     "ota_w": 164
+    },
+    "subject_min_pct": 20
+   },
+   "source": "Cut-offs: iasexamportal.com and careers360.com*; recommended and seats: indianbureaucracy.com and business-standard.com republishing the UPSC press notes*",
+   "flags": {
+    "cutoff": "*",
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "CDS II 2017",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 45
+   },
+   "recommended": {
+    "ima": 103,
+    "ina": 69,
+    "afa": 20
+   },
+   "cutoff": {
+    "written": {
+     "ima": 120,
+     "ina": 111,
+     "afa": 135,
+     "ota_m": 86,
+     "ota_w": 86
+    },
+    "final": {
+     "ima": 244,
+     "ina": 237,
+     "afa": 260,
+     "ota_m": 167,
+     "ota_w": 171
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2017_cutoff.pdf p.1; recommended and seats: zeebiz.com and eletsonline.com*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "CDS I 2018",
+   "exam_date": null,
+   "seats": {
+    "ota_m": 225,
+    "ota_w": 12
+   },
+   "recommended": {
+    "ima": 60,
+    "ina": 33,
+    "afa": 7,
+    "ota_m": 130,
+    "ota_w": 42
+   },
+   "cutoff": {
+    "written": {
+     "ima": 118,
+     "ina": 98,
+     "afa": 138,
+     "ota_m": 69,
+     "ota_w": 69
+    },
+    "final": {
+     "ima": 240,
+     "ina": 225,
+     "afa": 279,
+     "ota_m": 154,
+     "ota_w": 150
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2018_cutoff.pdf p.1; recommended: scroll.in and thequint.com*; OTA seats: thequint.com*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "CDS II 2018",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 45,
+    "afa": 32,
+    "ota_m": 225,
+    "ota_w": 12
+   },
+   "recommended": {
+    "ima": 60,
+    "ina": 34,
+    "afa": 6,
+    "ota_m": 140,
+    "ota_w": 55
+   },
+   "cutoff": {
+    "written": {
+     "ima": 116,
+     "ina": 102,
+     "afa": 131,
+     "ota_m": 80,
+     "ota_w": 80
+    },
+    "final": {
+     "ima": 242,
+     "ina": 228,
+     "afa": 253,
+     "ota_m": 162,
+     "ota_w": 163
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2018_cutoff.pdf p.1; recommended: scroll.in and scribd copy of UPSC's OTA press note*; seats: thestatesman.com and the same press note*",
+   "flags": {
+    "recommended": "*",
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "CDS I 2019",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 45
+   },
+   "recommended": {
+    "ima": 82,
+    "ina": 44,
+    "afa": 3
+   },
+   "cutoff": {
+    "written": {
+     "ima": 116,
+     "ina": 105,
+     "afa": 129,
+     "ota_m": 78,
+     "ota_w": 78
+    },
+    "final": {
+     "ima": 242,
+     "ina": 233,
+     "afa": 264,
+     "ota_m": 160,
+     "ota_w": 162
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2019_cutoff.pdf p.1 (minimum 20% in Paper I, 10% in Paper II, 20% in Paper III); recommended and seats: PIB press release†",
+   "flags": {
+    "recommended": "†",
+    "seats": "†"
+   },
+   "note": "Minimum 20% in Paper I, 10% in Paper II and 20% in Paper III"
+  },
+  {
+   "cycle": "CDS II 2019",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 45
+   },
+   "recommended": {
+    "ima": 106,
+    "ina": 76,
+    "afa": 14
+   },
+   "cutoff": {
+    "written": {
+     "ima": 134,
+     "ina": 122,
+     "afa": 148,
+     "ota_m": 95,
+     "ota_w": 95
+    },
+    "final": {
+     "ima": 258,
+     "ina": 245,
+     "afa": 272,
+     "ota_m": 176,
+     "ota_w": 179
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2019_cutoff.pdf p.1; recommended and seats: PIB press release, 1 Sep 2020†",
+   "flags": {
+    "recommended": "†",
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS I 2020",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 45,
+    "afa": 32
+   },
+   "recommended": null,
+   "cutoff": {
+    "written": {
+     "ima": 130,
+     "ina": 118,
+     "afa": 143,
+     "ota_m": 93,
+     "ota_w": 93
+    },
+    "final": {
+     "ima": 250,
+     "ina": 242,
+     "afa": 274,
+     "ota_m": 173,
+     "ota_w": 177
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2020_cutoff.pdf p.1; seats: scribd copy of UPSC's final-result press note*",
+   "flags": {
+    "seats": "*"
+   }
+  },
+  {
+   "cycle": "CDS II 2020",
+   "exam_date": null,
+   "seats": null,
+   "recommended": {
+    "ima": 71,
+    "ina": 49,
+    "afa": 9
+   },
+   "cutoff": {
+    "written": {
+     "ima": 139,
+     "ina": 134,
+     "afa": 152,
+     "ota_m": 97,
+     "ota_w": 97
+    },
+    "final": {
+     "ima": 263,
+     "ina": 257,
+     "afa": 279,
+     "ota_m": 179,
+     "ota_w": 178
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2020_cutoff.pdf p.1; recommended: PIB press release, 16 Jul 2021†",
+   "flags": {
+    "recommended": "†"
+   }
+  },
+  {
+   "cycle": "CDS I 2021",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 26,
+    "ota_m": 170,
+    "ota_w": 17
+   },
+   "recommended": {
+    "ima": 85,
+    "ina": 58,
+    "afa": 11,
+    "ota_m": 113,
+    "ota_w": 56,
+    "pc_unique": 106,
+    "all_unique": 225
+   },
+   "cutoff": {
+    "written": {
+     "ima": 145,
+     "ina": 136,
+     "afa": 158,
+     "ota_m": 107,
+     "ota_w": 107
+    },
+    "final": {
+     "ima": 268,
+     "ina": 260,
+     "afa": 281,
+     "ota_m": 189,
+     "ota_w": 191
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2021_cutoff.pdf p.1; cds_1_2021_marks.pdf; IMA/INA seats: PIB press release, 24 Dec 2021†; OTA seats: amarujala.com*",
+   "flags": {
+    "seats": {
+     "ima": "†",
+     "ina": "†",
+     "ota_m": "*",
+     "ota_w": "*"
+    }
+   }
+  },
+  {
+   "cycle": "CDS II 2021",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 22,
+    "afa": 32
+   },
+   "recommended": {
+    "ima": 81,
+    "ina": 47,
+    "afa": 14,
+    "ota_m": 139,
+    "ota_w": 75,
+    "pc_unique": 95,
+    "all_unique": 247
+   },
+   "cutoff": {
+    "written": {
+     "ima": 138,
+     "ina": 132,
+     "afa": 148,
+     "ota_m": 102,
+     "ota_w": 102
+    },
+    "final": {
+     "ima": 263,
+     "ina": 256,
+     "afa": 270,
+     "ota_m": 183,
+     "ota_w": 184
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2021_cutoff.pdf p.1; cds_2_2021_marks.pdf; seats: PIB press release, 3 Jun 2022†",
+   "flags": {
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS I 2022",
+   "exam_date": null,
+   "seats": null,
+   "recommended": {
+    "ima": 104,
+    "ina": 46,
+    "afa": 14,
+    "ota_m": 135,
+    "ota_w": 63,
+    "pc_unique": 113,
+    "all_unique": 246
+   },
+   "cutoff": {
+    "written": {
+     "ima": 136,
+     "ina": 128,
+     "afa": 147,
+     "ota_m": 100,
+     "ota_w": 100
+    },
+    "final": {
+     "ima": 258,
+     "ina": 256,
+     "afa": 269,
+     "ota_m": 181,
+     "ota_w": 184
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2022_cutoff.pdf p.1; cds_1_2022_marks.pdf"
+  },
+  {
+   "cycle": "CDS II 2022",
+   "exam_date": null,
+   "seats": {
+    "ima": 100
+   },
+   "recommended": {
+    "ima": 146,
+    "ina": 43,
+    "afa": 15,
+    "ota_m": 199,
+    "ota_w": 103,
+    "pc_unique": 150,
+    "all_unique": 360
+   },
+   "cutoff": {
+    "written": {
+     "ima": 126,
+     "ina": 118,
+     "afa": 136,
+     "ota_m": 98,
+     "ota_w": 98
+    },
+    "final": {
+     "ima": 249,
+     "ina": 248,
+     "afa": 258,
+     "ota_m": 180,
+     "ota_w": 179
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2022_cutoff.pdf p.1; cds_2_2022_marks.pdf; IMA seats: Ministry of Defence press note, 24 Apr 2023†",
+   "flags": {
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS I 2023",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 22
+   },
+   "recommended": {
+    "ima": 156,
+    "ina": 57,
+    "afa": 22,
+    "ota_m": 242,
+    "ota_w": 105,
+    "pc_unique": 168,
+    "all_unique": 399
+   },
+   "cutoff": {
+    "written": {
+     "ima": 132,
+     "ina": 122,
+     "afa": 142,
+     "ota_m": 101,
+     "ota_w": 101
+    },
+    "final": {
+     "ima": 257,
+     "ina": 247,
+     "afa": 266,
+     "ota_m": 181,
+     "ota_w": 184
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2023_cutoff.pdf p.1; cds_1_2023_marks.pdf; IMA/INA seats: PIB press release†",
+   "flags": {
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS II 2023",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 32,
+    "ota_m": 169,
+    "ota_w": 16
+   },
+   "recommended": {
+    "ima": 143,
+    "ina": 39,
+    "afa": 15,
+    "ota_m": 204,
+    "ota_w": 67,
+    "pc_unique": 159,
+    "all_unique": 332
+   },
+   "cutoff": {
+    "written": {
+     "ima": 127,
+     "ina": 110,
+     "afa": 136,
+     "ota_m": 104,
+     "ota_w": 104
+    },
+    "final": {
+     "ima": 250,
+     "ina": 237,
+     "afa": 259,
+     "ota_m": 185,
+     "ota_w": 188
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2023_cutoff.pdf p.1; cds_2_2023_marks.pdf; IMA/INA seats: UPSC/PIB press note, 22 Apr 2024†; OTA seats: republicworld.com and ssbcrack.com*",
+   "flags": {
+    "seats": {
+     "ima": "†",
+     "ina": "†",
+     "ota_m": "*",
+     "ota_w": "*"
+    }
+   }
+  },
+  {
+   "cycle": "CDS I 2024",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 32,
+    "afa": 32
+   },
+   "recommended": {
+    "ima": 158,
+    "ina": 44,
+    "afa": 35,
+    "ota_m": 470,
+    "ota_w": 120,
+    "pc_unique": 170,
+    "all_unique": 620
+   },
+   "cutoff": {
+    "written": {
+     "ima": 120,
+     "ina": 100,
+     "afa": 128,
+     "ota_m": 87,
+     "ota_w": 87
+    },
+    "final": {
+     "ima": 244,
+     "ina": 230,
+     "afa": 250,
+     "ota_m": 168,
+     "ota_w": 168
+    },
+    "subject_min_pct": 18
+   },
+   "source": "cds_1_2024_cutoff.pdf (scanned) p.1; cds_1_2024_marks.pdf · seats: PIB press release, 21 Oct 2024†",
+   "flags": {
+    "seats": "†"
+   }
+  },
+  {
+   "cycle": "CDS II 2024",
+   "exam_date": null,
+   "seats": {
+    "ima": 100,
+    "ina": 32,
+    "afa": 32,
+    "ota_m": 276,
+    "ota_w": 19,
+    "total": 459
+   },
+   "recommended": {
+    "ima": 223,
+    "ina": 89,
+    "afa": 37,
+    "ota_m": 510,
+    "ota_w": 64,
+    "pc_unique": 274,
+    "all_unique": 641
+   },
+   "cutoff": {
+    "written": {
+     "ima": 117,
+     "ina": 90,
+     "afa": 126,
+     "ota_m": 81,
+     "ota_w": 81
+    },
+    "final": {
+     "ima": 241,
+     "ina": 220,
+     "afa": 248,
+     "ota_m": 161,
+     "ota_w": 166
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2024_cutoff.pdf p.1; cds_2_2024_marks.pdf · seats: PIB press releases (IMA, INA, OTA)†; AFA: testbook.com*",
+   "flags": {
+    "seats": {
+     "ima": "†",
+     "ina": "†",
+     "afa": "*",
+     "ota_m": "†",
+     "ota_w": "†"
+    }
+   }
+  },
+  {
+   "cycle": "CDS I 2025",
+   "exam_date": "2025-04-13",
+   "seats": {
+    "ima": 100,
+    "ina": 32,
+    "afa": 32,
+    "ota_m": 275,
+    "ota_w": 18,
+    "total": 457
+   },
+   "recommended": {
+    "ima": 227,
+    "ina": 103,
+    "afa": 35,
+    "ota_m": 473,
+    "ota_w": 62,
+    "pc_unique": 286,
+    "all_unique": 608
+   },
+   "cutoff": {
+    "written": {
+     "ima": 120,
+     "ina": 104,
+     "afa": 128,
+     "ota_m": 81,
+     "ota_w": 81
+    },
+    "final": {
+     "ima": 243,
+     "ina": 230,
+     "afa": 253,
+     "ota_m": 163,
+     "ota_w": 171
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_1_2025_notification.pdf p.4; cds_1_2025_cutoff.pdf (scanned) p.1; cds_1_2025_marks.pdf"
+  },
+  {
+   "cycle": "CDS II 2025",
+   "exam_date": "2025-09-14",
+   "seats": {
+    "ima": 100,
+    "ina": 26,
+    "afa": 32,
+    "ota_m": 276,
+    "ota_w": 19,
+    "total": 453
+   },
+   "recommended": {
+    "ima": 190,
+    "ina": 85,
+    "afa": 27,
+    "ota_m": 455,
+    "ota_w": 28,
+    "pc_unique": 233,
+    "all_unique": 510
+   },
+   "cutoff": {
+    "written": {
+     "ima": 124.11,
+     "ina": 109.23,
+     "afa": 132.51,
+     "ota_m": 80.01,
+     "ota_w": 98.06
+    },
+    "final": {
+     "ima": 249.61,
+     "ina": 238.5,
+     "afa": 263.67,
+     "ota_m": 162.84,
+     "ota_w": 193.01
+    },
+    "subject_min_pct": 20
+   },
+   "source": "cds_2_2025_notification.pdf p.4; cds_2_2025_cutoff.pdf p.1; cds_2_2025_marks.pdf"
+  },
+  {
+   "cycle": "CDS I 2026",
+   "exam_date": "2026-04-12",
+   "seats": {
+    "ima": 100,
+    "ina": 26,
+    "afa": 32,
+    "ota_m": 275,
+    "ota_w": 18,
+    "total": 451
+   },
+   "recommended": {
+    "ima": 155,
+    "ina": 63,
+    "afa": 25
+   },
+   "written_qualified": {
+    "ima": 2601,
+    "ina": 770,
+    "afa": 640
+   },
+   "final_result_date": "2026-11-02",
+   "cutoff": null,
+   "source": "cds_1_2026_notification.pdf p.4; cds_1_2026_result.pdf p.1 (press note, 2 Nov 2026; OTA result and cut-offs not yet published)"
+  },
+  {
+   "cycle": "CDS II 2026",
+   "exam_date": "2026-09-13",
+   "seats": {
+    "ima": 100,
+    "ina": 26,
+    "afa": 32,
+    "ota_m": 275,
+    "ota_w": 18,
+    "total": 451
+   },
+   "recommended": null,
+   "cutoff": null,
+   "source": "cds_2_2026_notification.pdf p.5"
+  },
+  {
+   "cycle": "CDS I 2027",
+   "exam_date": "2027-04-11",
+   "seats": {
+    "ima": 100,
+    "ina": 26,
+    "afa": 32,
+    "ota_m": 275,
+    "ota_w": 18,
+    "total": 451
+   },
+   "recommended": null,
+   "cutoff": null,
+   "source": "cds_2027_notification.pdf p.5"
+  }
+ ],
+ "flag_notes": {
+  "*": "Not from UPSC's own files: taken from coaching, news or archive sites, because UPSC no longer publishes the original. Treat as indicative.",
+  "†": "From UPSC's final-result press note as published by the Press Information Bureau (PIB), Government of India, or the Ministry of Defence; not checked against the original PDF page."
+ },
+ "web_sources": [
+  [
+   "PIB: NDA & NA (I) 2016 final result",
+   "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=154001&reg=48&lang=2"
+  ],
+  [
+   "PIB: NDA & NA (II) 2016 final result",
+   "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=165639&reg=48&lang=2"
+  ],
+  [
+   "PIB: NDA & NA (I) 2017 final result",
+   "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=173812&reg=48&lang=2"
+  ],
+  [
+   "PIB: NDA & NA (II) 2017 final result",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1531708"
+  ],
+  [
+   "iasexamportal.com: copy of UPSC's NDA (I) 2017 cut-off file",
+   "https://iasexamportal.com/sites/default/files/cut-off-marks-nda-and-exam-i-2017.pdf"
+  ],
+  [
+   "ssbcrack.com: NDA 2 2017 cut-off marks",
+   "https://www.ssbcrack.com/2017/09/nda-2-2017-cut-off-marks-official.html"
+  ],
+  [
+   "byjusexamprep.com: NDA vacancies by year",
+   "https://byjusexamprep.com/nda-exam/nda-vacancy"
+  ],
+  [
+   "careers360.com: NDA 1 2018 final result (379 for 415)",
+   "https://news.careers360.com/nda-1-final-result-2018-announced-379-candidates-qualify-415-vacancies/amp"
+  ],
+  [
+   "careers360.com: NDA 2 2018 final result (520)",
+   "https://news.careers360.com/nda-2-result-2018-final-released-520-candidates-shortlisted"
+  ],
+  [
+   "careers360.com: NDA 2 2019 final result (662)",
+   "https://news.careers360.com/nda-2-2019-result-declared-check-here/amp"
+  ],
+  [
+   "careers360.com: NDA 2 2020 vacancies (413)",
+   "https://news.careers360.com/nda-2-application-form-2020-out-apply-online-for-413-posts/amp"
+  ],
+  [
+   "odishatv.in: NDA (II) 2020 final result (478)",
+   "https://odishatv.in/news/jobs/upsc-announces-nda-naval-academy-exam-ii-2020-final-result-check-full-list-115431"
+  ],
+  [
+   "iasexamportal.com: CDS 2016 cut-offs",
+   "https://iasexamportal.com/cds/cut-off/2016"
+  ],
+  [
+   "iasexamportal.com: CDS 2017 cut-offs",
+   "https://iasexamportal.com/cds/cut-off/2017"
+  ],
+  [
+   "ibtimes.co.in: CDS (I) 2016 OTA result",
+   "https://www.ibtimes.co.in/upsc-cds-examination-i-2016-results-declared-complete-list-qualified-candidates-713848"
+  ],
+  [
+   "PIB: CDS (II) 2016 final result",
+   "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=165578&reg=48&lang=2"
+  ],
+  [
+   "indianbureaucracy.com: CDS (I) 2017 final result",
+   "https://www.indianbureaucracy.com/combined-defence-services-examination-i-2017-final-result/"
+  ],
+  [
+   "business-standard.com: CDS (I) 2017 OTA result",
+   "https://business-standard.com/article/government-press-release/final-result-of-combined-defence-services-examination-i-2017-118020101674_1.html"
+  ],
+  [
+   "zeebiz.com: CDS (II) 2017 final result",
+   "https://zeebiz.com/india/news-upsc-cds-result-2018-combined-defence-services-examination-ii-2017-final-result-declared-47371"
+  ],
+  [
+   "scroll.in: CDS (I) 2018 final result",
+   "https://scroll.in/announcements/901535/scroll_in"
+  ],
+  [
+   "thequint.com: CDS (I) 2018 OTA result",
+   "https://www.thequint.com/news/education/upsc-declares-cds-i-2018-exam-final-results"
+  ],
+  [
+   "scroll.in: CDS (II) 2018 final result",
+   "https://scroll.in/announcements/922211/scroll_in"
+  ],
+  [
+   "scribd.com: UPSC CDS (II) 2018 OTA press note",
+   "https://www.scribd.com/document/424104523/FR-CDS-II-2018-OTA-Engl-pdf"
+  ],
+  [
+   "PIB: CDS (I) 2019 final result",
+   "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1593379&reg=48&lang=2"
+  ],
+  [
+   "PIB: CDS (II) 2019 final result",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1650385"
+  ],
+  [
+   "scribd.com: UPSC CDS (I) 2020 final-result press note",
+   "https://www.scribd.com/document/499108641/FR-CDS-I-20-Engl-050221"
+  ],
+  [
+   "PIB: CDS (II) 2020 final result",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1736200"
+  ],
+  [
+   "PIB: CDS (I) 2021 final result",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1784888"
+  ],
+  [
+   "amarujala.com: CDS (I) 2021 OTA vacancies",
+   "https://results.amarujala.com/results-alert/upsc-cds-1-final-result-2022-declared-upsc-gov-in-check-merit-list-here"
+  ],
+  [
+   "PIB: CDS (II) 2021 final result",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1830870&reg=48&lang=2"
+  ],
+  [
+   "Ministry of Defence: CDS (II) 2022 final result",
+   "https://Www.Mod.Gov.In/sites/default/files/pre6_25423.pdf"
+  ],
+  [
+   "PIB: CDS (I) 2023 final result",
+   "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1972130&reg=48&lang=2"
+  ],
+  [
+   "PIB: CDS (II) 2023 final result",
+   "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2018494&reg=3&lang=2"
+  ],
+  [
+   "ssbcrack.com: CDS 2 2023 OTA merit list (169 and 16 seats)",
+   "https://www.ssbcrack.com/?p=66540"
+  ],
+  [
+   "PIB: CDS (I) 2024 final result",
+   "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2066758&reg=3&lang=2"
+  ],
+  [
+   "PIB: CDS (II) 2024 final result",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115002&reg=3&lang=2"
+  ],
+  [
+   "PIB: CDS (II) 2024 OTA result",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=2130800"
+  ],
+  [
+   "testbook.com: CDS 2 2024 vacancies (AFA 32)",
+   "https://testbook.com/cds/vacancy"
+  ]
+ ]
+}

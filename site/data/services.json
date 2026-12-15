@@ -1,0 +1,651 @@
+{
+ "asof": "15 December 2026",
+ "top": [
+  {
+   "role": "Supreme Commander of the Armed Forces",
+   "name": "President Droupadi Murmu",
+   "note": "The Constitution (Article 53) vests the supreme command of the defence forces in the President."
+  },
+  {
+   "role": "Raksha Mantri (Defence Minister)",
+   "name": "Rajnath Singh",
+   "note": "Heads the Ministry of Defence."
+  },
+  {
+   "role": "Chief of Defence Staff",
+   "name": "General N S Raja Subramani",
+   "note": "India's third CDS, since 31 May 2026; also Secretary, Department of Military Affairs. The post was created in 2019; General Bipin Rawat was the first CDS."
+  }
+ ],
+ "services": [
+  {
+   "id": "army",
+   "name": "Indian Army",
+   "col": "var(--c-tgc)",
+   "chief": "General Dhiraj Seth",
+   "chiefRole": "Chief of the Army Staff (31st), since 30 June 2026",
+   "facts": [
+    [
+     "Army Day",
+     "15 January: in 1949 General K M Cariappa became the first Indian Commander-in-Chief"
+    ],
+    [
+     "Motto",
+     "Service Before Self"
+    ],
+    [
+     "Headquarters",
+     "New Delhi"
+    ],
+    [
+     "Commands",
+     "Six operational commands and the Army Training Command"
+    ],
+    [
+     "Ranks",
+     "Officers, Junior Commissioned Officers (JCOs), and other ranks (NCOs and sepoys)"
+    ]
+   ],
+   "history": "The Indian Army traces its modern form to 1895, when the three Presidency armies of Bengal, Bombay and Madras were merged. After Independence it fought the wars of 1947–48, 1962, 1965 and 1971 and the Kargil conflict of 1999, and it is one of the largest contributors to UN peacekeeping. It is organised into arms (such as infantry, armoured corps and artillery) and services (such as engineers, signals and the medical corps).",
+   "chain": [
+    [
+     "Army Headquarters",
+     "Chief of the Army Staff",
+     "General"
+    ],
+    [
+     "Command (6 operational, plus the Army Training Command)",
+     "General Officer Commanding-in-Chief",
+     "Lieutenant General"
+    ],
+    [
+     "Corps",
+     "General Officer Commanding",
+     "Lieutenant General"
+    ],
+    [
+     "Division",
+     "General Officer Commanding",
+     "Major General"
+    ],
+    [
+     "Brigade",
+     "Brigade Commander",
+     "Brigadier"
+    ],
+    [
+     "Battalion / Regiment",
+     "Commanding Officer",
+     "Colonel"
+    ],
+    [
+     "Company / Squadron / Battery",
+     "Officer Commanding",
+     "Lieutenant Colonel or Major"
+    ],
+    [
+     "Platoon / Troop",
+     "Platoon Commander / Troop Leader",
+     "Captain, Lieutenant or JCO"
+    ],
+    [
+     "Section / Detachment",
+     "Section Commander",
+     "NCO (Havildar)"
+    ]
+   ],
+   "chain_side": "Alongside the fighting chain, six Area headquarters (each under a Lieutenant General) and Sub Areas (under Major Generals) run the static, peacetime side, and the Army Training Command runs the training schools.",
+   "chain_src": "Indian Army website, 'Know Your Army: Organisation' chart (indianarmy.nic.in).",
+   "commands": [
+    [
+     "Northern Command",
+     "Udhampur"
+    ],
+    [
+     "Western Command",
+     "Chandimandir"
+    ],
+    [
+     "South Western Command",
+     "Jaipur"
+    ],
+    [
+     "Southern Command",
+     "Pune"
+    ],
+    [
+     "Central Command",
+     "Lucknow"
+    ],
+    [
+     "Eastern Command",
+     "Kolkata"
+    ],
+    [
+     "Army Training Command (ARTRAC)",
+     "Shimla"
+    ]
+   ],
+   "commands_src": "NIOS Military Studies (digital.nios.ac.in) and standard references.",
+   "arms": [
+    [
+     "Combat arms",
+     "Fight the enemy directly",
+     [
+      "Armoured Corps (tank regiments)",
+      "Infantry",
+      "Mechanised Infantry"
+     ]
+    ],
+    [
+     "Combat support arms",
+     "Fight alongside the combat arms",
+     [
+      "Regiment of Artillery",
+      "Corps of Army Air Defence",
+      "Army Aviation Corps",
+      "Corps of Engineers",
+      "Corps of Signals",
+      "Intelligence Corps"
+     ]
+    ],
+    [
+     "Services",
+     "Keep the Army supplied, mended and well",
+     [
+      "Army Service Corps",
+      "Army Medical Corps",
+      "Army Dental Corps",
+      "Military Nursing Service",
+      "Army Ordnance Corps",
+      "Corps of Electronics and Mechanical Engineers",
+      "Remount and Veterinary Corps",
+      "Army Education Corps",
+      "Judge Advocate General's Department",
+      "Army Postal Service",
+      "Corps of Military Police",
+      "Pioneer Corps",
+      "Defence Security Corps",
+      "Territorial Army"
+     ]
+    ]
+   ],
+   "arms_note": "A regiment in the infantry is a family of battalions that share a centre, badge, motto and recruiting tradition; its battalions serve in different brigades and divisions. In the armoured corps and artillery, a 'regiment' is a single unit the size of a battalion.",
+   "regiments": [
+    {
+     "name": "Madras Regiment",
+     "raised": "1758",
+     "centre": "Wellington, Tamil Nadu",
+     "motto": "Swadharme Nidhanam Shreyah",
+     "meaning": "It is a glory to die doing one's duty"
+    },
+    {
+     "name": "Punjab Regiment",
+     "raised": "1761",
+     "centre": "Ramgarh, Jharkhand",
+     "motto": "Sthal wa Jal",
+     "meaning": "By land and by sea"
+    },
+    {
+     "name": "Maratha Light Infantry",
+     "raised": "1768",
+     "centre": "Belagavi, Karnataka",
+     "motto": "Duty, Honour, Courage",
+     "meaning": ""
+    },
+    {
+     "name": "Rajputana Rifles",
+     "raised": "1775",
+     "centre": "Delhi Cantonment",
+     "motto": "Veer Bhogya Vasundhara",
+     "meaning": "The brave inherit the earth"
+    },
+    {
+     "name": "Rajput Regiment",
+     "raised": "1778",
+     "centre": "Fatehgarh, Uttar Pradesh",
+     "motto": "Sarvatra Vijay",
+     "meaning": "Victory everywhere"
+    },
+    {
+     "name": "The Grenadiers",
+     "raised": "1778",
+     "centre": "Jabalpur, Madhya Pradesh",
+     "motto": "Naam, Namak, Nishan",
+     "meaning": "Name, salt (loyalty) and the colours"
+    },
+    {
+     "name": "Jat Regiment",
+     "raised": "1795",
+     "centre": "Bareilly, Uttar Pradesh",
+     "motto": "Sangathan va Veerta",
+     "meaning": "Unity and valour"
+    },
+    {
+     "name": "Kumaon Regiment",
+     "raised": "1813",
+     "centre": "Ranikhet, Uttarakhand",
+     "motto": "Parakramo Vijayate",
+     "meaning": "Valour triumphs"
+    },
+    {
+     "name": "Mahar Regiment",
+     "raised": "1815",
+     "centre": "Saugor, Madhya Pradesh",
+     "motto": "Yash Sidhi",
+     "meaning": "Success and attainment"
+    },
+    {
+     "name": "1 Gorkha Rifles",
+     "raised": "1815",
+     "centre": "Subathu, Himachal Pradesh",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "3 Gorkha Rifles",
+     "raised": "1815",
+     "centre": "Varanasi, Uttar Pradesh",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "9 Gorkha Rifles",
+     "raised": "1817",
+     "centre": "Varanasi, Uttar Pradesh",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "Jammu & Kashmir Rifles",
+     "raised": "1821",
+     "centre": "Jabalpur, Madhya Pradesh",
+     "motto": "Prashata Ranvirta",
+     "meaning": "Valour in battle is praiseworthy"
+    },
+    {
+     "name": "8 Gorkha Rifles",
+     "raised": "1824",
+     "centre": "Shillong, Meghalaya",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "Sikh Regiment",
+     "raised": "1846",
+     "centre": "Ramgarh, Jharkhand",
+     "motto": "Nischay Kar Apni Jeet Karon",
+     "meaning": "With determination, I will be triumphant"
+    },
+    {
+     "name": "4 Gorkha Rifles",
+     "raised": "1857",
+     "centre": "Subathu, Himachal Pradesh",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "5 Gorkha Rifles (Frontier Force)",
+     "raised": "1858",
+     "centre": "Shillong, Meghalaya",
+     "motto": "Kayar Hunu Bhanda Marnu Ramro",
+     "meaning": "Better to die than be a coward"
+    },
+    {
+     "name": "Dogra Regiment",
+     "raised": "1877",
+     "centre": "Ayodhya (Faizabad), Uttar Pradesh",
+     "motto": "Kartavyam Anvatma",
+     "meaning": "Duty before death"
+    },
+    {
+     "name": "Garhwal Rifles",
+     "raised": "1887",
+     "centre": "Lansdowne, Uttarakhand",
+     "motto": "Yudhaya Krit Nischya",
+     "meaning": "Fight with determination"
+    },
+    {
+     "name": "Assam Regiment",
+     "raised": "1941",
+     "centre": "Shillong, Meghalaya",
+     "motto": "Assam Vikram",
+     "meaning": "Unique valour"
+    },
+    {
+     "name": "Bihar Regiment",
+     "raised": "1941",
+     "centre": "Danapur, Bihar",
+     "motto": "Karam Hi Dharam",
+     "meaning": "Work is worship"
+    },
+    {
+     "name": "Sikh Light Infantry",
+     "raised": "1944",
+     "centre": "Fatehgarh, Uttar Pradesh",
+     "motto": "Deg Teg Fateh",
+     "meaning": "Prosperity in peace, victory in war"
+    },
+    {
+     "name": "Parachute Regiment",
+     "raised": "1945",
+     "centre": "Bengaluru, Karnataka",
+     "motto": "Shatrujeet",
+     "meaning": "The conqueror"
+    },
+    {
+     "name": "Jammu & Kashmir Light Infantry",
+     "raised": "1947",
+     "centre": "Awantipora, Jammu & Kashmir",
+     "motto": "Balidanam Vir Lakshanam",
+     "meaning": "Sacrifice is the hallmark of the brave"
+    },
+    {
+     "name": "11 Gorkha Rifles",
+     "raised": "1948 (re-raised)",
+     "centre": "Lucknow, Uttar Pradesh",
+     "motto": "Yatraham Vijayastatra",
+     "meaning": "Where I am, there is victory"
+    },
+    {
+     "name": "Ladakh Scouts",
+     "raised": "1963",
+     "centre": "Leh, Ladakh",
+     "motto": "",
+     "meaning": ""
+    },
+    {
+     "name": "Naga Regiment",
+     "raised": "1970",
+     "centre": "Ranikhet, Uttarakhand",
+     "motto": "Parakramo Vijayate",
+     "meaning": "Valour triumphs"
+    },
+    {
+     "name": "Arunachal Scouts",
+     "raised": "2010",
+     "centre": "Pasighat, Arunachal Pradesh",
+     "motto": "",
+     "meaning": ""
+    },
+    {
+     "name": "Sikkim Scouts",
+     "raised": "2013",
+     "centre": "Lucknow, Uttar Pradesh",
+     "motto": "",
+     "meaning": ""
+    }
+   ],
+   "mech": [
+    {
+     "name": "Brigade of the Guards",
+     "raised": "1949",
+     "centre": "Kamptee, Maharashtra",
+     "motto": "Pahla Hamesha Pahla",
+     "meaning": "First always first"
+    },
+    {
+     "name": "Mechanised Infantry Regiment",
+     "raised": "1979",
+     "centre": "Ahmednagar, Maharashtra",
+     "motto": "Valour and Faith",
+     "meaning": ""
+    }
+   ],
+   "regiments_src": "* Mottos, years and centres from Testbook's infantry list, cross-checked against Wikipedia and SSBCrack; the Bihar Regiment's motto was formalised by Army Order 347/74. Scouts battalions have no separate motto listed.",
+   "sf": [
+    {
+     "name": "Para (Special Forces)",
+     "parent": "Parachute Regiment, Indian Army",
+     "raised": "Parachute Regiment 1945; first commando battalion (9 Para Commando) 1 July 1966",
+     "motto": "Shatrujeet (the conqueror)",
+     "id": "Maroon beret, Special Forces shoulder tab and the Balidan (sacrifice) badge",
+     "more": "About 15 Para (SF) battalions are listed in open sources in 2026, alongside airborne Para battalions. Soldiers and officers volunteer from across the Army, pass a probation of about 90 days, and earn the Balidan badge only after serving in operations."
+    }
+   ]
+  },
+  {
+   "id": "navy",
+   "name": "Indian Navy",
+   "col": "var(--c-ssc)",
+   "chief": "Admiral Krishna Swaminathan",
+   "chiefRole": "Chief of the Naval Staff, since 31 May 2026",
+   "facts": [
+    [
+     "Navy Day",
+     "4 December: marks Operation Trident, the 1971 missile-boat attack on Karachi harbour"
+    ],
+    [
+     "Motto",
+     "Sham No Varunah (May the Lord of the Waters be auspicious unto us)"
+    ],
+    [
+     "Headquarters",
+     "New Delhi"
+    ],
+    [
+     "Commands",
+     "Western (Mumbai), Eastern (Visakhapatnam) and Southern (Kochi, the training command)"
+    ],
+    [
+     "Ranks",
+     "Officers, and sailors from Seaman up to Master Chief Petty Officer"
+    ]
+   ],
+   "history": "The Navy's roots go back to the East India Company's marine force of 1612. It became the Royal Indian Navy in 1934 and the Indian Navy when India became a republic in 1950. It operates aircraft carriers, submarines, destroyers and frigates, and naval aviation, across the Arabian Sea, the Bay of Bengal and the wider Indian Ocean.",
+   "chain": [
+    [
+     "Naval Headquarters",
+     "Chief of the Naval Staff",
+     "Admiral"
+    ],
+    [
+     "Naval Command (Western, Eastern, Southern)",
+     "Flag Officer Commanding-in-Chief",
+     "Vice Admiral"
+    ],
+    [
+     "Fleet (Western Fleet, Eastern Fleet)",
+     "Flag Officer Commanding the Fleet",
+     "Rear Admiral"
+    ],
+    [
+     "Squadron / flotilla of ships",
+     "Senior officer of the squadron",
+     "Captain or Commodore"
+    ],
+    [
+     "Ship, submarine or air squadron",
+     "Commanding Officer",
+     "Captain, Commander or below, by size"
+    ]
+   ],
+   "chain_side": "Shore establishments (training schools, dockyards and bases) also report to the commands. The Andaman and Nicobar Command at Port Blair is a joint command of all three services.",
+   "chain_src": "* Command heads from adda247's list of commands (Flag Officers Commanding-in-Chief are Vice Admirals); fleet and ship levels from standard references.",
+   "commands": [
+    [
+     "Western Naval Command",
+     "Mumbai (Arabian Sea)"
+    ],
+    [
+     "Eastern Naval Command",
+     "Visakhapatnam (Bay of Bengal)"
+    ],
+    [
+     "Southern Naval Command",
+     "Kochi (training)"
+    ]
+   ],
+   "commands_src": "adda247 and standard references (*).",
+   "arms": [
+    [
+     "Officer branches",
+     "",
+     [
+      "Executive (seamanship, aviation, submarines, logistics, law and more)",
+      "Engineering",
+      "Electrical",
+      "Education",
+      "Medical"
+     ]
+    ],
+    [
+     "Sailors",
+     "",
+     [
+      "Seaman (Agniveer SSR and MR)",
+      "Technical trades: engineering and electrical",
+      "Aviation",
+      "Medical Assistants",
+      "Musicians and sports"
+     ]
+    ]
+   ],
+   "arms_note": "Officers join through NDA, CDS (Indian Naval Academy), the 10+2 B.Tech entry and the Navy's own graduate entries; sailors join as Agniveers.",
+   "sf": [
+    {
+     "name": "MARCOS (Marine Commando Force)",
+     "parent": "Indian Navy",
+     "raised": "February 1987, first as the Indian Marine Special Force",
+     "motto": "The Few, The Fearless",
+     "id": "Nicknamed 'Magarmach' (the crocodiles)",
+     "more": "Trained for operations at sea, from the sea and in rivers and lakes; volunteers come from serving naval personnel."
+    }
+   ]
+  },
+  {
+   "id": "iaf",
+   "name": "Indian Air Force",
+   "col": "var(--c-cds)",
+   "chief": "Air Chief Marshal Ashutosh Dixit",
+   "chiefRole": "Chief of the Air Staff (29th), since 31 October 2026",
+   "facts": [
+    [
+     "Air Force Day",
+     "8 October: the Air Force was formed on 8 October 1932"
+    ],
+    [
+     "Motto",
+     "Nabhah Sprisham Deeptam (Touch the sky with glory), from the Bhagavad Gita"
+    ],
+    [
+     "Headquarters",
+     "New Delhi"
+    ],
+    [
+     "Commands",
+     "Five operational commands, plus the Training and Maintenance commands"
+    ],
+    [
+     "Ranks",
+     "Officers, and airmen from Aircraftsman up to Master Warrant Officer"
+    ]
+   ],
+   "history": "The Air Force was formed in 1932 and became the Royal Indian Air Force in 1945; it dropped 'Royal' in 1950. It flies fighters, transports, helicopters and surveillance aircraft, runs air defence for the country, and its branches are Flying, Ground Duty (Technical) and Ground Duty (Non-Technical).",
+   "chain": [
+    [
+     "Air Headquarters (Vayu Bhawan)",
+     "Chief of the Air Staff",
+     "Air Chief Marshal"
+    ],
+    [
+     "Command (5 operational, Training, Maintenance)",
+     "Air Officer Commanding-in-Chief",
+     "Air Marshal"
+    ],
+    [
+     "Wing / Air Force Station",
+     "Air Officer Commanding or Station Commander",
+     "Air Commodore or Group Captain"
+    ],
+    [
+     "Squadron",
+     "Commanding Officer",
+     "Wing Commander"
+    ],
+    [
+     "Flight",
+     "Flight Commander",
+     "Squadron Leader"
+    ]
+   ],
+   "chain_side": "Each command runs the air bases in its region; the Training Command runs the Air Force Academy and the training schools, and the Maintenance Command the repair depots.",
+   "chain_src": "* Command and base levels from Cavalier's IAF commands page and standard references.",
+   "commands": [
+    [
+     "Western Air Command",
+     "New Delhi"
+    ],
+    [
+     "South Western Air Command",
+     "Gandhinagar"
+    ],
+    [
+     "Central Air Command",
+     "Prayagraj"
+    ],
+    [
+     "Eastern Air Command",
+     "Shillong"
+    ],
+    [
+     "Southern Air Command",
+     "Thiruvananthapuram"
+    ],
+    [
+     "Training Command",
+     "Bengaluru"
+    ],
+    [
+     "Maintenance Command",
+     "Nagpur"
+    ]
+   ],
+   "commands_src": "Wikipedia's list of IAF stations and coaching references (*).",
+   "arms": [
+    [
+     "Flying Branch",
+     "Pilots",
+     [
+      "Fighter",
+      "Transport",
+      "Helicopter"
+     ]
+    ],
+    [
+     "Ground Duty (Technical)",
+     "Engineers",
+     [
+      "Aeronautical Engineer (Electronics)",
+      "Aeronautical Engineer (Mechanical)"
+     ]
+    ],
+    [
+     "Ground Duty (Non-Technical)",
+     "Support",
+     [
+      "Weapon Systems",
+      "Administration",
+      "Logistics",
+      "Accounts",
+      "Education",
+      "Meteorology"
+     ]
+    ]
+   ],
+   "arms_note": "Branches as listed in the AFCAT 02/2026 notification (official). Airmen join as Agniveervayu (science, other subjects, musician) or as Non-Combatants.",
+   "sf": [
+    {
+     "name": "Garud Commando Force",
+     "parent": "Indian Air Force",
+     "raised": "2004 (first batch passed out in February 2004)",
+     "motto": "",
+     "id": "Garud winged badge and 'IAF GARUD' shoulder titles",
+     "more": "Protects air bases and carries out special operations, rescue and disaster relief for the Air Force; airmen volunteers stay in Garud units for their whole careers."
+    }
+   ]
+  }
+ ],
+ "src": "Leadership as of 15 December 2026: PIB (Ministry of Defence) for General Dhiraj Seth taking over on 30 June 2026; All India Radio News (newsonair.gov.in) for Air Chief Marshal Ashutosh Dixit on 31 October 2026; news reports of the Ministry of Defence announcement for General N S Raja Subramani and Admiral Krishna Swaminathan taking over on 31 May 2026. History, days, mottos and commands: the services' own websites and standard references (*), not checked line by line here.",
+ "sf_src": "* Special forces details from Wikipedia, SSBCrack and SSBCrack Exams; numbers of battalions and mottos are not published by the services."
+}

@@ -1,0 +1,1118 @@
+{
+ "updated": "2026-12-15",
+ "regions": [
+  {
+   "k": "wh",
+   "label": "Jammu & Kashmir, Himachal Pradesh or Punjab hills",
+   "army": "Western Himalayan"
+  },
+  {
+   "k": "uk",
+   "label": "Garhwal or Kumaon (Uttarakhand)",
+   "army": "Western Himalayan"
+  },
+  {
+   "k": "ne",
+   "label": "Sikkim, Assam, the North East or the Darjeeling/Kalimpong hills",
+   "army": "Eastern Himalayan"
+  },
+  {
+   "k": "wp",
+   "label": "Punjab, Haryana, Chandigarh, Delhi, Rajasthan or western UP",
+   "army": "Western Plains"
+  },
+  {
+   "k": "ep",
+   "label": "Eastern UP, Bihar, West Bengal, Jharkhand or Odisha",
+   "army": "Eastern Plains"
+  },
+  {
+   "k": "ce",
+   "label": "Madhya Pradesh, Chhattisgarh, Gujarat, Maharashtra, Dadra & Nagar Haveli or Daman & Diu",
+   "army": "Central"
+  },
+  {
+   "k": "so",
+   "label": "Andhra Pradesh, Telangana, Karnataka, Tamil Nadu, Kerala, Goa or Puducherry",
+   "army": "Southern"
+  },
+  {
+   "k": "gorkha",
+   "label": "Gorkha (Nepalese or Indian)",
+   "army": "Special: Gorkhas"
+  },
+  {
+   "k": "ladakh",
+   "label": "Ladakh",
+   "army": "Special: Ladakhi"
+  },
+  {
+   "k": "anl",
+   "label": "Andaman & Nicobar or Lakshadweep (local)",
+   "army": "Special: island locals"
+  },
+  {
+   "k": "tribal",
+   "label": "A recognised tribal area",
+   "army": "Special: tribals"
+  }
+ ],
+ "army_heights": {
+  "note": "Join Indian Army, 'Eligibility criteria for Agniveer recruitment' and 'for regular cadre', read 15 Dec 2026. Telangana is listed under Southern by the ARO Secunderabad notice for RY 2027. Women Military Police: 162 cm, 4 cm less (158) for the North East, Gorkhas, Garhwalis, Ladakhis and tribals; Kumaonis are not listed, so Uttarakhand shows as 'check'.",
+  "gd": {
+   "wh": 163,
+   "uk": 163,
+   "ne": 160,
+   "wp": 170,
+   "ep": 169,
+   "ce": 168,
+   "so": 166,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": 162
+  },
+  "tech": {
+   "wh": 163,
+   "uk": 163,
+   "ne": 157,
+   "wp": 170,
+   "ep": 169,
+   "ce": 167,
+   "so": 165,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": 162
+  },
+  "clk": {
+   "wh": 162,
+   "uk": 162,
+   "ne": 160,
+   "wp": 162,
+   "ep": 162,
+   "ce": 162,
+   "so": 162,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": 162
+  },
+  "na": {
+   "wh": 163,
+   "uk": 163,
+   "ne": 157,
+   "wp": 170,
+   "ep": 169,
+   "ce": 167,
+   "so": 165,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": 162
+  },
+  "haved": {
+   "wh": 162,
+   "uk": 162,
+   "ne": 160,
+   "wp": 162,
+   "ep": 162,
+   "ce": 162,
+   "so": 162,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": null
+  },
+  "rt": {
+   "wh": 160,
+   "uk": 160,
+   "ne": 160,
+   "wp": 160,
+   "ep": 160,
+   "ce": 160,
+   "so": 160,
+   "gorkha": 157,
+   "ladakh": 157,
+   "anl": 155,
+   "tribal": 160
+  },
+  "wmp": {
+   "wh": 162,
+   "uk": null,
+   "ne": 158,
+   "wp": 162,
+   "ep": 162,
+   "ce": 162,
+   "so": 162,
+   "gorkha": 158,
+   "ladakh": 158,
+   "anl": 162,
+   "tribal": 158
+  },
+  "chest": 77
+ },
+ "navy_heights": {
+  "base": 157,
+  "wh": 157,
+  "uk": 152,
+  "ne": 152,
+  "wp": 157,
+  "ep": 157,
+  "ce": 157,
+  "so": 157,
+  "gorkha": 152,
+  "ladakh": 155,
+  "anl": 155,
+  "tribal": 157,
+  "note": "Join Indian Navy, selection procedure for Agniveer (SSR) and (MR): 157 cm for men and women; 155 for tribals from Ladakh and for Andaman & Nicobar, Lakshadweep and Minicoy; 152 for Gorkhas (Nepali), Assamese, Garhwali, Kumaoni and Uttarakhand, and for Bhutan, Sikkim and the North East. The 155 cm figure for Ladakh is for tribals from Ladakh."
+ },
+ "iaf_heights": {
+  "base": 152,
+  "wh": 152,
+  "uk": 147,
+  "ne": 147,
+  "wp": 152,
+  "ep": 152,
+  "ce": 152,
+  "so": 152,
+  "gorkha": 152,
+  "ladakh": 152,
+  "anl": null,
+  "tribal": 152,
+  "musician_m": 162,
+  "note": "CASB Agniveervayu eligibility page and Intake 02/2027 advertisement: 152 cm (men and women); 147 cm for the North East and hilly regions of Uttarakhand; 150 cm for Lakshadweep. Musicians (men) 162 cm. The 150 cm figure is for Lakshadweep only; Andaman & Nicobar is not listed."
+ },
+ "intakes": {
+  "army_ry2027": {
+   "name": "Army Agniveer, recruiting year 2027",
+   "open": "2026-02-13",
+   "close": "2026-04-01",
+   "exam": "Online exam 1–15 June 2026 (tentative)",
+   "dob_from": "2005-07-01",
+   "dob_to": "2009-07-01",
+   "age": "17½–22",
+   "src": "ARO Secunderabad notification for RY 2027 (official copy on telangana.gov.in) and HQ Recruiting Zone Jaipur notification for Agniveer GD Women Military Police RY 2027"
+  },
+  "iaf_022027": {
+   "name": "Agniveervayu Intake 02/2027",
+   "open": "2026-07-06",
+   "close": "2026-07-26",
+   "exam": "Online exam 22–23 September 2026",
+   "dob_from": "2005-07-01",
+   "dob_to": "2010-01-01",
+   "age": "17½ at enrolment; upper limit 22 at enrolment",
+   "src": "IAF advertisement 'Advt Agniveervayu 02 of 27' on iafrecruitment.edcil.co.in"
+  },
+  "navy_inet2026": {
+   "name": "Navy INET 2026 (Agniveer SSR/MR 01/2027 and 02/2027)",
+   "open": "2026-03-14",
+   "close": "2026-04-06",
+   "exam": "",
+   "age": "17½–22 on the day of enrolment",
+   "src": "Dates from news and coaching reports of the INET 2026 notice (*); age from joinindiannavy.gov.in",
+   "flag": "*"
+  },
+  "iaf_012027": {
+   "name": "Agniveervayu Intake 01/2027",
+   "open": "2026-01-12",
+   "close": "2026-02-01",
+   "dob_from": "2006-01-01",
+   "dob_to": "2009-07-01",
+   "src": "IAF advertisement 'Advt Agniveervayu 01 of 27' (copy on meghalaya.gov.in)"
+  },
+  "iaf_nc012027": {
+   "name": "Agniveervayu Non-Combatant Intake 01/2027",
+   "open": "",
+   "close": "2026-08-17",
+   "dob_from": "2005-01-01",
+   "dob_to": "2009-07-01",
+   "exam": "Written test, fitness test and stream suitability test at the Air Force station you apply to",
+   "src": "IAF 'Information Brochure for Applicants, Agniveervayu Non-Combatant, Intake 01/2027' (applications by post or drop box to Air Force stations; last date 17 Aug 2026)"
+  }
+ },
+ "entries": [
+  {
+   "id": "A-GD",
+   "svc": "army",
+   "name": "Agniveer General Duty",
+   "short": "Army GD",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "gd",
+   "edu": "Class 10 with 45% aggregate in five basic subjects and at least 33% in each (Gorkhas: simple pass).",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge",
+      15
+     ],
+     [
+      "General Science",
+      15
+     ],
+     [
+      "Maths",
+      15
+     ],
+     [
+      "Logical Reasoning",
+      5
+     ]
+    ]
+   },
+   "pft": "army_m",
+   "rule": {
+    "min": 10,
+    "agg10": 45,
+    "min10": 33
+   },
+   "phys": "Height by region (Plains 169–170 cm, Central 168, Southern 166, Himalayan 160–163, Gorkhas and Ladakhis 157). Chest 77 cm; weight in proportion to height and age. The Brigade of Guards and Corps of Military Police need 173 cm, Medium Artillery 170 cm. Outstanding sportsmen: 2 cm height, 3 cm chest and 5 kg relaxation. Sons of serving soldiers get no physical relaxation as Agniveers.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "A-TECH",
+   "svc": "army",
+   "name": "Agniveer Technical",
+   "short": "Army Technical",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "tech",
+   "edu": "Class 12 Science with Physics, Chemistry, Maths and English: 50% aggregate and 40% in each. Also open via Class 12 PCME plus a one-year ITI (NSQF 4+); Class 10 (50%, 40% in English, Maths, Science) plus a two-year ITI or a 2–3 year diploma in listed trades; or a two-year vocational course (NEP 2020) with Physics and Maths as non-vocational subjects and 50% aggregate, in the science and tech fields listed in the notification.",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge & Reasoning",
+      10
+     ],
+     [
+      "Maths",
+      15
+     ],
+     [
+      "Physics",
+      15
+     ],
+     [
+      "Chemistry",
+      10
+     ]
+    ]
+   },
+   "pft": "army_m_qualify",
+   "rule": {
+    "min": 12,
+    "pcm": true,
+    "agg12": 50,
+    "min12": 40
+   },
+   "phys": "Height by region (Plains 169–170 cm, Central 167, Southern 165, Himalayan 157–163). Chest 77 cm (76 cm in the Central region); weight in proportion to height and age.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "A-CLK",
+   "svc": "army",
+   "name": "Agniveer Clerk (Office Assistant) / Store Keeper Technical",
+   "short": "Army Clerk/SKT",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "clk",
+   "edu": "Class 12 in any stream with 60% aggregate and 50% in each subject; 50% in English and in Maths, Accounts or Book Keeping is mandatory.",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge",
+      5
+     ],
+     [
+      "General Science",
+      5
+     ],
+     [
+      "Maths",
+      10
+     ],
+     [
+      "Computer Science",
+      5
+     ],
+     [
+      "General English",
+      25
+     ]
+    ]
+   },
+   "extra": "Typing at 30 words a minute in English is tested during the online exam.",
+   "pft": "army_m_qualify",
+   "rule": {
+    "min": 12,
+    "agg12": 60,
+    "min12": 50,
+    "maths_or_accts": true
+   },
+   "phys": "162 cm, or your region's own standard where it is lower (Gorkhas and Ladakhis 157, island locals 155). Chest 77 cm; weight in proportion to height and age.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "A-TDN10",
+   "svc": "army",
+   "name": "Agniveer Tradesmen (Class 10)",
+   "short": "Army Tradesmen 10th",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "gd",
+   "edu": "Class 10 simple pass: no aggregate needed, but at least 33% in each subject.",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge",
+      15
+     ],
+     [
+      "Logical Reasoning",
+      5
+     ],
+     [
+      "General Science",
+      15
+     ],
+     [
+      "Maths",
+      15
+     ]
+    ]
+   },
+   "pft": "army_m",
+   "rule": {
+    "min": 10,
+    "min10": 33
+   },
+   "phys": "Height as for General Duty in your region; chest 76 cm and weight 2 kg below the regional standard.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "A-TDN8",
+   "svc": "army",
+   "name": "Agniveer Tradesmen (Class 8)",
+   "short": "Army Tradesmen 8th",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "gd",
+   "edu": "Class 8 simple pass with at least 33% in each subject.",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge",
+      15
+     ],
+     [
+      "Logical Reasoning",
+      5
+     ],
+     [
+      "General Science",
+      15
+     ],
+     [
+      "Maths",
+      15
+     ]
+    ]
+   },
+   "pft": "army_m",
+   "rule": {
+    "min": 8
+   },
+   "phys": "Height as for General Duty in your region; chest 76 cm and weight 2 kg below the regional standard.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "A-WMP",
+   "svc": "army",
+   "name": "Agniveer General Duty, Women Military Police",
+   "short": "Army Women MP",
+   "sex": "F",
+   "scheme": "agnipath",
+   "intake": "army_ry2027",
+   "hcol": "wmp",
+   "edu": "Class 10 with 45% aggregate and at least 33% in each subject (grading boards: D grade or better in each subject and C2 or better overall). Indian Gorkhas: simple pass.",
+   "extra": "Widowed, divorced or legally separated women without children are eligible. Widows of defence personnel who died in harness may apply up to age 30, even with children, if not remarried.",
+   "exam": {
+    "q": 50,
+    "mins": 60,
+    "parts": [
+     [
+      "General Knowledge",
+      15
+     ],
+     [
+      "General Science",
+      15
+     ],
+     [
+      "Maths",
+      15
+     ],
+     [
+      "Logical Reasoning",
+      5
+     ]
+    ]
+   },
+   "pft": "army_f",
+   "rule": {
+    "min": 10,
+    "agg10": 45,
+    "min10": 33
+   },
+   "phys": "162 cm (4 cm less in the dispensation areas named in the notification); weight in proportion to height and age. Widows of defence personnel who died in harness: 2 cm and 2 kg relaxation. Outstanding sportswomen: 2 cm and 5 kg.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "N-SSR",
+   "svc": "navy",
+   "name": "Agniveer (SSR)",
+   "short": "Navy SSR",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "intake": "navy_inet2026",
+   "navy": true,
+   "edu": "Class 12 with Maths and Physics and 50% aggregate; or a three-year engineering diploma (50%); or a two-year vocational course with Physics and Maths (50%).",
+   "pft": "navy",
+   "rule": {
+    "min": 12,
+    "pm": true,
+    "agg12": 50
+   },
+   "agemin": 17.5,
+   "agemax": 22
+  },
+  {
+   "id": "N-MR",
+   "svc": "navy",
+   "name": "Agniveer (MR)",
+   "short": "Navy MR",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "intake": "navy_inet2026",
+   "navy": true,
+   "edu": "Class 10 with 50% aggregate.",
+   "pft": "navy",
+   "rule": {
+    "min": 10,
+    "agg10": 50
+   },
+   "agemin": 17.5,
+   "agemax": 22
+  },
+  {
+   "id": "N-APP",
+   "svc": "navy",
+   "name": "Agniveer (Apprentice)",
+   "short": "Navy Apprentice",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "intake": "navy_inet2026",
+   "navy": true,
+   "edu": "Class 10 with 50% aggregate and a three-year AICTE diploma with 50% in listed engineering or electrical streams.",
+   "pft": "navy",
+   "rule": {
+    "min": "diploma",
+    "agg10": 50
+   },
+   "agemin": 17.5,
+   "agemax": 22
+  },
+  {
+   "id": "N-MED",
+   "svc": "navy",
+   "name": "Sailor, SSR (Medical Assistant)",
+   "short": "Navy Medical Asst",
+   "sex": "M",
+   "scheme": "regular",
+   "intake": "navy_inet2026",
+   "navy": true,
+   "edu": "Class 12 with Physics, Chemistry and Biology: 50% aggregate and 40% in each subject.",
+   "pft": "navy",
+   "rule": {
+    "min": 12,
+    "pcb": true,
+    "agg12": 50,
+    "min12": 40
+   },
+   "agemin": 17.5,
+   "agemax": 21,
+   "unmarried": true,
+   "extra": "A regular sailor entry, not Agnipath: unmarried men only, initial engagement of 20 years. Stipend of ₹14,600 a month in training, then pay level 3 (₹21,700–69,100) plus MSP of ₹5,200 and DA. Source: Navy advertisement for SSR (Medical) 02/2025 and 02/2026 batches (sailornavy.cdac.in)."
+  },
+  {
+   "id": "V-SCI",
+   "svc": "iaf",
+   "name": "Agniveervayu (Science subjects)",
+   "short": "Agniveervayu Science",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "intake": "iaf_022027",
+   "iaf": true,
+   "edu": "Class 12 with Maths, Physics and English: 50% aggregate and 50% in English. Also open via a three-year engineering diploma or a two-year vocational course with Physics and Maths (50% aggregate, 50% English).",
+   "pft": "iaf",
+   "rule": {
+    "min": 12,
+    "pm": true,
+    "agg12": 50,
+    "eng12": 50
+   },
+   "intakes": [
+    "iaf_012027",
+    "iaf_022027"
+   ]
+  },
+  {
+   "id": "V-OTH",
+   "svc": "iaf",
+   "name": "Agniveervayu (Other than science)",
+   "short": "Agniveervayu Other",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "intake": "iaf_022027",
+   "iaf": true,
+   "edu": "Class 12 in any stream with 50% aggregate and 50% in English, or a two-year vocational course (50%, 50% English).",
+   "pft": "iaf",
+   "rule": {
+    "min": 12,
+    "agg12": 50,
+    "eng12": 50
+   },
+   "intakes": [
+    "iaf_012027",
+    "iaf_022027"
+   ]
+  },
+  {
+   "id": "V-NC",
+   "svc": "iaf",
+   "name": "Agniveervayu Non-Combatant (Hospitality or Housekeeping)",
+   "short": "IAF Non-Combatant",
+   "sex": "M",
+   "scheme": "agnipath",
+   "intake": "iaf_nc012027",
+   "hfix": {
+    "M": 152
+   },
+   "edu": "Class 10 pass from a recognised board. Work in the Hospitality stream (cooking, kitchen, serving) or the Housekeeping stream (cleaning, gardening, laundry, barbering, tailoring, leather and shoe repair).",
+   "exam": {
+    "q": 30,
+    "unit": "marks",
+    "parts": [
+     [
+      "General English (Class 10)",
+      15
+     ],
+     [
+      "General Knowledge (Class 10)",
+      15
+     ]
+    ]
+   },
+   "extra": "Apply on paper, by post or drop box, at an Air Force station. Pass mark 15 of 30 with at least 5 in each subject; then a 1.6 km run in 7 minutes, 10 push-ups, 10 sit-ups and 20 squats (one minute each), and a stream suitability test. Pension rules for non-combatants need 20 years' service.",
+   "rule": {
+    "min": 10
+   }
+  },
+  {
+   "id": "V-MUS",
+   "svc": "iaf",
+   "name": "Agniveervayu Musician",
+   "short": "IAF Musician",
+   "sex": "MF",
+   "scheme": "agnipath",
+   "agemin": 17.5,
+   "agemax": 22,
+   "hfix": {
+    "M": 162
+   },
+   "iaf": true,
+   "edu": "Class 10 pass, plus proficiency in music (tempo, pitch, singing one complete song, reading a notation) and in one instrument from the Air Force's List A (wind and brass) or List B (keyboard, guitar, strings, drums, Indian classical); a Grade 5 music certificate, a classical music diploma, or certificates of participation or awards.",
+   "extra": "Selected through a musician recruitment rally, not an online exam. Eyesight 6/12 each eye correctable to 6/6; chest 77 cm with 5 cm expansion for men. Unmarried for all four years.",
+   "rule": {
+    "min": 10
+   }
+  },
+  {
+   "id": "R-NA",
+   "svc": "army",
+   "name": "Soldier Technical Nursing Assistant / Nursing Assistant Veterinary",
+   "short": "Army Nursing Asst",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "na",
+   "agerange": [
+    17.5,
+    23
+   ],
+   "edu": "Class 12 Science with Physics, Chemistry, Biology and English: 50% aggregate and 40% in each.",
+   "exam": {
+    "q": 50,
+    "parts": [
+     [
+      "General Knowledge",
+      10
+     ],
+     [
+      "Maths",
+      5
+     ],
+     [
+      "Physics",
+      5
+     ],
+     [
+      "Biology",
+      15
+     ],
+     [
+      "Chemistry",
+      15
+     ]
+    ]
+   },
+   "rule": {
+    "min": 12,
+    "pcb": true,
+    "agg12": 50,
+    "min12": 40
+   },
+   "phys": "Height by region (Plains 169–170 cm, Central 167, Southern 165, Himalayan 157–163). Chest 77 cm (76 cm in the Central region); weight in proportion to height and age. Sons of serving soldiers or ex-servicemen: 2 cm height, 1 cm chest, 2 kg relaxation.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "R-PHA",
+   "svc": "army",
+   "name": "Sepoy Pharma (Army Medical Corps)",
+   "short": "Army Sepoy Pharma",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "na",
+   "agerange": [
+    19,
+    25
+   ],
+   "edu": "Class 12 with Physics, Chemistry, Biology and English, plus a D Pharma with 55% (or B Pharma with 50%), registered with a State Pharmacy Council or the Pharmacy Council of India.",
+   "exam": {
+    "q": 100,
+    "parts": [
+     [
+      "General Knowledge",
+      25
+     ],
+     [
+      "English",
+      25
+     ],
+     [
+      "Pharmacy I",
+      30
+     ],
+     [
+      "Pharmacy II",
+      20
+     ]
+    ]
+   },
+   "rule": {
+    "min": "pharma"
+   },
+   "phys": "Height by region (Plains 169–170 cm, Central 167, Southern 165, Himalayan 157–163). Chest 77 cm; weight in proportion to height and age. Sons of serving soldiers or ex-servicemen: 2 cm height, 1 cm chest, 2 kg relaxation.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "R-SAC",
+   "svc": "army",
+   "name": "Havildar Surveyor Automated Cartographer",
+   "short": "Army Havildar SAC",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "gd",
+   "agerange": [
+    20,
+    25
+   ],
+   "edu": "BA/BSc with Maths, or a BE/BTech in Civil, Electronic, Electrical, Instrumentation, Mechanical, Computer Technology or Computer Science; and in both cases Class 12 with Physics, Chemistry and Maths (50% in each).",
+   "exam": {
+    "q": 100,
+    "parts": [
+     [
+      "Maths",
+      50
+     ],
+     [
+      "Physics",
+      25
+     ],
+     [
+      "Chemistry",
+      25
+     ]
+    ]
+   },
+   "rule": {
+    "min": "grad"
+   },
+   "phys": "As for Soldier General Duty in your region, or as the notification sets. Chest 77 cm.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "R-HED",
+   "svc": "army",
+   "name": "Havildar Education (IT/Cyber, Info Ops, Linguist)",
+   "short": "Army Havildar Education",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "haved",
+   "agerange": [
+    20,
+    25
+   ],
+   "edu": "Graduation or post-graduation with 50% in listed subjects, in one of three streams. IT/Cyber: IT, CS, cyber security, data science, AI & ML, BCA/MCA and similar. Info Ops: IT, CS, mass communication, journalism, psychology, sociology, public administration, political science, military studies. Linguist: a degree in a listed foreign language (Chinese, Russian, Arabic and others) or English with a diploma in one. Priority-I degrees add 30 bonus marks; Maths, Physics, Chemistry and Electronics graduates can apply as Priority-II.",
+   "exam": {
+    "q": 100,
+    "parts": [
+     [
+      "Paper 1: GK, English, Maths, Reasoning",
+      50
+     ],
+     [
+      "Paper 2: IT/Cyber (or Electronics, Chemistry, Physics, Maths)",
+      50
+     ]
+    ]
+   },
+   "rule": {
+    "min": "grad"
+   },
+   "phys": "162 cm (160 Eastern Himalayan, 157 Gorkhas and Ladakhis, 155 island locals, 165 island settlers). Chest 77 cm. Weight at least 48 kg in the Himalayan regions and for Gorkhas, 50 kg elsewhere.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "R-RT",
+   "svc": "army",
+   "name": "JCO Religious Teacher",
+   "short": "Army JCO RT",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "rt",
+   "agerange": [
+    25,
+    34
+   ],
+   "edu": "Graduation (Pandit: Shastri/Acharya in Sanskrit) plus the religious qualification of the denomination: Karam Kand, Gyani, Alim/Adeeb-e-Mahir, ordination as priest or monk.",
+   "exam": {
+    "q": 100,
+    "parts": [
+     [
+      "Paper I: General Awareness",
+      50
+     ],
+     [
+      "Paper II: own denomination",
+      50
+     ]
+    ]
+   },
+   "rule": {
+    "min": "grad"
+   },
+   "phys": "160 cm (157 for Gorkhas and Ladakhis, 155 for island locals). Chest 77 cm; weight in proportion to height and age.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  },
+  {
+   "id": "R-CAT",
+   "svc": "army",
+   "name": "JCO Catering (Army Service Corps)",
+   "short": "Army JCO Catering",
+   "sex": "M",
+   "scheme": "regular",
+   "hcol": "gd",
+   "agerange": [
+    21,
+    27
+   ],
+   "edu": "Class 12 plus a diploma or certificate of one year or more in Cookery or Hotel Management & Catering Technology from a recognised university, Food Craft Institute or IHM; working knowledge of English or Hindi.",
+   "exam": {
+    "q": 100,
+    "parts": [
+     [
+      "Catering",
+      100
+     ]
+    ]
+   },
+   "rule": {
+    "min": "catering"
+   },
+   "phys": "As for Soldier General Duty in your region, or as the notification sets. Chest 77 cm.",
+   "phys_src": "Join Indian Army eligibility pages (Agniveer and regular cadre), joinindianarmy.nic.in, read 15 Dec 2026."
+  }
+ ],
+ "pft": {
+  "army_m": {
+   "label": "Army men",
+   "run": [
+    [
+     330,
+     60
+    ],
+    [
+     345,
+     48
+    ],
+    [
+     360,
+     36
+    ],
+    [
+     375,
+     24
+    ]
+   ],
+   "pull": [
+    [
+     10,
+     40
+    ],
+    [
+     9,
+     33
+    ],
+    [
+     8,
+     27
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     6,
+     16
+    ]
+   ],
+   "ditch": "9 ft",
+   "bal": true,
+   "note": "Run and pull-up marks count towards merit."
+  },
+  "army_m_qualify": {
+   "label": "Army men (Technical, Clerk/SKT)",
+   "run": [
+    [
+     375,
+     0
+    ]
+   ],
+   "pullmin": 6,
+   "ditch": "9 ft",
+   "bal": true,
+   "note": "Technical and Clerk/Store Keeper candidates only need to qualify in each test."
+  },
+  "army_f": {
+   "label": "Army women (Military Police)",
+   "run": [
+    [
+     450,
+     60
+    ],
+    [
+     480,
+     48
+    ]
+   ],
+   "pull": [
+    [
+     5,
+     40
+    ],
+    [
+     4,
+     33
+    ],
+    [
+     3,
+     27
+    ],
+    [
+     2,
+     21
+    ],
+    [
+     1,
+     16
+    ]
+   ],
+   "ditch": "7 ft",
+   "bal": true
+  },
+  "navy": {
+   "label": "Navy",
+   "m": {
+    "run": 390,
+    "squats": 20,
+    "pushups": 15,
+    "situps": 15
+   },
+   "f": {
+    "run": 480,
+    "squats": 15,
+    "pushups": 10,
+    "situps": 10
+   }
+  },
+  "iaf": {
+   "label": "Air Force",
+   "m": {
+    "run": 420,
+    "pushups": 10,
+    "situps": 10,
+    "squats": 20,
+    "each": "1 minute each"
+   },
+   "f": {
+    "run": 480,
+    "situps": 10,
+    "squats": 15,
+    "each": "sit-ups in 1 min 30 s, squats in 1 min"
+   }
+  }
+ },
+ "army_bonus": [
+  [
+   "Son/daughter of a serving soldier, ex-serviceman, war widow or widow of an ex-serviceman",
+   20
+  ],
+  [
+   "Represented India at international level (sport)",
+   20
+  ],
+  [
+   "Represented state at senior/junior national level with a medal or top-8 team finish",
+   15
+  ],
+  [
+   "Inter-university medal or top-6 team finish",
+   10
+  ],
+  [
+   "Khelo India Games state representation with a medal or top-6 team finish",
+   10
+  ],
+  [
+   "District at state level with a medal or top-4 team finish",
+   5
+  ],
+  [
+   "All India School Games Federation state team with a medal or top-6",
+   5
+  ],
+  [
+   "NCC 'A' certificate",
+   5
+  ],
+  [
+   "NCC 'B' certificate",
+   10
+  ],
+  [
+   "NCC 'C' certificate (GD; 15 for other categories)",
+   20
+  ],
+  [
+   "NCC 'C' plus Republic Day Parade (GD; 20 for others)",
+   25
+  ],
+  [
+   "Office Assistant/SKT only: NIELIT 'O' level (IT) with a higher NIELIT level ('A', 'B' or 'C')",
+   15
+  ],
+  [
+   "Technical only: Class 10 + two-year ITI",
+   20
+  ],
+  [
+   "Technical only: Class 10 + 2/3-year diploma",
+   30
+  ],
+  [
+   "Technical only: Class 12 + one-year ITI",
+   30
+  ],
+  [
+   "Technical only: Class 12 + two-year ITI",
+   40
+  ],
+  [
+   "Technical only: Class 12 + diploma",
+   50
+  ]
+ ],
+ "agnipath": {
+  "package": [
+   [
+    30000,
+    21000,
+    9000,
+    9000
+   ],
+   [
+    33000,
+    23100,
+    9900,
+    9900
+   ],
+   [
+    36500,
+    25550,
+    10950,
+    10950
+   ],
+   [
+    40000,
+    28000,
+    12000,
+    12000
+   ]
+  ],
+  "corpus_each": 502000,
+  "seva_nidhi_abs": 1004000,
+  "seva_nidhi_pib": 1171000,
+  "insurance": 4800000,
+  "leave": 30,
+  "retain_pct": 25,
+  "regular_years": 15,
+  "extension": {
+   "y5": 43500,
+   "y6": 47500,
+   "flag": "*",
+   "note": "Cabinet approved a two-year 'Second Tour of Duty' on 4 Nov 2026 (PIB release reported by DD News). The monthly figures come from news reports of the CDS's briefing; the PIB release gives no rupee figures."
+  },
+  "capf": {
+   "pct": 50,
+   "age_relax": 3,
+   "first_batch_relax": 5,
+   "note": "Ministry of Home Affairs reply to Lok Sabha Unstarred Question 348, 21 July 2026 (copy on staffnews.in): new Ex-Agniveer category for Constable (GD) in the CAPFs and Rifleman in the Assam Rifles, with 50% of vacancies reserved and 3 years' upper-age relaxation."
+  }
+ }
+}

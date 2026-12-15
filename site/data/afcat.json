@@ -1,0 +1,93 @@
+{
+ "id": "AFCAT",
+ "name": "AFCAT – Air Force Academy, Flying and Ground Duty",
+ "short": "AFCAT",
+ "tagline": "Graduates, men and women: the Air Force's own online exam, for pilots and for technical and ground-duty officers.",
+ "level": "degree",
+ "sexes": [
+  "male",
+  "female"
+ ],
+ "commission": "Permanent or Short Service",
+ "academy": "Air Force Academy, Dundigal (Hyderabad): 62 weeks for Flying and Technical branches, 50 weeks for Ground Duty (Non-Technical); stipend ₹56,100 a month",
+ "shortlist": "AFCAT online exam: 100 questions, 300 marks, 2 hours, +3 for a right answer and −1 for a wrong one",
+ "merit": "AFCAT score plus the Air Force Selection Board",
+ "course": "AFCAT 01/2027",
+ "starts": "Jan 2028",
+ "window": [
+  "2026-11-12",
+  "2026-12-11"
+ ],
+ "exam": "2027-01-31",
+ "cadence": "Twice a year: May–June and November–December (2026 pattern)",
+ "flag": "*",
+ "courses": [
+  {
+   "id": "AFCAT-F",
+   "short": "Flying",
+   "dob_from": "2004-01-02",
+   "dob_to": "2008-01-01",
+   "dob_from_cpl": "2002-01-02",
+   "edu": {
+    "min": "afcat_fly"
+   }
+  },
+  {
+   "id": "AFCAT-GT",
+   "short": "Ground Duty (Technical)",
+   "dob_from": "2002-01-02",
+   "dob_to": "2008-01-01",
+   "edu": {
+    "min": "afcat_tech"
+   }
+  },
+  {
+   "id": "AFCAT-GN",
+   "short": "Ground Duty (Non-Technical)",
+   "dob_from": "2002-01-02",
+   "dob_to": "2008-01-01",
+   "edu": {
+    "min": "degree",
+    "branch_note": true
+   }
+  }
+ ],
+ "seats_course": "AFCAT 02/2026",
+ "seats": {
+  "Flying (SSC)": 35,
+  "Aeronautical Engineer (Electronics)": 136,
+  "Aeronautical Engineer (Mechanical)": 75,
+  "Weapon Systems": 26,
+  "Administration": 62,
+  "Logistics": 6,
+  "Accounts": 7,
+  "Education": 3,
+  "Meteorology": 3,
+  "GATE entry (Electronics)": 17,
+  "GATE entry (Mechanical)": 9
+ },
+ "history": [
+  {
+   "course": "AFCAT 02/2026",
+   "starts": "Jul 2027",
+   "window": [
+    "2026-05-20",
+    "2026-06-19"
+   ],
+   "seats": 379,
+   "exam": "2026-08-08"
+  },
+  {
+   "course": "AFCAT 01/2027 *",
+   "starts": "Jan 2028",
+   "window": [
+    "2026-11-12",
+    "2026-12-11"
+   ],
+   "seats": null,
+   "exam": "2027-01-31"
+  }
+ ],
+ "cite": "AFCAT 02/2026 notification (Notification_for_AFCAT_Cycle_02-2026.pdf, read in full): rules, branches, exam pattern, training, pay and the 379 seats. * AFCAT 01/2027: window 12 Nov – 11 Dec 2026 and exam 31 Jan 2027 from news and coaching reports of the notice; birth-date limits worked out from the 02/2026 rule (Flying 20–24, Ground Duty 20–26, on the day the course starts).",
+ "rules_note": "Birth dates for 01/2027 are worked out from the 02/2026 rule (*). Unmarried at the start of the course; no marriage during training. Indian citizens only. Final-year students may apply. Accounts needs a B.Com, BBA or similar; Education and Meteorology need specific postgraduate or science degrees (see the notice)."
+}
