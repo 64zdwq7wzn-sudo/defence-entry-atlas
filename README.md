@@ -2,7 +2,7 @@
 
 A free public guide for Indian Army, Navy and Air Force aspirants. You answer a few questions and it shows which entries you can apply for, why the others are closed and when each one opens next. It also covers seats, cut-offs, the selection stages, ranks, pay and pensions, with every rule checked against the official notice.
 
-**Live site:** https://defence-entry-atlas.vercel.app (once deployed)
+**Live site:** https://defence-entry-atlas.vercel.app
 
 ## What it covers
 
@@ -80,6 +80,10 @@ Vercel builds and serves `public/` using the settings in `vercel.json`. It runs 
 ## Feedback
 
 The form posts to Formspree (form `xjyrrjoa`). The endpoint is set in `site/js/views2.js` (`FEEDBACK`).
+
+## Analytics
+
+PostHog (US Cloud) counts visits and a few named events: `view_opened`, `checker_started`, `checker_completed` (entry counts by verdict), `entry_opened`, `tracker_added`, `tracker_removed`, `soldier_checked` and `feedback_sent`. It loads only on the live domain, so local copies and tests send nothing. Session recording is off, autocapture keeps no element text, and the questionnaire and results are marked `ph-no-capture`, so no answers are sent. The snippet is at the top of `site/template.html`; `tests/ui_analytics.py` checks it.
 
 ## Disclaimer
 

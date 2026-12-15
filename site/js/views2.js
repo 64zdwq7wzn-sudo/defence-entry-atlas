@@ -9,7 +9,9 @@ let sTab="overview",eSvc="all",pftSex="m",runT=340,pulls=8;
 const SPDEF={dob:"",sex:"M",level:"12",stream:"pcm",agg10:"",min10:"",agg12:"",min12:"",eng12:"",height:"",region:"wp",married:false};
 let SP=Object.assign({},SPDEF);
 try{const v=JSON.parse(localStorage.getItem("oen-sol")||"null");if(v)SP=Object.assign(SP,v);}catch(e){}
-const saveSP=()=>{try{localStorage.setItem("oen-sol",JSON.stringify(SP));}catch(e){}};
+let phSolT=0,phSolK="";
+function phSol(){clearTimeout(phSolT);phSolT=setTimeout(()=>{if(!SP.dob)return;const c={yes:0,check:0,later:0,no:0};SE.evaluate(SP,SOL,TODAY>"2027-01-01"?TODAY:"2027-01-01",TODAY).forEach(r=>c[r.status]++);const k=JSON.stringify(c);if(k!==phSolK){phSolK=k;phEv("soldier_checked",c);}},3000);}
+const saveSP=()=>{try{localStorage.setItem("oen-sol",JSON.stringify(SP));}catch(e){}phSol();};
 function segB(id,get,set,re){$$("#"+id+" button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===get()));b.onclick=()=>{set(b.dataset.v);re();};});}
 const ENT=id=>SOL.entries.find(e=>e.id===id);
 
@@ -374,7 +376,7 @@ function openCompare(){lastFocus=document.activeElement;$(".panel",drawer).class
   const t=h("table",{class:"cmpt"},h("thead",null,h("tr",null,h("th",null,""),E.map(e=>h("th",null,h("span",{class:"cdot",style:"background:var("+FAM[e.id][1]+")"}),e.short)))),h("tbody",null,rows.map(([l,f])=>h("tr",null,h("th",{scope:"row"},l),E.map(e=>h("td",null,f(e)))))));
   b.append(h("div",{class:"dbody"},h("div",{class:"tblwrap"},t),h("p",{class:"note"},"Tap an entry on the Entries tab for its full rules, sources and seat breakdown.")));
   drawerOn();drawer.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$(".x",drawer).focus();$(".panel",drawer).scrollTop=0;}
-function trackBtn(id){const on=!!TRK[id];return h("button",{type:"button",class:"btn line sm trk"+(on?" on":""),"aria-pressed":String(on),onclick:ev=>{if(TRK[id])delete TRK[id];else TRK[id]={done:[]};saveTRK();ev.currentTarget.replaceWith(trackBtn(id));renderTracker();}},
+function trackBtn(id){const on=!!TRK[id];return h("button",{type:"button",class:"btn line sm trk"+(on?" on":""),"aria-pressed":String(on),onclick:ev=>{if(TRK[id]){delete TRK[id];phEv("tracker_removed",{entry:id});}else{TRK[id]={done:[]};phEv("tracker_added",{entry:id});}saveTRK();ev.currentTarget.replaceWith(trackBtn(id));renderTracker();}},
   s("svg",{viewBox:"0 0 24 24",class:"i","aria-hidden":"true"},s("path",{d:"M6 4h12v17l-6-4-6 4z",fill:on?"currentColor":"none"})),on?"In my tracker":"Add to my tracker");}
 function renderTracker(){const box=$("#tracker");if(!box)return;box.innerHTML="";const ids=Object.keys(TRK).filter(id=>EN(id));
   if(!ids.length){box.hidden=true;return;}box.hidden=false;
@@ -397,7 +399,7 @@ function openFeedback(about){lastFocus=document.activeElement;$(".panel",drawer)
   const helped=h("fieldset",null,h("legend",null,"Did the site help you?"),h("div",{class:"opts"},["Yes","Partly","No"].map(x=>h("label",null,h("input",{type:"radio",name:"helped",value:x}),x))));
   const status=h("p",{class:"fst",role:"status","data-form-status":""});
   const btn=h("button",{type:"submit",class:"btn"},"Send feedback");
-  const form=h("form",{id:"fbForm",class:"fbf",novalidate:""},
+  const form=h("form",{id:"fbForm",class:"fbf ph-no-capture",novalidate:""},
     h("div",{class:"f"},h("label",{for:"fbRole"},"I am"),role),
     helped,
     h("div",{class:"f"},h("label",{for:"fbMsg"},"Your feedback"),h("small",{id:"fbMsgHelp"},"What was missing, wrong or hard to find? Name the entry or tab if you can."),msg,err("fbMsg")),
@@ -416,7 +418,7 @@ function openFeedback(about){lastFocus=document.activeElement;$(".panel",drawer)
       const fd=new FormData();Object.entries(Object.assign({_subject:"Defence Entry Atlas feedback"},data)).forEach(([k,x])=>fd.append(k,x));
       let r=null;try{r=await fetch(FEEDBACK.endpoint,{method:"POST",body:fd,headers:{Accept:"application/json"}});}catch(x){r=null;}
       clearTimeout(tmr);btn.disabled=false;
-      if(r&&r.ok){status.textContent="Your feedback is in. Thank you for helping us fix the atlas.";status.classList.add("okd");status.setAttribute("data-sent","");btn.hidden=true;return;}
+      if(r&&r.ok){phEv("feedback_sent",{role:role.value,helped:hv});status.textContent="Your feedback is in. Thank you for helping us fix the atlas.";status.classList.add("okd");status.setAttribute("data-sent","");btn.hidden=true;return;}
       if(r){let why="";try{const j=await r.json();why=(j.errors||[]).map(x=>x.message).filter(Boolean).join("; ")||j.error||"";}catch(x){}
         status.textContent="Formspree did not accept it"+(why?": "+why:" (error "+r.status+")")+". What you typed is still here.";status.classList.add("bad");return;}
       // The request never reached Formspree in the background (a page opened as a file, or a blocked request).

@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// PostHog analytics (US Cloud). Loads only on the live site, so local copies and tests send nothing.
+// No session recording; autocapture keeps no element text; the questionnaire and results carry ph-no-capture.
+(function(){var H=location.hostname;if(H!=="defence-entry-atlas.vercel.app"&&H!=="defence-entry-atlas-gol21.vercel.app")return;
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_DmYvcKMcVJrCy4Nmg9xqgSwXmeScByzYeL24aYsqFvwM',{api_host:'https://us.i.posthog.com',defaults:'2026-08-30',persistence:'localStorage',disable_session_recording:true,mask_all_text:true,mask_all_element_attributes:true});
+window.__ph=1;})();
+function phEv(n,p){try{if(window.__ph&&window.posthog)window.posthog.capture(n,p||{});}catch(e){}}
+</script>
 <title>Defence Entry Atlas (DEA)</title>
 <meta name="description" content="Which Indian armed-forces entries can you apply for, and when? NDA, CDS, AFCAT, the Army's direct entries, Agniveer and soldier entries, ranks and pay, checked against the official notices.">
 <meta name="theme-color" content="#252e15">
@@ -703,7 +712,7 @@ footer .copy{color:var(--ink2);white-space:nowrap}
       <p class="nowline" id="nowline"></p>
       <h2 class="ttl">Which officer entries can you apply for, and when?</h2>
       <p class="lede">Answer a few questions. You get all thirteen officer entries (NDA, CDS, AFCAT and the Army's direct entries), with the reason for each and when it opens, checked against the official notices. Joining as an Agniveer, soldier, NCO or JCO? Use the Soldiers &amp; JCOs tab.</p>
-      <div id="wizard" class="qwrap"></div>
+      <div id="wizard" class="qwrap ph-no-capture"></div>
     </div>
     <aside class="when" aria-labelledby="whenH">
       <h2 id="whenH" class="sr-only" style="position:absolute;left:-9999px">Open now and next</h2>
@@ -711,7 +720,7 @@ footer .copy{color:var(--ink2);white-space:nowrap}
       <ul class="nextup" id="nextup"></ul>
     </aside>
   </div>
-  <div class="sheet pad" id="results" hidden style="margin-top:22px">
+  <div class="ph-no-capture sheet pad" id="results" hidden style="margin-top:22px">
     <div class="summary"><div class="bignum" id="bignum"></div><div><h2 id="sumH"></h2><p id="sumP"></p><div class="tally" id="tally"></div></div></div>
     <div class="fil" id="rfilters" style="margin-top:22px"></div>
     <ol class="ledger" id="ledger"></ol>
@@ -841,7 +850,7 @@ footer .copy{color:var(--ink2);white-space:nowrap}
   </div>
   <div id="spanels">
     <div data-sp="overview"><div class="sheet pad" id="solOverview"></div></div>
-    <div data-sp="check" hidden><div class="sheet solcheck"><form class="solform pad" id="solForm" onsubmit="return false" aria-label="Your details"></form><div class="solout pad" id="solOut" aria-live="polite"></div></div></div>
+    <div data-sp="check" hidden><div class="sheet solcheck"><form class="solform pad ph-no-capture" id="solForm" onsubmit="return false" aria-label="Your details"></form><div class="solout pad ph-no-capture" id="solOut" aria-live="polite"></div></div></div>
     <div data-sp="entries" hidden><div class="sheet pad">
       <div class="fil"><div class="seg" id="eSvc" role="group" aria-label="Service"><button data-v="all">All</button><button data-v="army">Army</button><button data-v="navy">Navy</button><button data-v="iaf">Air Force</button></div><span class="note" style="margin:0">Heights shown for: <b id="entRegion"></b> (change it in Check)</span></div>
       <div class="scards" id="solEntries"></div></div></div>
@@ -897,7 +906,7 @@ footer .copy{color:var(--ink2);white-space:nowrap}
     <details class="acc"><summary>Figures from outside UPSC's own files (* and †)</summary><div class="in" id="webSrc"></div></details>
     <details class="acc"><summary>What the checker does and does not check</summary><div class="in" id="scope"></div></details>
     <details class="acc"><summary>Errors found in the official documents</summary><div class="in" id="quirks"></div></details>
-    <details class="acc"><summary>Privacy</summary><div class="in"><p style="margin:0">The checker runs entirely in your browser. Your answers are stored only on this device so the form remembers them; they are never sent anywhere. The one exception is Send feedback: what you type in that form, and the tab you were on, go to Formspree, the service that delivers it to us by email. UPSC's marks lists include candidates' names: this site uses only counts and cut-offs from them, never names.</p></div></details>
+    <details class="acc"><summary>Privacy</summary><div class="in"><p style="margin:0">The checker runs entirely in your browser. Your answers are stored only on this device so the form remembers them; they are never sent anywhere. To see how the site is used, it counts visits with PostHog: which tabs and entries are opened, and how many entries came out open, later or closed. PostHog keeps a random ID in your browser to tell visits apart; it gets none of your answers, no screen recordings and no text from the page. Send feedback is the other exception: what you type in that form, and the tab you were on, go to Formspree, the service that delivers it to us by email. UPSC's marks lists include candidates' names: this site uses only counts and cut-offs from them, never names.</p></div></details>
   </div>
 </div></section>
 </main>
@@ -1056,7 +1065,7 @@ let regT;new MutationObserver(()=>{clearTimeout(regT);regT=setTimeout(regions,12
 function regions(){$$(".view.on .tblwrap, .view.on .tk-view").forEach(el=>{if(el.scrollWidth>el.clientWidth+2&&!el.hasAttribute("tabindex")){el.tabIndex=0;el.setAttribute("role","region");if(!el.getAttribute("aria-label"))el.setAttribute("aria-label","Table, scrolls sideways");}});}
 function go(v,push){if(VIEWS.indexOf(v)<0)v="check";$$(".view").forEach(x=>x.classList.toggle("on",x.dataset.view===v));
   $$(".tab").forEach(t=>t.setAttribute("aria-current",t.dataset.go===v?"page":"false"));
-  if(push!==false&&location.hash!=="#"+v)history.pushState(null,"","#"+v);cur=v;renderView(v);window.scrollTo(0,0);regions();}
+  if(push!==false&&location.hash!=="#"+v)history.pushState(null,"","#"+v);cur=v;phEv("view_opened",{view:v});renderView(v);window.scrollTo(0,0);regions();}
 function renderView(v){
   renderCmpTray();
   if(v==="check"){renderHero();renderWhen();renderWizard();if(state.done)renderResults();}
@@ -1130,8 +1139,10 @@ function renderWizard(){const A=active();if(state.step>=A.length)state.step=A.le
   const ab=answersBar();if(ab)box.append(ab);}
 function back(){state.step=Math.max(0,state.step-1);save();renderWizard();}
 function clean(){const A=active().map(x=>x.k);STEPS.forEach(st=>{if(A.indexOf(st.k)<0)delete state.p[st.k];});}
-function advance(){clean();const A=active();let j=state.step+1;while(j<A.length&&(A[j].k in state.p))j++;
-  if(j>=A.length){state.done=true;state.step=A.length-1;save();renderWizard();renderResults(true);return;}
+function verdictCounts(){const R=evaluateAll(),c={yes:0,check:0,later:0,no:0};ENTRIES.forEach(e=>{c[e.ids.map(id=>R[id].status).sort((a,b)=>RANK[a]-RANK[b])[0]]++;});return c;}
+let phStarted=false;
+function advance(){clean();if(!phStarted){phStarted=true;phEv("checker_started");}const A=active();let j=state.step+1;while(j<A.length&&(A[j].k in state.p))j++;
+  if(j>=A.length){state.done=true;state.step=A.length-1;save();renderWizard();renderResults(true);phEv("checker_completed",verdictCounts());return;}
   state.step=j;save();renderWizard();if($("#results").hidden===false)renderResults();}
 
 /* results */
@@ -1227,7 +1238,7 @@ $(".bg",drawer).addEventListener("click",closeDrawer);$(".x",drawer).addEventLis
 addEventListener("keydown",e=>{if(e.key==="Escape"&&drawer.classList.contains("on"))closeDrawer();});
 function bars(obj,col){const max=Math.max(...Object.values(obj));const w=h("div");Object.entries(obj).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>w.append(h("div",{class:"bar"},h("span",{style:"color:var(--ink2)"},k),h("div",null,h("div",{class:"b",style:"width:"+(v/max*100)+"%;background:"+col})),h("span",{class:"v"},nf(v)))));return w;}
 const uniq=a=>Array.from(new Set(a));
-function openEntry(id){const e=EN(id);if(!e)return;$(".panel",drawer).classList.remove("wide");lastFocus=document.activeElement;const b=$("#dBody");b.innerHTML="";const col="var("+FAM[id][1]+")";
+function openEntry(id){const e=EN(id);if(!e)return;phEv("entry_opened",{entry:id});$(".panel",drawer).classList.remove("wide");lastFocus=document.activeElement;const b=$("#dBody");b.innerHTML="";const col="var("+FAM[id][1]+")";
   const courses=allCourses().filter(c=>c.entry===id);const c0=courses[0];const w=windowLine(e);
   b.append(h("div",{class:"dhead"+(id==="TES"?" dark":""),style:"--c:"+col},stamp(id,nf(e.seats.total),"SEATS"),h("div",null,h("h3",{id:"dTitle"},e.name),h("p",null,e.tagline),h("div",{class:"kv",style:"margin-top:10px"},h("span",null,h("b",null,routeLabel(e))),h("span",null,sexText(e.sexes)),h("span",null,e.commissionLong||e.commission+" commission")))));
   const body=h("div",{class:"dbody"});b.append(body);
