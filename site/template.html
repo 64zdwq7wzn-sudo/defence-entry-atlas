@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defence Entry Atlas (DEA)</title>
+<meta name="description" content="Which Indian armed-forces entries can you apply for, and when? NDA, CDS, AFCAT, the Army's direct entries, Agniveer and soldier entries, ranks and pay, checked against the official notices.">
+<meta name="theme-color" content="#252e15">
+<link rel="icon" type="image/svg+xml" href="/*FAVICON*/">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://defence-entry-atlas.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Defence Entry Atlas">
+<meta property="og:title" content="Defence Entry Atlas: Army, Navy and Air Force entries">
+<meta property="og:description" content="Officer and soldier entries for the Army, Navy and Air Force, checked against the official notices: who can apply, when windows open, seats, pay and ranks. Free.">
+<meta property="og:url" content="https://defence-entry-atlas.vercel.app/">
+<meta property="og:image" content="https://defence-entry-atlas.vercel.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Defence Entry Atlas logo: a shield in Army red, Navy blue and Air Force blue with a compass star">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Bricolage";src:url(data:font/woff2;base64,/*FONT_DISPLAY*/) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Atkinson";src:url(data:font/woff2;base64,/*FONT_TEXT*/) format("woff2");font-weight:200 800;font-display:swap}
+:root{
+  --ground:#d8cfb0; --ground2:#c5ba95; --tint:#f1ecdc; --sheet:#fffdf6;
+  --ink:#1e2614; --ink2:#434b34; --ink3:#545a47; --rule:#e7e1cf; --rule2:#cfc5a5;
+  --red:#c8102e; --pm:#56661f; --olive:#3b4721; --olived:#252e15; --brass:#d0a441; --cream:#f4eed8;
+  --men:#556b1f; --women:#c2551b; --combined:#1f7a6a; --l1:#5b7a24; --l2:#c2551b; --l3:#1f7a6a; --s4:#c99a12; --s5:#9a3558;
+  --yes:#1f7a2c; --check:#94560a; --later:#2f5f86; --no:#6d6f62;
+  --c-nda:#c2551b; --c-cds:#1f6e78; --c-tes:#c99a12; --c-tgc:#4f6b1f; --c-ssc:#2f5f86; --c-ncc:#9a3558; --c-jag:#7d3a22; --c-afc:#5b4a9a;
+  --disp:"Bricolage","Segoe UI",system-ui,sans-serif; --text:"Atkinson","Segoe UI",system-ui,sans-serif;
+  --shadow:0 1px 2px rgba(0,0,0,.09),0 8px 24px -10px rgba(0,0,0,.28);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 var(--text);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#ecdca0;color:var(--ink)}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--rule2)} a:hover{text-decoration-color:var(--ink)}
+h1,h2,h3,h4,h5{font-family:var(--disp);margin:0;line-height:1.08;letter-spacing:-.015em;font-weight:800;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pm);outline-offset:2px;border-radius:4px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+svg.i{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.17em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* masthead: field olive with map contours */
+.mast{position:sticky;top:0;z-index:40;background:var(--olived);color:var(--cream);box-shadow:0 1px 0 rgba(0,0,0,.3)}
+.mast:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='90'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='1'%3E%3Cpath d='M0 22C40 8 70 34 110 20S180 6 220 22'/%3E%3Cpath d='M0 48C36 36 76 60 116 46S186 34 220 48'/%3E%3Cpath d='M0 74C44 62 72 86 112 72S184 60 220 74'/%3E%3C/g%3E%3C/svg%3E");background-size:220px 90px}
+.mast .wrap{position:relative;display:flex;align-items:center;gap:20px;min-height:68px}
+.mast :focus-visible{outline-color:var(--brass)}
+.brand{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;text-align:left;color:var(--cream)}
+.brand svg{width:40px;height:47px;flex:none}
+.brand b{display:block;font:800 19px/1 var(--disp);letter-spacing:-.01em;white-space:nowrap}
+.brand span{display:block;font:500 12.5px/1.3 var(--text);color:#c9c0a0;margin-top:3px;white-space:nowrap}
+.tabs{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;background:none;padding:9px 9px;border-radius:8px;font:700 14px var(--disp);color:#d9d1b5;white-space:nowrap;letter-spacing:.005em}
+.tab:hover{color:#fff;background:rgba(255,255,255,.08)}
+.tab[aria-current=page]{background:var(--brass);color:var(--ink)}
+
+/* sheets */
+.view{display:none;padding:28px 0 72px}
+.view.on{display:block}
+.sheet{background:var(--sheet);border-radius:6px;box-shadow:var(--shadow);position:relative}
+.sheet+.sheet{margin-top:22px}
+.pad{padding:clamp(22px,3.4vw,44px)}
+.vh{margin:8px 0 22px;max-width:820px}
+.vh h2{font-size:clamp(32px,4.6vw,54px);letter-spacing:-.025em}
+.vh p{margin:12px 0 0;color:var(--ink2);font-size:18px;max-width:68ch}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.sec-h h3{font-size:clamp(22px,2.6vw,28px);max-width:30ch}
+.sec-h p{margin:8px 0 0;color:var(--ink2);font-size:15.5px;max-width:66ch}
+.note{font-size:14px;color:var(--ink3);margin:14px 0 0;max-width:80ch}
+.muted{color:var(--ink3)}
+
+/* buttons, chips, segmented */
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:12px 20px;font:700 16px var(--disp);background:var(--olive);color:#fff;transition:transform .15s,background .15s}
+.btn:hover{background:#4b5a2a;transform:translateY(-1px)}
+.btn{border:1.5px solid transparent}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--rule2)}
+.btn.line:hover{border-color:var(--ink);background:var(--tint)}
+.btn.sm{padding:9px 15px;font-size:14.5px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--tint);border-radius:10px;padding:3px;gap:2px}
+.seg button{border:0;background:none;border-radius:8px;padding:7px 13px;font:700 14px var(--disp);color:var(--ink2)}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--sheet);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--rule2);background:var(--sheet);border-radius:10px;padding:13px 17px;font:700 16px var(--disp);text-align:left;transition:.15s;min-width:150px;color:var(--ink)}
+.chip small{display:block;font:400 13.5px var(--text);color:var(--ink3);margin-top:2px}
+.chip:hover{border-color:var(--ink);background:var(--tint)}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.chip[aria-pressed=true] small{color:#d9d1b5}
+.fil{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+
+/* first viewport */
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0}
+.lead .ask{padding:clamp(24px,3.6vw,48px);border-right:1px solid var(--rule)}
+.nowline{display:none}
+.lead h2.ttl{font-size:clamp(34px,4.6vw,58px);letter-spacing:-.03em;font-weight:800;max-width:14ch}
+.lead .lede{color:var(--ink2);font-size:18.5px;margin:14px 0 26px;max-width:46ch}
+.when{padding:clamp(22px,3vw,40px);background:linear-gradient(var(--sheet),var(--sheet)) padding-box;display:flex;flex-direction:column;gap:18px}
+.when h2{font-size:20px}
+.pm-hero{display:block;width:100%;max-width:230px;height:auto}
+.nextup{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.nextup li.none{grid-template-columns:1fr}
+.nextup li{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.4}
+.nextup time{font:800 13px/1.25 var(--disp);font-stretch:75%;text-transform:uppercase;letter-spacing:.05em;color:var(--pm)}
+.nextup b{font-family:var(--disp);font-weight:700}
+.nextup .tag{display:inline-block;font:700 11px var(--disp);font-stretch:80%;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:1px}
+.tag.conf{background:#e4f2e6;color:var(--yes)} .tag.exp{background:var(--tint);color:var(--ink2)} .tag.live{background:#fde3e7;color:var(--red)}
+
+/* wizard */
+.qwrap{min-height:250px;display:flex;flex-direction:column}
+.qstep{font:800 13px var(--disp);font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.dots{display:flex;gap:4px}.dots i{width:18px;height:4px;border-radius:2px;background:var(--rule)}.dots i.on{background:var(--ink)}
+.q{font:800 clamp(22px,2.4vw,28px)/1.15 var(--disp);margin-bottom:6px;letter-spacing:-.015em}
+.qh{color:var(--ink2);margin:0 0 18px;font-size:15.5px}
+.field{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.field input{border:1.5px solid var(--rule2);border-radius:10px;padding:12px 14px;color:var(--ink);font:700 18px var(--text);background:var(--sheet);min-width:210px;caret-color:var(--ink)}
+.field input:focus{outline:none;border-color:var(--ink)}
+.navq{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.err{color:var(--red);font-size:14.5px;min-height:22px;margin-top:8px}
+.answers{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px;padding-top:16px;border-top:1px dashed var(--rule2)}
+.answers button{border:0;background:var(--tint);border-radius:6px;padding:5px 10px;font-size:13.5px;color:var(--ink2)}
+.answers button b{color:var(--ink);font-weight:700}
+.answers button:hover{background:var(--ground2)}
+
+/* results ledger */
+.summary{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;margin-bottom:8px}
+.bignum{font:800 clamp(64px,8vw,104px)/.9 var(--disp);letter-spacing:-.04em}
+.summary h2{font-size:clamp(24px,3vw,34px);max-width:24ch}
+.summary p{margin:8px 0 0;color:var(--ink2)}
+.tally{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14.5px;color:var(--ink2)}
+.tally span{display:inline-flex;gap:6px;align-items:center}
+.ledger{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.lrow{display:grid;grid-template-columns:88px minmax(0,1fr) 196px;gap:20px;align-items:start;padding:18px 0;border-bottom:1px solid var(--rule)}
+.lrow h4,.lrow h3.eh{font-size:20px;letter-spacing:-.01em}
+.lrow .sub{color:var(--ink3);font-size:14.5px;margin:2px 0 8px}
+.reasons{margin:0;padding:0;list-style:none;font-size:15px}
+.reasons li{display:grid;grid-template-columns:18px 1fr;gap:8px;padding:2px 0;color:var(--ink2)}
+.reasons li b{color:var(--ink)}
+.lrow .side{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
+.pmini svg{width:76px;height:76px;display:block}
+.win{font-size:13.5px;color:var(--ink2);line-height:1.35}
+.win b{display:block;font:800 13px var(--disp);font-stretch:80%;letter-spacing:.06em;text-transform:uppercase}
+.win.live b{color:var(--red)}
+.link{border:0;background:none;padding:0;font:700 15px var(--disp);color:var(--ink);display:inline-flex;gap:6px;align-items:center;text-decoration:underline;text-decoration-color:var(--rule2);text-underline-offset:4px;margin-top:8px}
+.link:hover{text-decoration-color:var(--ink)}
+
+/* rubber stamp status */
+.rs{display:inline-flex;align-items:center;gap:6px;border:2px solid currentColor;border-radius:5px;padding:3px 9px 3px 7px;font:800 13px/1.2 var(--disp);font-stretch:78%;letter-spacing:.07em;text-transform:uppercase;transform:rotate(-3deg);white-space:nowrap;background:rgba(255,255,255,.7)}
+.rs.yes{color:var(--yes)} .rs.check{color:var(--check)} .rs.later{color:var(--later)} .rs.no{color:var(--no);border-style:dashed}
+.ic-yes{color:var(--yes)} .ic-check{color:var(--check)} .ic-later{color:var(--later)} .ic-no{color:var(--no)}
+.thunk .rs{animation:thunk .42s cubic-bezier(.2,.9,.25,1.25) both}
+@keyframes thunk{0%{opacity:0;transform:rotate(-9deg) scale(1.9)}70%{opacity:1}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
+
+/* unit patches: entry insignia with a stitched edge */
+.stampw{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35));display:inline-block;flex:none}
+.stamp{display:block;padding:0;background:none}
+.stamp .art{display:flex;flex-direction:column;justify-content:space-between;background:var(--c);color:#fff;padding:7px 8px;border-radius:7px;border:0;outline:1.5px dashed rgba(255,255,255,.6);outline-offset:-5px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 70%,#000)}
+.stamp.dark .art{color:var(--ink)}
+.stamp .ab{font:800 17px/1 var(--disp);font-stretch:80%;letter-spacing:.01em}
+.stamp .val{font:800 12px/1 var(--disp);font-stretch:80%;opacity:.92;letter-spacing:.04em}
+.lrow .stamp .art{width:66px;height:76px}
+
+/* entries: stamp sheet */
+.sheetgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.ent{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:20px;border:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:none;text-align:left;transition:background .15s}
+.ent:hover{background:var(--tint)}
+.ent .stamp .art{width:92px;height:112px}
+.ent .stamp .ab{font-size:22px}
+.ent .stamp .val{font-size:26px;letter-spacing:-.01em}
+.ent h4,.ent h3.eh{font-size:19px;margin-bottom:6px}
+.ent p{margin:0 0 10px;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.kv{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--ink3)}
+.kv b{color:var(--ink);font-weight:700}
+
+/* charts */
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.lab{fill:var(--ink3);font:13px var(--text)} .lab.ink{fill:var(--ink)} .lab.b{font-weight:700}
+.hit{fill:transparent;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink2);margin:0 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.legend i.dash{background:repeating-linear-gradient(90deg,var(--ink2) 0 3px,transparent 3px 6px);height:3px;border-radius:0}
+.tblbtn{border:0;background:none;padding:0;margin-top:12px;font:700 14px var(--disp);color:var(--ink2);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule2)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th,tr.h th{font:800 12.5px var(--disp);font-stretch:80%;text-transform:uppercase;letter-spacing:.07em;color:var(--ink3);border-bottom:2px solid var(--ink)}
+tbody tr:nth-child(even) td{background:#f8f5ec}
+td.l,th.l{text-align:left;white-space:normal}
+.tblwrap{overflow-x:auto;margin-top:10px}
+#tip{position:fixed;z-index:80;pointer-events:none;background:var(--ink);color:#fff;border-radius:8px;padding:10px 13px;font-size:14px;line-height:1.45;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;transition:opacity .12s;max-width:290px}
+#tip b{font-family:var(--disp)} #tip .m{color:#cfc6a6}
+#tip.on{opacity:1}
+.cg th:first-child,.cg td:first-child{position:sticky;left:0;background:var(--sheet);z-index:1;box-shadow:1px 0 0 var(--rule)}
+.cg tbody tr:nth-child(even) td:first-child{background:#f8f5ec}
+.cg td.up,.cg td.dn{font-weight:700;background-position:center;background-size:calc(100% - 6px) calc(100% - 14px);background-repeat:no-repeat}
+.cg td.up{color:#0f6b2f;background-image:linear-gradient(#e0f2e5,#e0f2e5)} .cg td.dn{color:#8a3324;background-image:linear-gradient(#f7e3dd,#f7e3dd)}
+.means{margin-top:22px;padding:18px 20px 16px;border-radius:8px;background:#f6f2e6;border:1.5px solid #ddd3b6;max-width:100%}
+.means h4{margin:0 0 10px;font:800 17px var(--disp);color:var(--ink)}
+.means ol{margin:0;padding:0;list-style:none;counter-reset:m;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 26px}
+.means li{counter-increment:m;position:relative;padding-left:34px;color:var(--ink2);font-size:15.5px;line-height:1.5}
+.means li:before{content:counter(m);position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;border:1.5px solid var(--pm);color:var(--pm);font:800 13px/20px var(--disp);text-align:center}
+.two .means ol{grid-template-columns:1fr}
+.tip-box{border:1.5px solid var(--rule2);background:var(--tint);border-radius:8px;padding:14px 16px;margin-top:16px;font-size:15px;color:var(--ink2);max-width:80ch}
+.tip-box b{font-family:var(--disp);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.two>.sheet{margin-top:0}
+
+/* number tabs */
+.ntabs{display:flex;gap:0;border-bottom:2px solid var(--ink);margin-bottom:24px;overflow-x:auto;scrollbar-width:none}
+.ntab{border:0;background:none;padding:12px 18px 10px;text-align:left;border-bottom:4px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.ntab b{display:block;font:800 18px var(--disp)}
+.ntab span{font-size:13.5px;color:var(--ink2)}
+.ntab[aria-pressed=true]{border-bottom-color:var(--pm)}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.gauge{font:800 clamp(80px,10vw,120px)/.9 var(--disp);letter-spacing:-.04em}
+.gauge small{font-size:26px;color:var(--ink3);letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.bands{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:16px}
+.bands div{font-size:12px;text-align:center;padding:8px 2px;border-radius:6px;background:var(--tint);color:var(--ink3);transition:.2s}
+.bands div b{display:block;font:800 16px var(--disp);color:var(--ink2)}
+.bands div.on{background:var(--ink);color:#d9d1b5} .bands div.on b{color:#fff}
+
+/* journey: consignment tracking */
+.routepick{margin-bottom:22px}
+.track{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:start;margin-top:22px}
+.funnel{display:flex;flex-direction:column;align-items:center;gap:4px}
+.fband{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;border:0;padding:8px 14%;text-align:center;cursor:pointer;background:color-mix(in srgb,var(--rc) 16%,#fff);color:var(--ink);transition:background .2s;font:inherit}
+.fband:nth-child(even){background:color-mix(in srgb,var(--rc) 24%,#fff)}
+.fband:hover{background:color-mix(in srgb,var(--rc) 36%,#fff)}
+.fband.on{background:var(--rc);color:var(--rt)}
+.fband:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
+.fband .fn1 b{font:800 16.5px var(--disp);white-space:pre}
+.fband .fn1 small{display:block;font-size:13px;opacity:.85}
+.fband .fcount{margin-top:3px;font-size:13px;padding:1px 9px;border-radius:99px;background:var(--sheet);color:var(--ink);border:1.5px solid var(--rc)}
+.fband .fcount b{font:800 14px var(--disp)}
+.fcap{text-align:center;max-width:52ch;margin-top:10px}
+.rseg .rdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.sdn{display:inline-block;font:800 13px var(--disp);color:color-mix(in srgb,var(--rc,var(--pm)) 62%,#000);background:color-mix(in srgb,var(--rc,var(--pm)) 14%,#fff);padding:3px 10px;border-radius:99px;letter-spacing:.02em;margin-bottom:8px}
+.per100{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule)}
+.pgrid{display:grid;grid-template-columns:170px 1fr;gap:18px;align-items:center;margin-top:8px}
+.plg{list-style:none;margin:0;padding:0}.plg li{display:flex;align-items:center;gap:8px;margin:7px 0;color:var(--ink2);font-size:14.5px}
+.plg i{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none}.plg b{font:800 16px var(--disp);color:var(--ink);min-width:22px}
+.num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--sheet);border:2px solid var(--rule2);font:800 17px var(--disp);position:relative;z-index:1;color:var(--ink2)}
+.nm{font:700 16.5px var(--disp);color:var(--ink2)}
+.nm small{display:block;font:400 13.5px var(--text);color:var(--ink3)}
+.sdetail{border:1.5px solid var(--rule2);border-radius:8px;padding:26px;position:sticky;top:92px;background:var(--sheet)}
+.sdetail h3{font-size:28px;margin:0 0 12px}
+.sdetail ul{margin:0;padding-left:20px;color:var(--ink2)} .sdetail li{margin:6px 0}
+.fn{display:grid;grid-template-columns:130px 1fr 64px;gap:10px;align-items:center;margin:7px 0;font-size:14.5px}
+.fn .b{height:20px;border-radius:0 3px 3px 0;min-width:3px;transition:width .5s}
+.fn .v{text-align:right;font-weight:700}
+
+/* drawer */
+#drawer{position:fixed;inset:0;z-index:70;display:none}
+#drawer.on{display:block}
+#drawer .bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+#drawer .panel.wide{width:min(1080px,100%)}
+#drawer .panel{position:absolute;right:0;top:0;bottom:0;width:min(660px,100%);background:var(--sheet);overflow-y:auto;box-shadow:-20px 0 50px rgba(0,0,0,.25);animation:slide .32s cubic-bezier(.16,1,.3,1)}
+@keyframes slide{from{transform:translateX(48px);opacity:0}to{transform:none;opacity:1}}
+.dhead{padding:30px 30px 24px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:var(--c);color:#fff}
+.dhead.dark{color:var(--ink)}
+.dhead .stampw{justify-self:start}
+.dhead .stamp .art{background:var(--sheet);color:var(--c);outline-color:color-mix(in srgb,var(--c) 55%,transparent);box-shadow:inset 0 0 0 2px var(--c)}
+.dhead .stamp.dark .art{color:#8a5a00}
+.dhead p,.dhead .kv,.dhead .kv b{color:inherit;opacity:.92}
+.dhead .stamp .art{width:92px;height:112px}
+.dhead .stamp .ab{font-size:22px}
+.dhead .stamp .val{font-size:26px}
+.dhead h3{font-size:clamp(24px,3vw,30px);padding-right:30px}
+.dhead p{margin:6px 0 0;font-size:15.5px}
+.dbody{padding:6px 30px 34px}
+.dbody h5,.dbody h4.dh{font:800 13px var(--disp);font-stretch:80%;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.dbody ul{margin:0;padding-left:20px;color:var(--ink2)} .dbody li{margin:6px 0}
+.dfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:18px;border:1px solid var(--rule);border-radius:8px}
+.dfacts div{padding:12px 14px;border-right:1px solid var(--rule)} .dfacts div:last-child{border-right:0}
+.dfacts b{display:block;font:800 21px/1.1 var(--disp)} .dfacts span{font-size:13px;color:var(--ink3)}
+.x{position:absolute;right:16px;top:16px;border:0;background:var(--sheet);border-radius:8px;width:40px;height:40px;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.25);z-index:2}
+.cite{font-size:13.5px;color:var(--ink3);margin-top:22px;padding:12px 14px;border:1px dashed var(--rule2);border-radius:8px}
+.bar{display:grid;grid-template-columns:minmax(110px,38%) 1fr 48px;gap:10px;align-items:center;margin:6px 0;font-size:14.5px}
+.bar .b{height:16px;border-radius:0 3px 3px 0}
+.bar .v{text-align:right;font-weight:700}
+
+/* sources */
+.acc{border-top:1px solid var(--rule)}
+.acc:first-child{border-top:2px solid var(--ink)}
+.acc summary{cursor:pointer;padding:18px 0;font:800 20px var(--disp);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"";flex:none;width:14px;height:14px;margin-top:8px;background:linear-gradient(var(--ink3),var(--ink3)) center/14px 2px no-repeat,linear-gradient(var(--ink3),var(--ink3)) center/2px 14px no-repeat}
+.acc[open] summary:after{background:linear-gradient(var(--ink3),var(--ink3)) center/14px 2px no-repeat}
+.fh{font:800 16px var(--disp);margin-bottom:4px}
+.acc .in{padding:0 0 22px;color:var(--ink2);max-width:84ch}
+.acc .in.wide{max-width:none}
+.pick{border:1.5px solid var(--rule2);border-radius:8px;padding:7px 12px;font:700 14px var(--disp);color:var(--ink);background:var(--sheet)}
+.search{width:100%;max-width:380px;border:1.5px solid var(--rule2);border-radius:10px;padding:10px 14px;color:var(--ink);font:inherit;margin-bottom:6px}
+footer{padding:26px 0 44px;color:var(--ink2);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 28px;flex-wrap:wrap}
+footer .fl{display:flex;flex-direction:column;gap:4px;max-width:72ch}
+footer .fr{display:flex;flex-direction:column;align-items:flex-end;gap:2px;margin-left:auto;text-align:right}
+footer .fbk{margin:0;min-height:44px;font-size:15px}
+footer .copy{color:var(--ink2);white-space:nowrap}
+/* feedback form */
+.fbf{display:flex;flex-direction:column;gap:18px;max-width:560px}
+.fbf .f{display:flex;flex-direction:column;gap:6px}
+.fbf label,.fbf legend{font:700 14px var(--disp);color:var(--ink)}
+.fbf small{font-size:13px;color:var(--ink3)}
+.fbf select,.fbf input[type=email],.fbf textarea{width:100%;border:1.5px solid var(--rule2);border-radius:8px;padding:11px 12px;color:var(--ink);font:400 16px/1.45 var(--text);background:var(--sheet);min-height:48px}
+.fbf textarea{min-height:130px;resize:vertical}
+.fbf select:focus,.fbf input:focus,.fbf textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb,var(--pm) 30%,transparent)}
+.fbf [aria-invalid=true],.fbf [aria-invalid=true]:focus{border-color:var(--red)}
+.fbf .ferr{color:var(--red);font-size:14px;min-height:0}
+.fbf .ferr:empty{display:none}
+.fbf fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.fbf .opts{display:flex;gap:8px;flex-wrap:wrap}
+.fbf .opts label{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--rule2);border-radius:999px;padding:0 16px 0 12px;min-height:44px;font:700 15px var(--disp);cursor:pointer;background:var(--sheet)}
+.fbf .opts label:has(input:checked){border-color:var(--ink);background:var(--ink);color:#fff}
+.fbf .opts input{accent-color:var(--olive);margin:0}
+.fbf .opts label:has(input:checked) input{accent-color:var(--brass)}
+.fbf .fst{margin:0;font-size:15px;color:var(--ink2);min-height:22px}
+.fbf .fst.okd{color:var(--yes);font-weight:700}
+.fbf .fst.bad{color:var(--red)}
+
+@media (max-width:1199px) and (min-width:681px){.mast .wrap{flex-wrap:wrap;gap:6px 20px;padding-top:10px;padding-bottom:6px;min-height:0}.tabs{margin-left:0;width:100%}}
+@media (max-width:980px){
+  .lead{grid-template-columns:1fr}
+  .lead .ask{border-right:0;border-bottom:1px solid var(--rule)}
+  .track,.two,.calc{grid-template-columns:minmax(0,1fr)}
+  .sdetail{position:static}
+}
+@media (max-width:680px){
+  body{font-size:16.5px}
+  .wrap{padding:0 12px}
+  .mast .wrap{flex-direction:column;align-items:stretch;gap:4px;padding-top:10px;padding-bottom:6px;min-height:0}
+  .brand svg{width:34px;height:40px}
+  .tabs{margin:0 -12px;padding:0 12px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .tab{padding:8px 11px;font-size:14.5px}
+  .view{padding-top:16px}
+  .chip{min-width:0;flex:1 1 calc(50% - 10px)}
+  .seg{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:28px}
+  .seg::-webkit-scrollbar{display:none}
+  .seg button{white-space:nowrap;flex:none}
+  .nowline{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding:10px 12px;border:1.5px solid var(--red);border-radius:8px;font:700 14.5px/1.3 var(--disp);color:var(--ink)}
+  .nowline svg{width:54px;height:54px;flex:none}
+  .nowline b{color:var(--red)}
+  .lrow{grid-template-columns:62px minmax(0,1fr);gap:14px}
+  .lrow .stamp .art{width:48px;height:58px;padding:5px}
+  .lrow .stamp .ab{font-size:14px}
+  .lrow .side{grid-column:2;align-items:flex-start;text-align:left;flex-direction:row;flex-wrap:wrap;gap:10px 14px}
+  .summary{grid-template-columns:1fr;gap:6px}
+  .dfacts{grid-template-columns:1fr 1fr} .dfacts div:nth-child(2){border-right:0} .dfacts div:last-child{grid-column:1/-1;border-top:1px solid var(--rule)}
+  .dhead,.dbody{padding-left:20px;padding-right:20px}
+  .dhead{grid-template-columns:1fr}
+  .fn{grid-template-columns:96px 1fr 52px}
+  .bands{grid-template-columns:repeat(4,1fr)}
+  .ent{padding:16px}
+  .ent .stamp .art{width:74px;height:90px}
+}
+
+@media (max-width:680px){
+  .tab{min-height:44px}.tk{height:40px}.ticker{height:40px}
+  .seg button,.cmpbtn,.btn.sm,.lgpills button,.tsteps button,.echip,.pick{min-height:44px}
+  .tblbtn{display:inline-flex;align-items:center;min-height:44px}
+  input[type=range]{min-height:44px}
+  .x{width:44px;height:44px}
+}
+/* agniveer & soldiers */
+.intakes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 26px}
+.intake{background:var(--sheet);border-radius:6px;box-shadow:var(--shadow);padding:16px 18px;display:flex;flex-direction:column;gap:3px;border-top:5px solid var(--sc)}
+.intake b{font:800 17px/1.25 var(--disp)}
+.intake .win{font:700 15px var(--disp);color:var(--ink2)} .intake .win.live{color:var(--red)}
+.intake .m{font-size:13.5px;color:var(--ink3)}
+.svc{display:inline-block;align-self:flex-start;font:800 12px var(--disp);font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:color-mix(in srgb,var(--sc,var(--ink)) 70%,#000);padding:2px 8px;border-radius:4px}
+.solcheck{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:linear-gradient(90deg,#faf7ee 41.6%,#fff 41.6%);border-radius:6px}
+.two>div{min-width:0}
+#pftOther td.l{white-space:nowrap}
+.solform{align-self:start;position:sticky;top:84px;display:flex;flex-direction:column;gap:16px;background:#faf7ee}
+.sfrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}.sfrow.three{grid-template-columns:1fr 1fr 1fr}
+.sf{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sf>span{font:700 14px var(--disp);color:var(--ink2)}
+.sf small{font-size:12.5px;color:var(--ink3)}
+.sf input,.sf select{width:100%;border:1.5px solid var(--rule2);border-radius:8px;padding:10px 12px;color:var(--ink);font:700 16px var(--text);background:var(--sheet);min-height:46px}
+.sf input:focus,.sf select:focus{outline:none;border-color:var(--ink)}
+.solform .tblbtn{align-self:flex-start}
+.solempty{border:1.5px dashed var(--rule2);border-radius:8px;padding:22px}
+.solempty b{font:800 22px var(--disp)} .solempty p{color:var(--ink2);margin:8px 0 0}
+.soltally{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-bottom:10px}
+.soltally .big{font:800 64px/.9 var(--disp);letter-spacing:-.04em}
+.soltally b{font:800 20px/1.25 var(--disp)} .soltally p{margin:4px 0 0;color:var(--ink2);font-size:14.5px}
+.solg{margin:22px 0 6px;font-size:15px;font-stretch:80%;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.sledger{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.srow{border-bottom:1px solid var(--rule)}
+.srow summary{display:grid;grid-template-columns:182px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;cursor:pointer;list-style:none}
+.srow summary::-webkit-details-marker{display:none}
+.srow .sn b{display:block;font:800 16.5px/1.25 var(--disp)} .srow .sn small{font-size:13.5px;color:var(--ink2)}
+.srow.no .sn b{color:var(--ink3)}
+.srow .more{font:700 13px var(--disp);color:var(--ink3);text-decoration:underline;text-underline-offset:3px}
+.srow details[open] .more{color:var(--ink)}
+.why{list-style:none;margin:0 0 12px;padding:0 0 0 196px;display:flex;flex-direction:column;gap:4px;font-size:14.5px;color:var(--ink2)}
+.why li{display:flex;gap:8px;align-items:flex-start}.why li svg{margin-top:3px}
+.why .yes svg{color:var(--yes)}.why .check svg{color:var(--check)}.why .later svg{color:var(--later)}.why .no svg{color:var(--no)}
+.scards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.scard{border:1.5px solid var(--rule);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:8px;border-top:5px solid var(--sc)}
+.scard .top{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.scard .sch{font-size:12.5px;color:var(--ink3);font-weight:700}
+.scard h4{font-size:19px}.scard>p{margin:0;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.exam{margin-top:6px}
+.ebar{display:flex;gap:2px;height:14px;border-radius:4px;overflow:hidden}.ebar i{display:block;min-width:4px}
+.elab{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12.5px;color:var(--ink2);margin-top:6px}
+.elab span{display:inline-flex;gap:5px;align-items:center}.elab i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.exam small{display:block;font-size:12.5px;color:var(--ink3);margin-top:4px}
+.pftgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:36px;align-items:start;margin-top:10px}
+.pq{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.pq span{font:700 15px var(--disp);color:var(--ink2)} .pq b{font:800 28px var(--disp);letter-spacing:-.02em}
+.bands{position:relative;display:flex;gap:2px;margin-top:10px}
+.bands i{display:flex;flex-direction:column;padding:8px 8px 6px;background:#efe9d7;font-style:normal;min-width:0;border-radius:3px}
+.bands i span{font:800 14px var(--disp);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .bands i small{font-size:11.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bands i.fail{background:repeating-linear-gradient(135deg,#f0ede4 0 6px,#e4dfd2 6px 12px);color:var(--ink3)}
+.bands .mk{position:absolute;top:-8px;bottom:-8px;width:3px;margin-left:-1.5px;background:var(--red);border-radius:2px}
+.pulls{display:flex;gap:6px;margin-top:10px}.pulls i{flex:1;font-style:normal;text-align:center;padding:8px 0 6px;border-radius:6px;background:#efe9d7;display:flex;flex-direction:column}
+.pulls i b{font:800 16px var(--disp)} .pulls i small{font-size:12px;color:var(--ink3)} .pulls i.on{background:var(--ink);color:#fff} .pulls i.on small{color:#d9d1b5}
+.pscore{border-radius:8px;background:var(--ink);color:#fff;padding:22px;display:flex;flex-direction:column;gap:6px}
+.pscore>span{font:700 14px var(--disp);color:#d9d1b5} .pscore small{color:#d9d1b5;font-size:14px} .pscore p{margin:8px 0 0;font-size:14px;color:#e8e1cc}
+.pscore.fail{background:#5a5a4c}
+.apay{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px;align-items:end}
+.yrs{display:flex;gap:18px;align-items:flex-end;height:250px;border-bottom:1.5px solid var(--ink)}
+.yr{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;padding-bottom:6px;cursor:default}
+.yr .stack{flex:none;width:100%;max-width:90px;display:flex;flex-direction:column-reverse;gap:2px}
+.yr .stack i{display:block;border-radius:0 0 0 0}.yr .stack i.hand{background:var(--l1);border-radius:0 0 2px 2px}.yr .stack i.corp{background:var(--s4);border-radius:4px 4px 0 0}
+.yr b{font:800 14px var(--disp)} .yr small{font-size:13px;color:var(--ink2)}
+.kfigs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kfig{border:1.5px solid var(--rule);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:2px}
+.kfig b{font:800 24px var(--disp);letter-spacing:-.02em} .kfig span{font:700 14px var(--disp)} .kfig small{font-size:12.5px;color:var(--ink3);line-height:1.4}
+.paths{display:flex;flex-direction:column;gap:14px}
+.pstart{display:flex;gap:14px;align-items:center}.pstart b{font:800 48px/1 var(--disp)} .pstart span{font:700 18px var(--disp)}
+.pbranch{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px}
+.pnode{border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.pnode b{font:800 26px var(--disp)} .pnode span{color:inherit}
+.pnode.reg{background:var(--ink);color:#fff} .pnode.out{background:#f6f2e6;border:1.5px solid #ddd3b6}
+.pnode ul{margin:4px 0 0;padding-left:20px;font-size:15px;color:var(--ink2)} .pnode li+li{margin-top:6px}
+.force{display:flex;flex-direction:column;gap:10px;border-top:5px solid var(--sc);padding-top:16px}
+.force h3{font-size:30px}.force h4{font-size:17px;margin-top:6px}.force p{margin:0;color:var(--ink2)}
+.route{margin:0;padding:0;list-style:none;counter-reset:r;display:flex;flex-direction:column;gap:8px}
+.route li{counter-increment:r;position:relative;padding:10px 12px 10px 46px;background:#f6f2e6;border-radius:8px;font-size:15px}
+.route li:before{content:counter(r);position:absolute;left:12px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--sc);color:#fff;font:800 13px/24px var(--disp);text-align:center}
+/* ranks */
+.rkgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:28px;align-items:start}
+.ladder{display:flex;flex-direction:column;gap:4px}
+.lhead,.lrung{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:12px;align-items:center}
+.lhead span{font:800 13px var(--disp);font-stretch:80%;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);padding:0 0 6px;border-bottom:3px solid var(--sc,transparent)}
+.lrung{border:1.5px solid var(--rule);background:var(--sheet);border-radius:8px;padding:10px 12px;text-align:left;font-size:15px;transition:background .15s,border-color .15s}
+.lrung:hover{border-color:var(--ink);background:var(--tint)}
+.lrung[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.lrung .lv b{display:block;font:800 18px var(--disp)} .lrung .lv small{font-size:12.5px;color:var(--ink3)}
+.lrung[aria-pressed=true] .lv small{color:#d9d1b5}
+.paycalc{position:sticky;top:96px;border-radius:8px;background:#f6f2e6;border:1.5px solid #ddd3b6;padding:20px;display:flex;flex-direction:column;gap:8px}
+.paycalc h3{font-size:22px;line-height:1.2}
+.paybar{display:flex;gap:2px;height:22px;border-radius:5px;overflow:hidden;margin-top:12px}.paybar i{display:block}
+.paytot{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-top:2px solid var(--ink);padding-top:10px;margin-top:6px}
+.paytot span{font:700 14px var(--disp);color:var(--ink2)} .paytot b{font:800 32px var(--disp);letter-spacing:-.02em}
+@media (max-width:860px){
+  .intakes{grid-template-columns:1fr}
+  .solcheck{grid-template-columns:1fr}.solform{border-bottom:1px solid var(--rule)}
+  .sfrow.three{grid-template-columns:1fr 1fr}
+  .sfrow.segs{grid-template-columns:1fr}.sf .seg{display:flex}.sf .seg button{flex:1}
+  .srow summary{grid-template-columns:auto minmax(0,1fr);gap:6px 12px}.srow .more{display:none}.srow .sn{grid-column:1/-1}
+  .why{padding-left:0}
+  .solcheck{background:var(--sheet)}.solform{position:static}
+  .bands i small{display:none}.bands i span{font-size:12px}
+  .pq b{font-size:24px}
+  .scards{grid-template-columns:1fr}
+  .pftgrid,.apay,.pbranch,.rkgrid{grid-template-columns:1fr}
+  .yrs{height:200px}
+  .lhead,.lrung{grid-template-columns:64px repeat(3,minmax(0,1fr));gap:8px;font-size:13.5px}
+  .lhead span{font-size:11px}
+  .paycalc{position:static}
+}
+
+/* overview ladders, services, retirement */
+.acr{font-style:normal;font:800 11px var(--disp);letter-spacing:.08em;background:var(--brass);color:var(--ink);border-radius:4px;padding:2px 5px;vertical-align:3px;margin-left:4px}
+.ladders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lad h4{font-size:19px;padding-bottom:8px;border-bottom:4px solid var(--sc);margin-bottom:8px}
+.lad ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.lad li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 10px;align-items:center;padding:9px 10px;border-radius:8px;background:#f6f2e6}
+.lad li.entry{background:var(--sheet);border:1.5px solid var(--sc)}
+.lad .lvl{font:800 12px var(--disp);color:var(--ink3)}
+.lad .rk b{display:block;font:800 15px/1.2 var(--disp)} .lad .rk small{font-size:12px;color:var(--ink3)}
+.lad .ins{grid-column:2;display:flex;flex-wrap:wrap;gap:5px}
+.lad .ins.none{font-size:12.5px;color:var(--ink3)}
+.echip{border:1.5px solid var(--ink);background:var(--sheet);border-radius:6px;padding:3px 8px;font:700 12.5px var(--disp);color:var(--ink)}
+.echip.agv{background:var(--ink);color:#fff}
+.echip:hover{background:var(--tint);color:var(--ink)}
+.scard.flash{box-shadow:0 0 0 3px var(--red)}
+.leads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.lead2{background:var(--sheet);border-radius:6px;box-shadow:var(--shadow);padding:16px 18px;display:flex;flex-direction:column;gap:3px}
+.lead2 .role{font:800 12px var(--disp);font-stretch:80%;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3)}
+.lead2 b{font:800 19px/1.2 var(--disp)} .lead2 small{font-size:13.5px;color:var(--ink2);line-height:1.45}
+.svhead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:end;padding-bottom:20px;border-bottom:4px solid var(--sc);margin-bottom:22px}
+.svhead h3{font-size:clamp(26px,3vw,36px);margin-top:8px} .svhead p{margin:6px 0 0;color:var(--ink2)}
+.svrank small{display:block;font:800 12px var(--disp);font-stretch:80%;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);margin-bottom:4px}
+.svrank span{font-size:14.5px;color:var(--ink2);line-height:1.6}
+.svgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px}
+.svgrid h4,.h4s{font-size:17px;margin-bottom:8px} .svgrid p{margin:0;color:var(--ink2)}
+.facts{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.facts dt{font:800 14px var(--disp);color:var(--ink)} .facts dd{margin:0;color:var(--ink2)}
+.svsub{margin-top:34px;padding-top:24px;border-top:1px solid var(--rule)} .svsub h3{font-size:24px}
+.lrung .promo{grid-column:2/-1;font-size:12.5px;color:var(--ink3);line-height:1.35}
+.lrung[aria-pressed=true] .promo{color:#d9d1b5}
+.pfacts{margin:6px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:14px}
+.pfacts dt{font:800 13px var(--disp)} .pfacts dd{margin:0;color:var(--ink2);min-width:0;overflow-wrap:anywhere}
+@media (max-width:860px){.ladders,.leads,.svhead,.svgrid{grid-template-columns:minmax(0,1fr)}.lrung .promo{grid-column:1/-1}}
+
+.yrscale{display:flex;justify-content:space-between;font-size:12px;color:var(--ink3);margin-top:2px}
+.cvctl{display:flex;align-items:center;gap:16px;margin:6px 0 18px}.cvctl input{flex:1}.cvctl b{font:800 15px var(--disp);white-space:nowrap;min-width:96px;text-align:right}
+.cvout{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px;align-items:start}
+.cvout>.note{grid-column:1/-1;margin:0}
+.cvnow{border-radius:8px;background:#f6f2e6;border:1.5px solid #ddd3b6;padding:18px;display:flex;flex-direction:column;gap:6px}
+.cvnow h3{font-size:24px}.cvnow p{margin:0;color:var(--ink2);font-size:14.5px}
+.cvb{cursor:pointer;transition:opacity .15s}.cvb:hover{opacity:1}
+@media (max-width:860px){.cvout{grid-template-columns:minmax(0,1fr)}}
+
+.svnav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.svnav button{border:1.5px solid var(--rule2);background:var(--sheet);border-radius:999px;padding:8px 14px;font:700 14px var(--disp);color:var(--ink2);min-height:40px}
+.svnav button:hover{border-color:var(--ink);color:var(--ink)}
+.svnav button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.svpane{animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.chain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.chain li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 14px;border-radius:8px;background:#f6f2e6;margin-left:calc(var(--i)*14px);position:relative}
+.chain li:before{content:"";position:absolute;left:-10px;top:-6px;width:8px;height:calc(50% + 6px);border-left:1.5px solid var(--rule2);border-bottom:1.5px solid var(--rule2);border-bottom-left-radius:6px}
+.chain li:first-child:before{display:none}
+.chain .cu{font:800 15px/1.25 var(--disp)} .chain .cc{grid-column:1;font-size:13px;color:var(--ink3)}
+.chain .cr{grid-row:1/3;grid-column:2;align-self:center;font:800 12px var(--disp);color:#fff;background:var(--sc);border-radius:999px;padding:4px 10px;white-space:nowrap;filter:saturate(.9)}
+.cmds{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.cmd{border:1.5px solid var(--rule);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.cmd b{font:800 14.5px/1.25 var(--disp)} .cmd span{font-size:13px;color:var(--ink3)}
+.arms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.armg{border-radius:8px;background:#f6f2e6;padding:16px}
+.armg h4{font-size:17px} .armg small{display:block;color:var(--ink3);font-size:13px;margin-top:2px}
+.armg ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px;font-size:14.5px}
+.armg li{padding-left:14px;position:relative}.armg li:before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--sc)}
+.regs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.reg{border:1.5px solid var(--rule);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;transition:border-color .15s,transform .15s}
+.reg:hover{border-color:var(--ink);transform:translateY(-1px)}
+.reg.mech{background:#f6f2e6}
+.rtop{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.rtop b{font:800 15.5px/1.25 var(--disp)}.rtop small{font-size:12px;color:var(--ink3);white-space:nowrap}
+.motto{margin:4px 0 0;font:700 italic 16px/1.35 var(--text);color:var(--ink)}.motto.none{font-style:normal;font-weight:400;color:var(--ink3);font-size:13.5px}
+.mean{margin:0;font-size:13.5px;color:var(--ink2)}.rc{margin:auto 0 0;padding-top:6px;font-size:12.5px;color:var(--ink3)}
+.sfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.sf1{border-radius:8px;border:1.5px solid var(--rule);padding:18px;display:flex;flex-direction:column;gap:8px}
+.sf1 h3{font-size:24px}.sf1>p{margin:0;color:var(--ink2)}
+@media (max-width:860px){.arms{grid-template-columns:minmax(0,1fr)}.chain li{margin-left:calc(var(--i)*6px);grid-template-columns:minmax(0,1fr)}.chain .cr{grid-row:auto;grid-column:1;justify-self:start;margin-top:4px}.cmds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.svpane{animation:none}}
+
+.units{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.urow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;cursor:default}
+.ulab b{display:block;font:800 18px var(--disp)} .ulab span{font-size:13px;color:var(--ink2)}
+.udots{display:flex;flex-wrap:wrap;gap:4px}
+.udots i{width:12px;height:12px;border-radius:50%;background:color-mix(in srgb,var(--uc) 28%,#fff)}
+.udots i.seat{background:var(--ink);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--ink)}
+@media (max-width:420px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.urow{grid-template-columns:minmax(0,1fr)}.udots i{width:10px;height:10px}}
+
+.lgpills button{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--rule);background:var(--sheet);border-radius:999px;padding:5px 12px;font:700 13.5px var(--disp);color:var(--ink2);min-height:34px}
+.lgpills button:hover{border-color:var(--ink)} .lgpills button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.lgpills button i{width:10px;height:10px;border-radius:50%} .lgpills .clr{border-style:dashed}
+
+/* hero: the field. Dark olive sheet, service scene, radar scope */
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;margin-bottom:22px;overflow:hidden;background:#29331a;color:var(--cream)}
+.hcopy{--hp:clamp(26px,4vw,56px);padding:var(--hp) var(--hp) 0;display:flex;flex-direction:column}
+.hero h1{font-size:clamp(38px,5.2vw,68px);letter-spacing:-.035em;line-height:.98;max-width:13ch;color:var(--cream)}
+.hero .lede{color:#cfc7aa;font-size:18.5px;margin:18px 0 24px;max-width:50ch}
+.hero :focus-visible{outline-color:var(--brass)}
+.hcta{display:flex;gap:10px;flex-wrap:wrap}
+.btn.line{background:var(--sheet);color:var(--ink);border-color:var(--ink)} a.btn{text-decoration:none}
+.hero .btn{background:var(--brass);color:var(--ink)} .hero .btn:hover{background:#e2b653}
+.hero .btn.line{background:transparent;color:var(--cream);border-color:rgba(244,238,216,.55)} .hero .btn.line:hover{border-color:var(--cream);background:rgba(255,255,255,.06)}
+#pano{margin:auto calc(-1*var(--hp)) 0;padding-top:28px}
+@media (max-width:680px){#pano{padding-top:18px}}
+.pano{display:block;width:100%;height:auto;overflow:visible}
+.pn-land{fill:#1e2612} .pn-sea{fill:#182118}
+.pn-wave{fill:none;stroke:#56694a;stroke-width:1.6;stroke-linecap:round}
+.pn-trail{fill:none;stroke:url(#trail);stroke-width:3;stroke-linecap:round}
+.veh,.rd-veh{cursor:pointer;outline:none}
+.veh .vb{fill:#d6c9a0;transition:fill .2s}
+.veh .vd{fill:none;stroke:#29331a;stroke-width:1.8;stroke-linecap:round}
+.rd-veh .vb{fill:#c9bc92;transition:fill .2s}
+.rd-veh .vd{fill:none;stroke:#18200f;stroke-width:5;stroke-linecap:round}
+.veh:hover .vb,.veh:focus-visible .vb,.rd-veh:hover .vb,.rd-veh:focus-visible .vb{fill:var(--brass)}
+.veh:focus-visible .vb{stroke:var(--cream);stroke-width:3;paint-order:stroke}
+.rd-veh:focus-visible .vb{stroke:var(--cream);stroke-width:10;paint-order:stroke}
+.hradar{background:radial-gradient(circle at 50% 48%,#212b15 0,#151b0c 78%);border-left:1px solid rgba(0,0,0,.35);padding:clamp(18px,2.6vw,34px);display:flex;align-items:center;justify-content:center}
+#radar{width:100%;max-width:440px}
+.radar{width:100%;height:auto;display:block;overflow:visible}
+.rd-rim{fill:none;stroke:#8f8a68;stroke-width:1.5;stroke-dasharray:2 4}
+.rd-face{fill:url(#rdFace);stroke:#5f7a2b;stroke-width:2}
+.rd-ring{fill:none;stroke:#3c5121;stroke-width:1;stroke-dasharray:3 4}
+.rd-sec{stroke:#3c5121;stroke-width:1}
+.rd-arm{stroke:#b6e07a;stroke-width:1.5;opacity:.85}
+.rd-core{fill:#0e1408;stroke:#ff5a47;stroke-width:1.5;stroke-dasharray:3 2}
+.rd-now{font:800 11px var(--disp);font-stretch:78%;letter-spacing:.1em;fill:#ff7a68} .rd-now2{font:800 9px var(--disp);font-stretch:78%;letter-spacing:.12em;fill:#ff7a68}
+.blip{cursor:pointer;outline:none}.b-hit{fill:transparent}
+.b-dot{fill:#efe6c8;stroke:#121909;stroke-width:2;transition:transform .6s cubic-bezier(.2,.8,.2,1),fill .3s;transform-box:fill-box;transform-origin:center}
+.blip.sol .b-dot{fill:#121909;stroke:var(--brass);stroke-width:2.4}
+.blip.open .b-dot{fill:#ff5a47;stroke:#121909}
+.blip.lit .b-dot,.blip:hover .b-dot,.blip:focus-visible .b-dot{transform:scale(1.45)}
+.blip.lit:not(.open):not(.sol) .b-dot{fill:#d9f2a8}
+.blip:focus-visible .b-hit{stroke:var(--brass);stroke-width:2}
+.b-ping{fill:none;stroke:#ff5a47;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ping 2.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.2);opacity:0}}
+/* ticker */
+.ticker{position:relative;display:flex;align-items:center;border-top:1px solid rgba(255,255,255,.07);background:#1a2110;height:34px;overflow:hidden}
+.tk-lab{flex:none;padding:0 12px 0 max(24px,calc((100vw - 1200px)/2 + 24px));font:800 11px var(--disp);font-stretch:78%;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);display:flex;align-items:center;height:100%;background:#1a2110;z-index:1}
+.tk-view{overflow-x:auto;scrollbar-width:none;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 94%,transparent)}
+.tk-track{display:flex;width:max-content}
+.tk-row{display:flex}
+.tk{border:0;background:none;display:inline-flex;gap:7px;align-items:center;padding:0 18px;font-size:13px;color:#cfc7aa;white-space:nowrap;height:34px;border-right:1px solid rgba(255,255,255,.1)}
+.tk b{font:700 13px var(--disp);color:var(--cream)} .tk.live b,.tk.live span{color:#ff8a78}
+.tk.live:before{content:"";width:7px;height:7px;border-radius:50%;background:#ff5a47}
+.tk:hover b{text-decoration:underline;text-underline-offset:3px}
+.tk-view::-webkit-scrollbar{display:none}
+/* compare and tracker */
+.entw{position:relative;display:grid}
+.entw .ent{height:100%;padding-bottom:56px}
+.cmpbtn{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--rule2);background:var(--sheet);border-radius:999px;padding:4px 10px 4px 7px;font:700 12.5px var(--disp);color:var(--ink2);min-height:30px}
+.cmpbtn i{width:14px;height:14px;border:1.5px solid var(--ink3);border-radius:4px;display:inline-block}
+.cmpbtn:hover{border-color:var(--ink);color:var(--ink)}
+.cmpbtn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.cmpbtn[aria-pressed=true] i{border-color:#fff;background:var(--sheet);box-shadow:inset 0 0 0 3px var(--ink)}
+.cmpbtn:disabled{opacity:.4;cursor:not-allowed}
+.cmptray{position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.cmptray.on{transform:none;pointer-events:auto}
+.cmptray .ct{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--sheet);border-radius:10px 10px 0 0;box-shadow:0 -8px 28px -10px rgba(0,0,0,.35);padding:12px 18px;max-width:1152px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ctr{display:flex;gap:8px}
+.cchip{display:inline-flex;align-items:center;gap:4px;border-radius:999px;background:color-mix(in srgb,var(--c) 14%,#fff);border:1.5px solid var(--c);padding:3px 4px 3px 11px;font:700 13.5px var(--disp)}
+.cchip button{border:0;background:none;padding:3px;display:flex;color:var(--ink2)}
+.btn.sm{padding:9px 14px;font-size:14.5px}.btn:disabled{opacity:.45;cursor:not-allowed}
+.cmpt{font-size:14px;table-layout:fixed;min-width:640px}.cmpt th:first-child{width:150px}.cmpt td,.cmpt th{white-space:normal!important}.cmpt th[scope=row]{text-align:left;font:800 13px var(--disp);color:var(--ink);white-space:nowrap;vertical-align:top;padding-right:14px}
+.cmpt td{vertical-align:top;text-align:left;color:var(--ink2);min-width:160px}.cmpt thead th{text-align:left;font:800 15px var(--disp);color:var(--ink)}
+.cdot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.trk.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tracker{margin-bottom:22px}
+.trow{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.tname b{display:block;font:800 16px var(--disp);color:var(--ink)}.tname span{font-size:12.5px;color:var(--ink3)}
+.tsteps{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+.tsteps button{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--rule2);background:var(--sheet);border-radius:999px;padding:4px 10px 4px 4px;font:700 12.5px var(--disp);color:var(--ink2);min-height:32px}
+.tsteps i{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#f1ecdd;font:800 11px var(--disp);font-style:normal;color:var(--ink3)}
+.tsteps button[aria-pressed=true]{border-color:var(--c);color:var(--ink)}.tsteps button[aria-pressed=true] i{background:var(--c);color:#fff}
+.tsteps i svg{width:14px;height:14px}
+.tdel{border:0;background:none;color:var(--ink3);padding:8px;border-radius:6px}.tdel:hover{background:#f1ecdd;color:var(--ink)}
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}.hradar{border-left:0;border-top:1px solid rgba(0,0,0,.35)}}
+@media (max-width:680px){.trow{grid-template-columns:minmax(0,1fr) auto}.tsteps{grid-column:1/-1;grid-row:2}.tk-lab{padding-left:12px}.ticker{height:40px}.tk{height:40px}}
+@media (max-width:560px){
+  .lhead{grid-template-columns:repeat(3,minmax(0,1fr))}.lhead span:first-child{display:none}
+  .lrung{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px;font-size:13.5px;line-height:1.3}
+  .lrung .lv{grid-column:1/-1;display:flex;gap:10px;align-items:baseline}.lrung .lv b{display:inline}
+  .lrung>span{min-width:0;overflow-wrap:anywhere;hyphens:auto}
+  .lrung .promo{grid-column:1/-1}
+}
+@media (max-width:680px){.cmpbtn{min-height:44px}.entw .ent{padding-bottom:70px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="mast"><h1 class="sr">Defence Entry Atlas: Army, Navy and Air Force entries</h1><div class="wrap">
+  <button class="brand" data-go="check">
+    <!--LOGO-->
+    <span><b>Defence Entry Atlas <i class="acr">DEA</i></b><span>Army · Navy · Air Force</span></span>
+  </button>
+  <nav class="tabs" aria-label="Sections">
+    <button class="tab" data-go="check">Check</button>
+    <button class="tab" data-go="entries">Entries</button>
+    <button class="tab" data-go="calendar">Calendar</button>
+    <button class="tab" data-go="numbers">Numbers</button>
+    <button class="tab" data-go="journey">Selection</button>
+    <button class="tab" data-go="soldiers">Soldiers &amp; JCOs</button>
+    <button class="tab" data-go="ranks">Ranks &amp; pay</button>
+    <button class="tab" data-go="services">Services</button>
+    <button class="tab" data-go="sources">Sources</button>
+  </nav>
+</div><div class="ticker" id="ticker" aria-label="Application windows, soonest first"></div></header>
+
+<main>
+<section class="view" data-view="check"><div class="wrap">
+  <div class="sheet hero">
+    <div class="hcopy">
+      <h1 id="heroCount">Find your way into the Army, Navy or Air Force.</h1>
+      <p class="lede" id="heroLede"></p>
+      <div class="hcta"><a class="btn" href="#wizardTop" onclick="document.getElementById('wizardTop').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return false;">Check my eligibility</a><button class="btn line" data-go="entries">See every entry</button></div>
+      <div id="pano"></div>
+    </div>
+    <div class="hradar"><div id="radar"></div></div>
+  </div>
+  <div class="sheet lead" id="wizardTop">
+    <div class="ask">
+      <p class="nowline" id="nowline"></p>
+      <h2 class="ttl">Which officer entries can you apply for, and when?</h2>
+      <p class="lede">Answer a few questions. You get all thirteen officer entries (NDA, CDS, AFCAT and the Army's direct entries), with the reason for each and when it opens, checked against the official notices. Joining as an Agniveer, soldier, NCO or JCO? Use the Soldiers &amp; JCOs tab.</p>
+      <div id="wizard" class="qwrap"></div>
+    </div>
+    <aside class="when" aria-labelledby="whenH">
+      <h2 id="whenH" class="sr-only" style="position:absolute;left:-9999px">Open now and next</h2>
+      <div id="pmHero"></div>
+      <ul class="nextup" id="nextup"></ul>
+    </aside>
+  </div>
+  <div class="sheet pad" id="results" hidden style="margin-top:22px">
+    <div class="summary"><div class="bignum" id="bignum"></div><div><h2 id="sumH"></h2><p id="sumP"></p><div class="tally" id="tally"></div></div></div>
+    <div class="fil" id="rfilters" style="margin-top:22px"></div>
+    <ol class="ledger" id="ledger"></ol>
+    <div style="margin-top:34px">
+      <div class="sec-h"><div><h3>Where your birthday falls</h3><p>Each bar is the birth-date window of an entry's latest course. The violet line is you. Hover or tap a bar for exact dates.</p></div></div>
+      <div class="chart" id="ageChart"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="view" data-view="entries"><div class="wrap">
+  <div class="vh"><h2>Thirteen ways in</h2><p>Five through UPSC's written exams; one through the Air Force's own AFCAT exam; seven are the Army's direct entries, which shortlist on marks or certificates instead. Each patch shows the seats in its latest course. Open one for its full rules.</p></div>
+  <div class="sheet pad tracker" id="tracker" hidden></div>
+  <div class="sheet pad">
+    <div class="fil" id="efilters"></div>
+    <div class="sheetgrid" id="egrid"></div>
+  </div>
+  <div class="sheet pad">
+    <div class="sec-h"><div><h3>Age windows side by side</h3><p>Born inside a bar? You meet that entry's age rule for its latest course.</p></div></div>
+    <div class="chart" id="ageChart2"></div>
+  </div>
+</div></section>
+
+<section class="view" data-view="calendar"><div class="wrap">
+  <div class="vh"><h2>The 2027 calendar</h2><p>UPSC's dates come from its notices and, for the second 2027 cycle, from reports of its 2027 calendar. The Army, the Air Force (AFCAT) and the Agniveer recruiters publish their notices one at a time, so their 2027 windows are shown where they fell in 2026, marked expected.</p></div>
+  <div class="sheet pad">
+    <div class="sec-h"><div><h3 id="calH"></h3></div><div class="seg" id="calMode"><button data-v="2027" aria-pressed="true">2027 ahead</button><button data-v="2026" aria-pressed="false">2026 record</button></div></div>
+    <div class="legend" id="calLegend"></div>
+    <div class="chart" id="calChart"></div>
+    <button class="tblbtn" data-table="calTable">Show as a list</button><div class="tblwrap" id="calTable" hidden></div>
+    <p class="note" id="calNote"></p>
+  </div>
+</div></section>
+
+<section class="view" data-view="numbers"><div class="wrap">
+  <div class="vh"><h2>Seats, cut-offs and how many get picked</h2><p>From UPSC's cut-off files, marks lists and results, and the Army's notices. Hover or tap anything for exact figures; every chart has a table.</p></div>
+  <div class="ntabs" id="ntabs" role="group" aria-label="Sections of this page">
+    <button class="ntab" data-n="seats" aria-pressed="true"><b>Seats</b><span>Where the vacancies are</span></button>
+    <button class="ntab" data-n="cutoffs" aria-pressed="false"><b>Cut-offs</b><span>Marks needed, by cycle</span></button>
+    <button class="ntab" data-n="selection" aria-pressed="false"><b>Selection</b><span>Picked per seat</span></button>
+    <button class="ntab" data-n="ncc" aria-pressed="false"><b>NCC bonus</b><span>Calculator</span></button>
+  </div>
+  <div id="npanels">
+    <div data-np="seats">
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3 id="seatsTitle"></h3><p id="seatsSub"></p></div><div class="seg" id="seatsMode"><button data-v="year" aria-pressed="true">Per year (2026)</button><button data-v="latest" aria-pressed="false">Latest course</button></div></div>
+        <div class="legend"><span><i style="background:var(--men)"></i>Men</span><span><i style="background:var(--women)"></i>Women</span><span><i style="background:var(--combined)"></i>Men or women (combined)</span></div>
+        <div class="chart" id="seatsChart"></div>
+        <button class="tblbtn" data-table="seatsTable">Show as a table</button><div class="tblwrap" id="seatsTable" hidden></div>
+        <div class="means" id="seatsMeans"></div>
+      </div>
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3>Seat changes, course by course</h3><p>Green and red mark a change from the previous course.</p></div><div class="seg" id="cgMode"><button data-v="nda" aria-pressed="true">NDA &amp; NA</button><button data-v="cds" aria-pressed="false">CDS</button><button data-v="army" aria-pressed="false">Army direct</button></div></div>
+        <div class="tblwrap cg" id="cgTable"></div>
+        <div class="means" id="cgMeans"></div>
+        <div class="tip-box" id="cgTip"></div>
+      </div>
+    </div>
+    <div data-np="cutoffs" hidden>
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3>In 2026 the NDA cut-off for men fell to its lowest since at least 2016, while women now need more</h3><p>Marks of the last candidate called to SSB (written, out of 900) and the last one recommended (final, out of 1,800), from 2016 on. The 2017 figures (hollow points) come from copies on other sites, as UPSC no longer has them online. Separate cut-offs for women start with NDA II 2025.</p></div><div class="seg" id="ndaMode"><button data-v="written" aria-pressed="true">Written</button><button data-v="final" aria-pressed="false">Final</button></div></div>
+        <div class="legend"><span><i style="background:var(--men)"></i>Everyone until NDA I 2025, then men</span><span><i style="background:var(--women)"></i>Women</span><span><i style="background:#fff;border:2px solid var(--men);border-radius:50%"></i>Not from UPSC's own files (*)</span></div>
+        <div class="chart" id="ndaChart"></div>
+        <button class="tblbtn" data-table="ndaTable">Show as a table</button><div class="tblwrap" id="ndaTable" hidden></div>
+        <div class="means" id="ndaMeans"></div>
+      </div>
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3>CDS cut-offs, as a share of the maximum</h3><p>IMA, INA and AFA are marked out of 300 written and 600 final; OTA out of 200 and 400. Percentages put all five on one scale; hover for raw marks. Hollow points are not from UPSC's own files.</p></div><div class="seg" id="cdsMode"><button data-v="written" aria-pressed="true">Written</button><button data-v="final" aria-pressed="false">Final</button></div></div>
+        <div class="legend" id="cdsLegend"></div>
+        <div class="chart" id="cdsChart"></div>
+        <button class="tblbtn" data-table="cdsTable">Show as a table</button><div class="tblwrap" id="cdsTable" hidden></div>
+        <div class="means" id="cdsMeans"></div>
+        <p class="note">CDS I 2026 cut-offs are not yet published. The Army posts direct-entry shortlisting cut-offs only for the live course and does not archive them.</p>
+      </div>
+    </div>
+    <div data-np="selection" hidden>
+      <div class="two">
+        <div class="sheet pad"><div class="sec-h"><div><h3>Since 2023, NDA has recommended 1.6 to 2 candidates per seat, up from 0.9 to 1.4 in most earlier cycles</h3><p>Candidates on UPSC's final list per notified seat. Hatched bars use figures not from UPSC's own files. Medicals and merit decide who joins.</p></div></div><div class="chart" id="ndaRatio"></div><button class="tblbtn" data-table="ndaRatioTable">Show as a table</button><div class="tblwrap" id="ndaRatioTable" hidden></div><div class="means" id="ratioMeans"></div></div>
+        <div class="sheet pad"><div class="sec-h"><div><h3>CDS I 2026: called to SSB per seat</h3><p>Written-qualified candidates divided by seats. UPSC's press note gives no OTA figure.</p></div></div><div class="chart" id="ssbRatio"></div><div class="means" id="ssbMeans"></div></div>
+      </div>
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3 id="dbTitle"></h3><p>Seats (hollow) against candidates on the final list (solid), per academy. One person can appear on several CDS lists.</p></div><div class="seg" id="dbMode"></div></div>
+        <div class="chart" id="dbChart"></div>
+        <button class="tblbtn" data-table="dbTable">Show as a table</button><div class="tblwrap" id="dbTable" hidden></div>
+        <div class="means" id="dbMeans"></div>
+        <p class="note" id="dbNote"></p>
+      </div>
+    </div>
+    <div data-np="ncc" hidden>
+      <div class="sheet pad">
+        <div class="sec-h"><div><h3>Work out your NCC Special Entry bonus marks</h3><p>The Army shortlists NCC Special Entry applicants for SSB on bonus marks out of 100, then calls them in merit order. The scale is identical in all four 2026 notices.</p></div></div>
+        <div class="calc">
+          <div>
+            <label for="gradPct" style="font:800 16px var(--disp)">Graduation aggregate (%)</label>
+            <div class="field" style="margin:8px 0 10px"><input id="gradPct" type="number" min="0" max="100" step="0.01" value="72" style="min-width:130px;width:150px"></div>
+            <input type="range" id="gradRange" min="40" max="100" step="0.5" value="72" aria-label="Graduation percentage">
+            <div style="margin-top:20px;font:800 16px var(--disp)">NCC 'C' certificate grade</div>
+            <div class="seg" id="gradeSeg" style="margin-top:8px"><button data-v="A" aria-pressed="false">A grade</button><button data-v="B" aria-pressed="true">B grade</button></div>
+            <p class="note">Final-year students: the notice uses the aggregate of your first two years (3-year degree) or three years (4-year degree), and your final aggregate must not fall below it.</p>
+          </div>
+          <div><div class="gauge" id="gauge"></div><div id="gaugeSplit" style="color:var(--ink2);margin-top:10px"></div><div class="bands" id="bands"></div></div>
+        </div>
+        <div class="means" id="nccMeans"></div>
+        <p class="note" id="nccNote"></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="view" data-view="journey"><div class="wrap">
+  <div class="vh"><h2>From application to commission</h2><p>Every entry narrows the same way: many apply, few are commissioned. Pick an entry, then a band of the funnel, for what happens at that stage and the numbers UPSC has published.</p></div>
+  <div class="sheet pad">
+    <div class="fil routepick" id="routeChips"></div>
+    <div class="track"><div class="funnel" id="funnel" aria-label="Selection stages"></div><div class="sdetail" id="sdetail"></div></div>
+  </div>
+</div></section>
+
+<section class="view" data-view="soldiers"><div class="wrap">
+  <div class="vh"><h2>Jawans, NCOs and JCOs: joining below officer rank</h2><p>Soldiers, sailors and airmen join through the Agnipath scheme for four years; a few Army trades, and some NCO and JCO posts, still take direct entrants into the regular cadre. Everything here is from the 2026–27 notices.</p></div>
+  <div class="intakes" id="intakes"></div>
+  <div class="ntabs" id="stabs" role="group" aria-label="Sections of this page">
+    <button class="ntab" data-s="overview" aria-pressed="true"><b>Jawan to JCO</b><span>Where you can join</span></button>
+    <button class="ntab" data-s="check" aria-pressed="false"><b>Check</b><span>Which entries fit you</span></button>
+    <button class="ntab" data-s="entries" aria-pressed="false"><b>Entries</b><span>Rules and exam pattern</span></button>
+    <button class="ntab" data-s="pft" aria-pressed="false"><b>Fitness test</b><span>Score your run</span></button>
+    <button class="ntab" data-s="money" aria-pressed="false"><b>Pay &amp; after</b><span>Seva Nidhi, what next</span></button>
+  </div>
+  <div id="spanels">
+    <div data-sp="overview"><div class="sheet pad" id="solOverview"></div></div>
+    <div data-sp="check" hidden><div class="sheet solcheck"><form class="solform pad" id="solForm" onsubmit="return false" aria-label="Your details"></form><div class="solout pad" id="solOut" aria-live="polite"></div></div></div>
+    <div data-sp="entries" hidden><div class="sheet pad">
+      <div class="fil"><div class="seg" id="eSvc" role="group" aria-label="Service"><button data-v="all">All</button><button data-v="army">Army</button><button data-v="navy">Navy</button><button data-v="iaf">Air Force</button></div><span class="note" style="margin:0">Heights shown for: <b id="entRegion"></b> (change it in Check)</span></div>
+      <div class="scards" id="solEntries"></div></div></div>
+    <div data-sp="pft" hidden>
+      <div class="sheet pad"><div class="sec-h"><h3>Army physical fitness test</h3><div class="seg" id="pftSex" role="group" aria-label="Who"><button data-v="m">Men</button><button data-v="f">Women (Military Police)</button></div></div><div id="pftBox"></div><div class="means" id="pftMeans"></div></div>
+      <div class="sheet pad two"><div><h3 class="h3s" style="margin-bottom:12px">Navy and Air Force</h3><div class="tblwrap" id="pftOther"></div></div><div><h3 class="h3s" style="margin-bottom:12px">Army bonus marks</h3><div class="tblwrap" id="bonus"></div></div></div></div>
+    <div data-sp="money" hidden>
+      <div class="sheet pad"><div class="sec-h"><h3>The Agnipath package, month by month</h3></div><div class="apay"><div id="apay"></div><div class="kfigs" id="apayK"></div></div><div class="means" id="apayMeans"></div></div>
+      <div class="sheet pad"><div class="sec-h"><h3>After four years</h3></div><div id="after"></div></div></div>
+  </div>
+</div></section>
+
+<section class="view" data-view="ranks"><div class="wrap">
+  <div class="vh"><h2>Ranks and pay, across the three services</h2><p>One pay matrix covers the Army, Navy and Air Force, so a rank in one service sits on the same pay level as its equal in the others. Pick a rank to see the monthly pay.</p></div>
+  <div class="ntabs" id="rktabs" role="group" aria-label="Sections of this page">
+    <button class="ntab" data-v="ladder" aria-pressed="true"><b>Ranks</b><span>Pay at each rank</span></button>
+    <button class="ntab" data-v="career" aria-pressed="false"><b>Pay over a career</b><span>Year by year, with promotions</span></button>
+    <button class="ntab" data-v="retire" aria-pressed="false"><b>Retirement &amp; pension</b><span>When, and how much</span></button>
+  </div>
+  <div id="rkpanels">
+  <div data-rp="ladder"><div class="sheet pad"><div class="fil"><div class="seg" id="rkMode" role="group" aria-label="Ranks"><button data-v="officers">Officers</button><button data-v="ors">JCOs and other ranks</button></div></div>
+    <div class="rkgrid"><div class="ladder" id="ladder" role="group" aria-label="Rank ladder"></div><div class="paycalc" id="paycalc" aria-live="polite"></div></div>
+    <div class="means" id="payMeans"></div>
+    <p class="note" id="paySrc"></p></div></div>
+  <div data-rp="career" hidden><div class="sheet pad">
+    <div class="sec-h"><div><h3>Pay over a whole career</h3><p>Pick a path, then drag through the years or tap a bar. Each bar is one year's monthly pay (basic, MSP and DA); the colour deepens with each pay level.</p></div>
+      <div class="seg" id="cvMode" role="group" aria-label="Who"><button data-v="officers">Officers</button><button data-v="ors">Soldiers</button></div></div>
+    <div class="fil"><span class="note" style="margin:0">Path:</span><div class="seg" id="cvPath" role="group" aria-label="Career path"></div></div>
+    <div class="chart" id="cvChart"></div>
+    <div class="cvctl"><input type="range" id="cvYear" min="0" max="34" step="1" aria-label="Year of service"><b id="cvYearLab"></b></div>
+    <div class="cvout" id="cvOut" aria-live="polite"></div>
+  </div></div>
+  <div data-rp="retire" hidden><div class="sheet pad"><div class="sec-h"><div><h3>Retirement and pension</h3><p>When each rank retires, and what the pension rules say.</p></div></div>
+    <div class="two"><div><h4 class="h4s">Retirement age by rank (Army) *</h4><div class="tblwrap" id="retTable"></div></div><div><h4 class="h4s">Pension rules</h4><div class="kfigs" id="penK"></div></div></div>
+    <p class="note" id="penSrc"></p></div></div>
+  </div>
+</div></section>
+
+<section class="view" data-view="services"><div class="wrap">
+  <div class="vh"><h2>The three services, in brief</h2><p>Who leads them, how they began, and a few facts every aspirant should know.</p></div>
+  <div class="leads" id="svTop"></div>
+  <div class="ntabs" id="svtabs" role="group" aria-label="Sections of this page"><button class="ntab" data-v="army"><b>Indian Army</b><span>With RR and Assam Rifles</span></button><button class="ntab" data-v="navy"><b>Indian Navy</b><span>Sailors and ships</span></button><button class="ntab" data-v="iaf"><b>Indian Air Force</b><span>Flying and ground duty</span></button></div>
+  <div class="sheet pad" id="svBody"></div>
+  <p class="note" id="svSrc"></p>
+</div></section>
+
+<section class="view" data-view="sources"><div class="wrap">
+  <div class="vh"><h2>Where every number comes from</h2><p>Mostly official documents: UPSC's notices, cut-off files, marks lists and results, and the Indian Army's course notifications, each value read on the page of the PDF itself. Where UPSC no longer publishes a file, older figures come from its press notes reprinted by PIB (marked †) or from news and coaching sites (marked *). The NDA &amp; CDS (II) 2027 dates come from news reports of UPSC's 2027 calendar. This is not an official site; the notice always wins.</p></div>
+  <div class="sheet pad">
+    <details class="acc" open><summary>Eligibility rules used</summary><div class="in wide"><input class="search" id="ruleSearch" placeholder="Filter, e.g. AFA, women, JAG" aria-label="Filter rules"><div class="tblwrap" id="ruleTable"></div></div></details>
+    <details class="acc"><summary>Documents</summary><div class="in" id="docList"></div></details>
+    <details class="acc"><summary>Agniveer, soldier, AFCAT and pay documents</summary><div class="in" id="solDocs"></div></details>
+    <details class="acc"><summary>Figures from outside UPSC's own files (* and †)</summary><div class="in" id="webSrc"></div></details>
+    <details class="acc"><summary>What the checker does and does not check</summary><div class="in" id="scope"></div></details>
+    <details class="acc"><summary>Errors found in the official documents</summary><div class="in" id="quirks"></div></details>
+    <details class="acc"><summary>Privacy</summary><div class="in"><p style="margin:0">The checker runs entirely in your browser. Your answers are stored only on this device so the form remembers them; they are never sent anywhere. The one exception is Send feedback: what you type in that form, and the tab you were on, go to Formspree, the service that delivers it to us by email. UPSC's marks lists include candidates' names: this site uses only counts and cut-offs from them, never names.</p></div></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="fl"><span>Defence Entry Atlas (DEA) is not an official site of UPSC, the Ministry of Defence, the Ministry of Home Affairs, or the Army, Navy or Air Force. Always confirm with the notice.</span><span id="updated"></span></div><div class="fr"><button type="button" class="link fbk">Send feedback</button><span class="copy">&copy; 2026 Defence Entry Atlas. All rights reserved.</span></div></div></footer>
+<div id="tip" aria-hidden="true"></div>
+<div id="drawer" aria-hidden="true"><div class="bg"></div><div class="panel" role="dialog" aria-modal="true" aria-labelledby="dTitle"><button class="x" aria-label="Close"><svg class="i" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button><div id="dBody"></div></div></div>
+
+<script>
+/*ENGINE*/
+</script>
+<script>
+/*INSIGHTS*/
+</script>
+<script>
+/*SOLDIER*/
+</script>
+<script>
+(function(){
+"use strict";
+const RULES=/*RULES*/, CYC=/*CYCLES*/, ARMY=/*ARMY*/, SOL=/*SOL*/, RANKS=/*RANKS*/, AFC=/*AFCAT*/, SVC_DATA=/*SERVICES*/;
+const UPDATED="15 December 2026";
+const $=(s,r)=>(r||document).querySelector(s), $$=(s,r)=>Array.from((r||document).querySelectorAll(s));
+const NS="http://www.w3.org/2000/svg";
+function h(t,a,...k){const e=document.createElement(t);if(a)for(const x in a){const v=a[x];if(v==null||v===false)continue;if(x==="html")e.innerHTML=v;else if(x.startsWith("on"))e.addEventListener(x.slice(2),v);else e.setAttribute(x,v===true?"":v);}k.flat().forEach(c=>{if(c!=null&&c!==false)e.append(c.nodeType?c:String(c));});return e;}
+function s(t,a,...k){const e=document.createElementNS(NS,t);if(a)for(const x in a){const v=a[x];if(v==null)continue;if(x.startsWith("on"))e.addEventListener(x.slice(2),v);else e.setAttribute(x,v);}k.flat().forEach(c=>{if(c!=null)e.append(c.nodeType?c:String(c));});return e;}
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function fmt(iso){if(!iso)return "";const[y,m,d]=iso.split("-").map(Number);return d+" "+MON[m-1]+" "+y;}
+function fmtS(iso){const[y,m,d]=iso.split("-").map(Number);return d+" "+MON[m-1];}
+function nf(x){if(x==null||x==="")return "–";return Number.isInteger(+x)?(+x).toLocaleString("en-IN"):(+x).toFixed(2);}
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function todayISO(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+const TODAY=todayISO();
+const days=(a,b)=>Math.round((Date.parse(b+"T00:00:00Z")-Date.parse(a+"T00:00:00Z"))/864e5);
+const fixDates=t=>t.replace(/\d{4}-\d{2}-\d{2}/g,fmt);
+const SMOOTH=()=>matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+const shiftY=(iso,n)=>{const[y,m,d]=iso.split("-");return (+y+n)+"-"+m+"-"+d;};
+const ICON={yes:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',check:'<circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.4v.2"/>',later:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',no:'<path d="M7 7l10 10M17 7L7 17"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>'};
+const icon=(k,cls)=>{const e=document.createElementNS(NS,"svg");e.setAttribute("viewBox","0 0 24 24");e.setAttribute("class","i "+(cls||""));e.setAttribute("aria-hidden","true");e.innerHTML=ICON[k];return e;};
+
+/* tooltip */
+const tip=$("#tip");
+function showTip(e,html){tip.innerHTML=html;tip.classList.add("on");moveTip(e);}
+function moveTip(e){const p=e.touches?e.touches[0]:e;const w=tip.offsetWidth,hh=tip.offsetHeight;let x=p.clientX+14,y=p.clientY+14;if(x+w>innerWidth-8)x=p.clientX-w-14;if(y+hh>innerHeight-8)y=p.clientY-hh-14;tip.style.left=Math.max(8,x)+"px";tip.style.top=Math.max(8,y)+"px";}
+function hideTip(){tip.classList.remove("on");}
+function hover(el,html){const f=()=>typeof html==="function"?html():html;el.addEventListener("mouseenter",e=>showTip(e,f()));el.addEventListener("mousemove",moveTip);el.addEventListener("mouseleave",hideTip);el.addEventListener("click",e=>showTip(e,f()));}
+addEventListener("scroll",hideTip,{passive:true});
+
+/* postmark */
+let pmN=0;
+function postmark(o){const id="pm"+(++pmN),W=200,ink=o.ink||"var(--pm)";
+  const g=s("svg",{viewBox:"0 0 "+W+" 200",class:o.cls||"",role:"img","aria-label":o.aria||""});
+  g.append(s("defs",null,s("path",{id:id+"t",d:"M 100,100 m -76,0 a 76,76 0 1,1 152,0"}),s("path",{id:id+"b",d:"M 100,100 m -84,0 a 84,84 0 0,0 168,0"})));
+  const grp=s("g",{fill:"none",stroke:ink,"stroke-width":"3",transform:"rotate("+(o.rot||-6)+" 100 100)"});
+  grp.append(s("circle",{cx:100,cy:100,r:93}),s("circle",{cx:100,cy:100,r:64,"stroke-width":"1.6"}));
+  g.append(grp);
+  const tg=s("g",{transform:"rotate("+(o.rot||-6)+" 100 100)",fill:ink,style:"font-family:var(--disp);font-weight:800;font-stretch:75%;letter-spacing:.08em"});
+  tg.append(s("text",{"font-size":"15"},s("textPath",{href:"#"+id+"t",startOffset:"50%","text-anchor":"middle"},o.top||"")));
+  tg.append(s("text",{"font-size":"14"},s("textPath",{href:"#"+id+"b",startOffset:"50%","text-anchor":"middle"},o.bottom||"")));
+  tg.append(s("text",{x:100,y:o.small?104:112,"text-anchor":"middle","font-size":o.bigSize||44,style:"letter-spacing:-.02em;font-stretch:85%"},o.big||""));
+  if(o.small)tg.append(s("text",{x:100,y:132,"text-anchor":"middle","font-size":"15",style:"letter-spacing:.1em"},o.small));
+  g.append(tg);
+  return g;}
+
+function miniPM(iso){const[y,m,d]=iso.split("-");return postmark({top:"CLOSES",bottom:y,big:String(+d),bigSize:56,small:MON[+m-1].toUpperCase(),ink:"var(--red)",rot:-8,aria:"Closes "+fmt(iso)});}
+/* stamp tile */
+const FAM={NDA:["NDA","--c-nda"],"CDS-IMA":["IMA","--c-cds"],"CDS-INA":["INA","--c-cds"],"CDS-AFA":["AFA","--c-cds"],"CDS-OTA":["OTA","--c-cds"],TES:["TES","--c-tes"],TGC:["TGC","--c-tgc"],"SSCT-M":["SSC","--c-ssc"],"SSCT-W":["SSCW","--c-ssc"],"NCC-M":["NCC","--c-ncc"],"NCC-W":["NCC","--c-ncc"],JAG:["JAG","--c-jag"],AFCAT:["AFCAT","--c-afc"],"AGV-A":["AGV","--c-tgc"],"AGV-N":["AGV","--c-ssc"],"AGV-V":["AGV","--c-cds"]};
+function stamp(id,val,sub){const f=FAM[id];return h("span",{class:"stampw"},h("span",{class:"stamp"+(id==="TES"?" dark":""),style:"--c:var("+f[1]+")"},h("span",{class:"art"},h("span",{class:"ab"},f[0]),val!=null?h("span",{class:"val"},val):null,sub?h("span",{class:"val",style:"font-size:10px;opacity:.85"},sub):null)));}
+
+/* data model */
+const NDAX=RULES.exams.find(e=>e.id.indexOf("NDA")===0), CDSX=RULES.exams.find(e=>e.id.indexOf("CDS")===0);
+const UC=id=>NDAX.courses.concat(CDSX.courses).find(c=>c.id===id);
+const sumSeats=(ids,k)=>ids.reduce((a,id)=>{const c=UC(id).seats;return a+(c[k]!=null?c[k]:(k==="male"&&(UC(id).sexes||[]).indexOf("female")<0?c.total:0));},0);
+const ndaIds=NDAX.courses.map(c=>c.id);
+const U27=ARMY.upsc_2027;
+const PATTERN_UPSC="Twice a year. Next: NDA & CDS II 2027, notice due 12 May 2027 (UPSC calendar)";
+const ENTRIES=[
+ {id:"NDA",name:"National Defence Academy & Naval Academy",short:"NDA & NA",route:"upsc",level:"12th",sexes:["male","female"],commission:"Permanent",
+  tagline:"After Class 12: three years at the NDA, then the Army, Navy or Air Force academy.",
+  academy:"National Defence Academy, Khadakwasla (3 years), then IMA, INA or AFA. Naval Academy 10+2 cadets do a four-year B.Tech at INA Ezhimala.",
+  shortlist:"UPSC written exam: Mathematics (300) and General Ability Test (600)",merit:"Written 900 + SSB 900 = 1,800",cpss:true,
+  course:"NDA & NA (I) 2027",starts:"Jan 2028",window:[NDAX.notified,NDAX.last_date],exam:NDAX.exam_date,ids:ndaIds,
+  seats:{total:sumSeats(ndaIds,"total"),male:sumSeats(ndaIds,"male"),female:sumSeats(ndaIds,"female")},cadence:PATTERN_UPSC,cite:NDAX.notice+": "+NDAX.source},
+ {id:"CDS-IMA",name:"CDS – Indian Military Academy",short:"CDS IMA",route:"upsc",level:"degree",sexes:["male"],commission:"Permanent",
+  tagline:"Graduate men: 18 months at Dehradun, then a permanent commission in the Army.",academy:"Indian Military Academy, Dehradun (18 months)",
+  shortlist:"UPSC written exam: English, General Knowledge, Elementary Mathematics (100 each)",merit:"Written 300 + SSB 300 = 600",course:"CDS (I) 2027, "+(UC("CDS-IMA").name.match(/\d+(?:st|nd|rd|th)/)||["next"])[0]+" IMA course",ids:["CDS-IMA"],starts:"Jan 2028"},
+ {id:"CDS-INA",name:"CDS – Indian Naval Academy",short:"CDS INA",route:"upsc",level:"degree",sexes:["male"],commission:"Permanent",
+  tagline:"Engineers, or B.Sc. physics graduates: the Navy through Ezhimala.",academy:"Indian Naval Academy, Ezhimala (commission after about 18 months of training)",
+  shortlist:"UPSC written exam: English, General Knowledge, Elementary Mathematics (100 each)",merit:"Written 300 + SSB 300 = 600",course:"CDS (I) 2027, INA course",ids:["CDS-INA"],starts:"Jan 2028"},
+ {id:"CDS-AFA",name:"CDS – Air Force Academy",short:"CDS AFA",route:"upsc",level:"degree",sexes:["male"],commission:"Permanent",
+  tagline:"Graduates with Physics and Maths at Class 12: pilot training at Dundigal.",academy:"Air Force Academy, Hyderabad (about 74 weeks for pilots)",
+  shortlist:"UPSC written exam: English, General Knowledge, Elementary Mathematics (100 each)",merit:"Written 300 + SSB 300 = 600",cpss:true,course:"CDS (I) 2027, AFA pre-flying course",ids:["CDS-AFA"],starts:"Jan 2028"},
+ {id:"CDS-OTA",name:"CDS – Officers Training Academy",short:"CDS OTA",route:"upsc",level:"degree",sexes:["male","female"],commission:"Short Service",
+  tagline:"Any graduate: 49 weeks at Chennai. The only CDS academy open to women.",academy:"Officers Training Academy, Chennai (about 49 weeks)",
+  shortlist:"UPSC written exam: English and General Knowledge (100 each); no Maths paper",merit:"Written 200 + SSB 200 = 400",course:"CDS (I) 2027, SSC (Non-Tech) men and women",ids:["CDS-OTA-M","CDS-OTA-W"],starts:"Apr 2028"}
+];
+ENTRIES.forEach(e=>{if(e.id.indexOf("CDS")===0)Object.assign(e,{window:[CDSX.notified,CDSX.last_date],exam:CDSX.exam_date,cadence:PATTERN_UPSC,cite:CDSX.notice+": "+CDSX.source,
+  seats:{total:sumSeats(e.ids,"total"),male:sumSeats(e.ids,"male"),female:sumSeats(e.ids,"female")}});});
+ARMY.entries.forEach(a=>{const L=a.latest;ENTRIES.push({id:a.id,name:a.name,short:a.short,route:"direct",level:a.level,sexes:a.sexes,commission:a.commission.indexOf("Permanent")===0?"Permanent":"Short Service",commissionLong:a.commission,
+  tagline:a.tagline,academy:a.academy+" ("+a.training+")",shortlist:a.shortlist,merit:a.id==="TGC"||a.id.indexOf("SSCT")===0?"SSB marks only, ranked within each engineering stream":"SSB marks only",
+  course:L.course,starts:L.starts,window:L.window,ids:[a.id],seats:{total:L.seats.total,male:L.seats.male||0,female:L.seats.female||0,note:L.seats.note},
+  streams:L.streams,cadence:a.cadence,cite:L.cite+" ("+L.file+")",quirk:L.quirk,special:L.special,army:a});});
+ENTRIES.push({id:"AFCAT",name:AFC.name,short:AFC.short,route:"afcat",level:AFC.level,sexes:AFC.sexes,commission:AFC.commission,commissionLong:"Permanent or Short Service Commission, depending on the branch",
+  tagline:AFC.tagline,academy:AFC.academy,shortlist:AFC.shortlist,merit:AFC.merit,cpss:true,board:"Air Force Selection Board (AFSB)",citizen:"Indian citizens only",
+  course:AFC.course+" "+AFC.flag,starts:AFC.starts,window:AFC.window,exam:AFC.exam,ids:AFC.courses.map(c=>c.id),seatsCourse:AFC.seats_course,
+  seats:{total:Object.values(AFC.seats).reduce((a,b)=>a+b,0),male:0,female:0,note:"seats in "+AFC.seats_course+"; the 01/2027 list was not read"},streams:AFC.seats,
+  cadence:AFC.cadence,cite:AFC.cite,special:AFC.rules_note,army:{courses:AFC.history}});
+const EN=id=>ENTRIES.find(e=>e.id===id);
+const routeLabel=e=>e.route==="upsc"?"UPSC exam":e.route==="afcat"?"AFCAT online exam":"No written exam";
+const isOpen=e=>e.window&&TODAY>=e.window[0]&&TODAY<=e.window[1];
+// the next UPSC NDA/CDS window: notified (I) 2027, then the calendar's (II) 2027, then a year on (estimates)
+// index k counts cycles after (I) 2027: 0 = notified, 1 = (II) 2027 from the UPSC calendar, then estimates
+function upcomingUPSC(){const L=[[NDAX.notified,NDAX.last_date,false,"NDA & CDS (I) 2027, notified",0],[U27.window[0],U27.window[1],true,"UPSC calendar, NDA & CDS (II) 2027",1]];
+  for(let n=1;n<=3;n++)L.push([shiftY(NDAX.notified,n),shiftY(NDAX.last_date,n),true,"Expected, about a year after the last notice",2*n],[shiftY(U27.window[0],n),shiftY(U27.window[1],n),true,"Expected, about a year after the last notice",2*n+1]);
+  return L.find(w=>w[1]>=TODAY);}
+// the soonest coming window among a set of yearly courses, moved on n years (n = 1..4)
+function nextCycle(C){let b=null;C.forEach((c,i)=>{for(let n=1;n<=4;n++){const w=[shiftY(c.window[0],n),shiftY(c.window[1],n)];if(w[1]>=TODAY){if(!b||w[0]<b.w[0])b={i,n,w};break;}}});return b;}
+// expected next window for direct entries: the first 2026 window shifted a year that is still ahead
+function nextExpected(e){if(!e.army)return null;const x=nextCycle(e.army.courses);return x?x.w:null;}
+// When an entry's notified window has closed, verdicts are for its next course: the birth-date
+// window moves on by the gap between courses. Returns null while the notified course is still ahead or open.
+const monthsBetween=(a,b)=>(+b.slice(0,4)-+a.slice(0,4))*12+(+b.slice(5,7)-+a.slice(5,7));
+function nextShift(e){if(!e.window||e.window[1]>=TODAY)return null;
+  if(e.route==="upsc"){const u=upcomingUPSC();return u?{months:6*u[4],window:[u[0],u[1]]}:null;}
+  const x=nextCycle(e.army.courses);if(!x)return null;
+  if(e.route==="afcat")return {months:6*(x.i+1)+12*(x.n-1),window:x.w};
+  const c=e.army.courses[x.i];if(!c.dob)return null;
+  return {months:monthsBetween(e.army.latest.dob_from,shiftY(c.dob[0],x.n)),window:x.w,jeeYear:+x.w[0].slice(0,4)};}
+const JEE_YEAR=(()=>{const e=ENTRIES.find(x=>x.id==="TES"),n=nextShift(e);return n?n.jeeYear:+e.army.latest.edu.jee.match(/\d{4}/)[0];})();
+function ageText(c){return "Born "+fmt(c.dob_from)+" to "+fmt(c.dob_to)+" (both dates included)";}
+function eduText(c){const e=c.edu||{};
+  if(e.min==="12th")return e.stream==="pcm"?"Class 12 (passed or appearing) with Physics, Chemistry and Mathematics":"Class 12 (passed or appearing), any stream";
+  if(e.min==="degree"){if(e.stream==="ina")return "Engineering degree, or B.Sc. with Physics plus Physics and Maths in Class 12 (final-year students may apply)";
+    if(e.stream==="afa")return "Any degree with Physics and Maths in Class 12, or a B.E. (final-year students may apply)";return "Any degree (final-year students may apply)";}
+  if(e.min==="tes")return "Class 12 passed with at least "+e.pcm_pct+"% aggregate in Physics, Chemistry and Maths, and appeared in "+e.jee;
+  if(e.min==="eng")return "B.E./B.Tech in a notified engineering stream"+(c.id==="TGC"?" (or M.Sc. Computer Science)":"")+", from an Indian institution; final-year students may apply if they show proof of passing by "+fmt(e.proof_by);
+  if(e.min==="ncc")return "Any degree (final year allowed: proof of passing by "+fmt(e.proof_by)+"), NCC 'C' certificate with at least a 'B' grade, and two or three years in the NCC Senior Division or Wing";
+  if(e.min==="afcat_fly")return "Physics and Maths in Class 12, and a three-year degree in any subject or a four-year B.E./B.Tech (final-year students may apply)";
+  if(e.min==="afcat_tech")return "Physics and Maths in Class 12, and a four-year engineering degree in a listed discipline, or B.Sc. Physics with M.Sc. Electronics (final-year students may apply)";
+  if(e.min==="degree"&&e.branch_note)return "Any three-year degree for Administration and Logistics; Accounts, Education and Meteorology need specific degrees (final-year students may apply)";
+  if(e.min==="law")return "LLB (3-year or 5-year) with at least "+e.llb_pct+"% aggregate, already held, from a Bar Council-recognised college; and a "+e.clat+" score";
+  return "";}
+function maritalText(c){const m=c.marital||["unmarried"];let t="Unmarried";
+  if(m.indexOf("married_25plus")>=0)t="Unmarried if under 25; married candidates aged 25 or over (as on 1 Jan 2028) may apply";
+  if(m.indexOf("widow_issueless")>=0)t="Unmarried, or a widow or divorcee without children who has not remarried";return t;}
+const sexText=sx=>sx.length===2?"Men and women":sx[0]==="male"?"Men only":"Women only";
+const allCourses=()=>NDAX.courses.map(c=>Object.assign({},c,{entry:"NDA"})).concat(CDSX.courses.map(c=>Object.assign({},c,{entry:c.id==="CDS-OTA-M"||c.id==="CDS-OTA-W"?"CDS-OTA":c.id}))).concat(OEN.armyCourses(ARMY).map(c=>Object.assign({},c,{entry:c.id,short:EN(c.id).short}))).concat(OEN.afcatCourses(AFC).map((c,i)=>Object.assign({},c,{entry:"AFCAT",short:AFC.courses[i].short})));
+function windowLine(e){if(isOpen(e)){const L=days(TODAY,e.window[1]),pm=e.route==="upsc"?", 6 pm":"";return {live:1,t:"Open until "+fmt(e.window[1])+pm,s:L===0?"Last day"+(pm?": closes at 6 pm IST":""):L+(L===1?" day left":" days left")};}
+  if(e.window&&e.window[0]>TODAY)return {t:"Opens "+fmt(e.window[0]),s:"Notified"};
+  if(e.route==="upsc"){const u=upcomingUPSC();return {t:"Next: "+fmtS(u[0])+" – "+fmt(u[1]),s:u[3]};}
+  const x=nextExpected(e);return x?{t:"Expected "+MON[+x[0].slice(5,7)-1]+" "+x[0].slice(0,4),s:"Last window "+fmtS(e.window[0])+" – "+fmt(e.window[1])}:{t:"Last window "+fmt(e.window[1])};}
+
+/* router */
+const VIEWS=["check","entries","calendar","numbers","journey","soldiers","ranks","services","sources"];const rendered={};let cur="check";
+let regT;new MutationObserver(()=>{clearTimeout(regT);regT=setTimeout(regions,120);}).observe(document.querySelector("main"),{childList:true,subtree:true});
+function regions(){$$(".view.on .tblwrap, .view.on .tk-view").forEach(el=>{if(el.scrollWidth>el.clientWidth+2&&!el.hasAttribute("tabindex")){el.tabIndex=0;el.setAttribute("role","region");if(!el.getAttribute("aria-label"))el.setAttribute("aria-label","Table, scrolls sideways");}});}
+function go(v,push){if(VIEWS.indexOf(v)<0)v="check";$$(".view").forEach(x=>x.classList.toggle("on",x.dataset.view===v));
+  $$(".tab").forEach(t=>t.setAttribute("aria-current",t.dataset.go===v?"page":"false"));
+  if(push!==false&&location.hash!=="#"+v)history.pushState(null,"","#"+v);cur=v;renderView(v);window.scrollTo(0,0);regions();}
+function renderView(v){
+  renderCmpTray();
+  if(v==="check"){renderHero();renderWhen();renderWizard();if(state.done)renderResults();}
+  if(v==="entries"){renderTracker();renderEntries();ageChart($("#ageChart2"),null);}
+  if(v==="calendar")renderCalendar();
+  if(v==="numbers")renderNumbers();
+  if(v==="journey")renderJourney();
+  if(v==="soldiers")renderSoldiers();
+  if(v==="services")renderServices();
+  if(v==="ranks"){renderRanks();$("#paySrc").textContent="Sources: "+RANKS.src.officers+" "+RANKS.src.ors+" "+RANKS.src.names+" DA: "+RANKS.da.src+". "+RANKS.promo_src;}
+  if(v==="sources"&&!rendered.sources){renderSources();rendered.sources=1;}}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){e.preventDefault();go(g.dataset.go);}
+  const tb=e.target.closest("[data-table]");if(tb){const t=$("#"+tb.dataset.table);t.hidden=!t.hidden;tb.textContent=t.hidden?(tb.dataset.table==="calTable"?"Show as a list":"Show as a table"):"Hide";}});
+addEventListener("popstate",()=>go(location.hash.slice(1),false));
+let rz,lastW=innerWidth;addEventListener("resize",()=>{if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(rz);rz=setTimeout(()=>{if(cur==="check"){if(state.done&&!$("#results").hidden)ageChart($("#ageChart"),state.p.dob,evaluateAll());}else renderView(cur);},150);});
+
+/* open now & next */
+function renderWhen(){const box=$("#pmHero");box.innerHTML="";const w=[NDAX.notified,NDAX.last_date],open=TODAY>=w[0]&&TODAY<=w[1],left=days(TODAY,w[1]);
+  const nl=$("#nowline");nl.innerHTML="";nl.hidden=!open;if(open){nl.append(miniPM(w[1]),h("span",null,"NDA & CDS (I) 2027 applications close "+fmt(w[1])+" at 6 pm. ",h("b",null,left===0?"Last day.":left+(left===1?" day left.":" days left."))));}
+  box.append(postmark({lines:true,cls:"pm-hero",ink:open?"var(--red)":"var(--pm)",top:"NDA & CDS (I) 2027",bottom:open?"CLOSES "+fmt(w[1]).toUpperCase()+", 6 PM":"CLOSED "+fmt(w[1]).toUpperCase(),
+    big:open?(left===0?"TODAY":String(left)):"–",bigSize:open&&left>0?58:40,small:open&&left>0?(left===1?"DAY LEFT":"DAYS LEFT"):"",aria:open?"NDA and CDS I 2027 applications close on "+fmt(w[1])+", "+left+" days left":"NDA and CDS I 2027 applications closed"}));
+  const ul=$("#nextup");ul.innerHTML="";
+  const openE=ENTRIES.filter(isOpen);
+  if(!openE.length){box.innerHTML="";ul.append(h("li",{class:"none"},h("span",null,h("b",null,"No entry is taking applications today."),h("br"),"Answer the questions to see when each one opens next.")));return;}
+  const groups={};openE.forEach(e=>{const k=e.route==="upsc"?(e.id==="NDA"?"NDA & NA Examination (I), 2027":"CDS Examination (I), 2027"):e.name;(groups[k]=groups[k]||[]).push(e);});
+  Object.keys(groups).forEach(k=>{const es=groups[k],e0=es[0],seats=es.reduce((a,e)=>a+e.seats.total,0);
+    ul.append(h("li",null,h("time",{datetime:e0.window[1]},"Until "+fmtS(e0.window[1])),h("span",null,h("b",null,k),h("span",{class:"tag live"},"Open now"),h("br"),
+      h("span",{class:"muted",style:"font-size:14px"},nf(seats)+" seats"+(e0.exam?" · written exam "+fmt(e0.exam):"")+(e0.route==="upsc"?" · apply on upsc.gov.in":e0.route==="afcat"?" · apply on afcat.edcil.co.in":" · apply on joinindianarmy.nic.in")))));});}
+
+/* wizard */
+const KEY="oen-profile-v2";
+let state={p:{},step:0,done:false};
+try{const sv=JSON.parse(localStorage.getItem(KEY)||"null");if(sv&&sv.p)state=sv;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+const isDeg=p=>p.edu==="degree"||p.edu==="degree_final";
+const STEPS=[
+ {k:"dob",label:"Born",q:"When were you born?",hint:"As on your Class 10 certificate; every notice uses that date only.",type:"date"},
+ {k:"sex",label:"Applying as",q:"Are you applying as a man or a woman?",hint:"Some entries and seats are separate for men and women.",opts:[["male","Man"],["female","Woman"]]},
+ {k:"marital",label:"Marital status",q:"What is your marital status?",hint:"Most entries take unmarried candidates only.",opts:p=>p.sex==="female"?[["unmarried","Unmarried"],["married","Married"],["widow_issueless","Widow, no children","not remarried"],["divorcee_issueless","Divorcee, no children","not remarried"],["widowed_or_divorced_with_children","Widowed or divorced, with children"]]:[["unmarried","Unmarried"],["married","Married"],["divorcee_issueless","Divorced or widowed"]]},
+ {k:"edu",label:"Studies",q:"How far have you studied?",hint:"Final-year students can apply to most graduate entries.",opts:[["12_appearing","In Class 12","appearing this year"],["12_pass","Passed Class 12"],["degree_final","Final year of a degree"],["degree","Graduate"]]},
+ {k:"stream12",label:"Class 12",q:"Which subjects did you take in Class 12?",hint:"Navy, Air Force and technical entries need Physics and Maths.",opts:[["pcm","Physics, Chemistry, Maths"],["pm","Physics and Maths","without Chemistry"],["other","Something else"]]},
+ {k:"pcm_pct",label:"PCM %",q:"Your aggregate in Physics, Chemistry and Maths?",hint:"Class 12 marks only. The Technical Entry Scheme needs 60%. Skip if you don't know yet.",type:"pct",show:p=>p.stream12==="pcm"&&p.edu==="12_pass"},
+ {k:"jee",label:"JEE Main "+JEE_YEAR,q:"Did you appear in, or are you taking, JEE Main "+JEE_YEAR+"?",hint:"The Technical Entry Scheme shortlists on the JEE Main rank list.",opts:[[true,"Yes"],[false,"No"]],show:p=>p.stream12==="pcm"&&p.edu==="12_pass"},
+ {k:"degree",label:"Degree",q:"What is your degree?",hint:"It decides the technical, naval and legal entries.",opts:[["engineering","B.E. / B.Tech"],["bsc_physics","B.Sc. with Physics"],["law","LLB (law)"],["other","Any other degree"]],show:isDeg},
+ {k:"eng_branch",label:"Branch",q:"Which engineering branch?",hint:"Technical entries give seats stream by stream.",opts:[["civil","Civil"],["computer","Computer / IT"],["electrical","Electrical"],["electronics","Electronics & comm."],["mechanical","Mechanical"],["other","Other branch"]],show:p=>isDeg(p)&&p.degree==="engineering"},
+ {k:"llb_pct",label:"LLB %",q:"Your LLB aggregate?",hint:"JAG Entry needs at least 55%.",type:"pct",show:p=>isDeg(p)&&p.degree==="law"},
+ {k:"clat",label:"CLAT PG 2026",q:"Do you have a CLAT PG 2026 score?",hint:"The exam held in December 2025. JAG Entry accepts no other.",opts:[[true,"Yes"],[false,"No"]],show:p=>isDeg(p)&&p.degree==="law"},
+ {k:"ncc_c",label:"NCC 'C'",q:"Do you hold an NCC 'C' certificate?",hint:"NCC Special Entry needs at least a 'B' grade.",opts:[["A","Yes, A grade"],["B","Yes, B grade"],["C","Yes, C grade"],["none","No"]],show:isDeg},
+ {k:"cpl",label:"Pilot licence",q:"Do you hold a DGCA Commercial Pilot Licence?",hint:"It raises the Air Force Academy's upper age limit by two years.",opts:[[true,"Yes"],[false,"No"]],show:p=>isDeg(p)&&p.sex==="male"}
+];
+const active=()=>STEPS.filter(st=>!st.show||st.show(state.p));
+function ansText(st){const v=state.p[st.k];if(v==null||v==="")return st.type==="pct"?"skipped":"";if(st.type==="date")return fmt(v);if(st.type==="pct")return v+"%";
+  const o=(typeof st.opts==="function"?st.opts(state.p):st.opts).find(x=>x[0]===v);return o?o[1]:"";}
+function answersBar(){const A=active(),bar=h("div",{class:"answers",id:"steps","aria-label":"Your answers"});
+  A.forEach((st,i)=>{if(!(st.k in state.p)||(i===state.step&&!state.done))return;bar.append(h("button",{"data-i":i,onclick:()=>{state.step=i;state.done=false;save();renderWizard();}},st.label+": ",h("b",null,ansText(st))));});
+  return bar.children.length?bar:null;}
+function renderWizard(){const A=active();if(state.step>=A.length)state.step=A.length-1;const box=$("#wizard");box.innerHTML="";
+  if(state.done){box.append(h("div",{class:"q"},"Your results are below."),h("p",{class:"qh"},"Tap any answer to change it; the results update straight away."),
+    h("div",{class:"navq"},h("button",{class:"btn",onclick:()=>$("#results").scrollIntoView({behavior:SMOOTH(),block:"start"})},"See my results",icon("arrow")),h("button",{class:"btn line",onclick:()=>{state={p:{},step:0,done:false};save();$("#results").hidden=true;renderWizard();}},"Start over")),answersBar());return;}
+  const st=A[state.step];
+  box.append(h("div",{class:"qstep"},h("span",{class:"dots",role:"img","aria-label":"Question "+(state.step+1)+" of "+A.length},A.map((x,i)=>h("i",{class:i<=state.step?"on":""})))),h("div",{class:"q",id:"q-"+st.k},st.q),h("p",{class:"qh"},st.hint));
+  const err=h("div",{class:"err",id:"wizErr",role:"alert"});
+  if(st.type){const inp=h("input",st.type==="date"?{type:"date",id:"in-"+st.k,min:"1990-01-01",max:"2015-12-31",value:state.p[st.k]||"","aria-labelledby":"q-"+st.k}:{type:"number",id:"in-"+st.k,min:0,max:100,step:"0.01",inputmode:"decimal",placeholder:"e.g. 72.5",value:state.p[st.k]==null?"":state.p[st.k],"aria-labelledby":"q-"+st.k});
+    const next=()=>{const v=inp.value;if(st.type==="date"){if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||v<"1990-01-01"||v>"2015-12-31"){err.textContent="Enter your date of birth (between 1990 and 2015).";return;}state.p.dob=v;}
+      else{if(v===""){state.p[st.k]=null;}else{const n=+v;if(!(n>=0&&n<=100)){err.textContent="Enter a percentage from 0 to 100, or skip.";return;}state.p[st.k]=n;}}advance();};
+    inp.addEventListener("keydown",e=>{if(e.key==="Enter")next();});
+    box.append(h("div",{class:"field"},inp),err,h("div",{class:"navq"},h("button",{class:"btn",id:"wizNext",onclick:next},"Continue",icon("arrow")),st.type==="pct"?h("button",{class:"btn line",onclick:()=>{state.p[st.k]=null;advance();}},"Skip"):null,state.step>0?h("button",{class:"btn line",onclick:back},"Back"):null));}
+  else{const opts=typeof st.opts==="function"?st.opts(state.p):st.opts;const g=h("div",{class:"chips",role:"group","aria-labelledby":"q-"+st.k});
+    opts.forEach(o=>g.append(h("button",{class:"chip","data-v":String(o[0]),"aria-pressed":String(state.p[st.k]===o[0]),onclick:()=>{state.p[st.k]=o[0];advance();}},o[1],o[2]?h("small",null,o[2]):null)));
+    box.append(g,state.step>0?h("div",{class:"navq"},h("button",{class:"btn line sm",onclick:back},"Back")):null);}
+  const ab=answersBar();if(ab)box.append(ab);}
+function back(){state.step=Math.max(0,state.step-1);save();renderWizard();}
+function clean(){const A=active().map(x=>x.k);STEPS.forEach(st=>{if(A.indexOf(st.k)<0)delete state.p[st.k];});}
+function advance(){clean();const A=active();let j=state.step+1;while(j<A.length&&(A[j].k in state.p))j++;
+  if(j>=A.length){state.done=true;state.step=A.length-1;save();renderWizard();renderResults(true);return;}
+  state.step=j;save();renderWizard();if($("#results").hidden===false)renderResults();}
+
+/* results */
+const ST={yes:{t:"Can apply",long:"You can apply"},check:{t:"Confirm one thing",long:"Yes, if you confirm"},later:{t:"Too young now",long:"Too young for now"},no:{t:"Not eligible",long:"Not eligible"}};
+const RANK={yes:0,check:1,later:2,no:3};
+let rFilter="all";
+function rstamp(k){return h("span",{class:"rs "+k},icon(k),ST[k].t);}
+function profileForEngine(){const p=Object.assign({},state.p);p.cpl=!!p.cpl;if(!p.degree)p.degree=null;return p;}
+const ENTRY_OF={};ENTRIES.forEach(e=>e.ids.forEach(id=>ENTRY_OF[id]=e));
+function evaluateAll(){const p=profileForEngine();const out={};
+  const put=(c,r)=>{const e=ENTRY_OF[c.id],n=e&&nextShift(e);out[c.id]=n?OEN.checkNext(c,p,n.months,{jeeYear:n.jeeYear}):r;};
+  RULES.exams.forEach(ex=>ex.courses.forEach(c=>put(c,OEN.checkCourse(c,p))));
+  OEN.armyCourses(ARMY).forEach(c=>put(c,OEN.checkCourse(c,p)));OEN.afcatCourses(AFC).forEach(c=>put(c,OEN.checkCourse(c,p)));return out;}
+function renderResults(scroll){const box=$("#results");if(!state.p.dob||!state.p.sex){box.hidden=true;return;}const first=box.hidden;box.hidden=false;
+  const R=evaluateAll();
+  const cards=ENTRIES.map(e=>{const rs=e.ids.map(id=>R[id]);const best=rs.map(r=>r.status).sort((a,b)=>RANK[a]-RANK[b])[0];return {e,rs,best};});
+  const cnt={yes:0,check:0,later:0,no:0};cards.forEach(c=>cnt[c.best]++);const can=cnt.yes+cnt.check;
+  const openCan=cards.filter(c=>(c.best==="yes"||c.best==="check")&&isOpen(c.e)).length;
+  $("#bignum").textContent=can;
+  $("#sumH").textContent=can===0?"No entry fits you right now":"of "+ENTRIES.length+" entries are open to you";
+  $("#sumP").textContent=(openCan?openCan+" of them "+(openCan===1?"is":"are")+" taking applications now. ":"")+(cnt.later?cnt.later+" more open up when you are older. ":"")+(cnt.check?cnt.check+" need one thing confirmed.":"");
+  const ta=$("#tally");ta.innerHTML="";["yes","check","later","no"].forEach(k=>ta.append(h("span",{class:"ic-"+k},icon(k),h("span",{style:"color:var(--ink2)"},ST[k].long+": "+cnt[k]))));
+  const fl=$("#rfilters");fl.innerHTML="";const seg=h("div",{class:"seg"});
+  [["all","All "+ENTRIES.length],["yes","Open to me ("+can+")"],["open","Taking applications"],["later","Later ("+cnt.later+")"],["no","Not eligible ("+cnt.no+")"]].forEach(f=>seg.append(h("button",{"aria-pressed":String(rFilter===f[0]),onclick:()=>{rFilter=f[0];renderResults();}},f[1])));fl.append(seg);
+  const L=$("#ledger");L.innerHTML="";if(first)L.classList.add("thunk");else L.classList.remove("thunk");
+  cards.filter(c=>rFilter==="all"||(rFilter==="yes"?(c.best==="yes"||c.best==="check"):rFilter==="open"?isOpen(c.e):c.best===rFilter))
+   .sort((a,b)=>(RANK[a.best]-RANK[b.best])||(isOpen(b.e)-isOpen(a.e)))
+   .forEach((c,i)=>{const e=c.e;const w=windowLine(e);
+     const sameAll=c.rs.length>1&&c.rs.every(r=>r.status===c.rs[0].status&&JSON.stringify(r.reasons)===JSON.stringify(c.rs[0].reasons)&&JSON.stringify(r.checks||[])===JSON.stringify(c.rs[0].checks||[]));
+     const ul=h("ul",{class:"reasons"});
+     (sameAll?[Object.assign({},c.rs[0],{allLabel:e.id==="NDA"?"All wings":"Both"})]:c.rs).forEach(r=>{const nm=r.allLabel||(e.ids.length>1?(UC(r.id)?UC(r.id).short:r.name):null);
+       const why=r.reasons.length?r.reasons.map(fixDates):r.checks&&r.checks.length?r.checks.map(fixDates):[r.proof_by?"Proof of degree needed by "+fmt(r.proof_by):"Meets every rule this site checks"];
+       ul.append(h("li",{"data-id":r.id,"data-status":r.status},icon(r.status,"ic-"+r.status),h("span",null,nm?h("b",null,nm+": "):null,why.join(" · "))));});
+     const row=h("li",{class:"lrow","data-entry":e.id,"data-status":c.best,"data-courses":c.rs.map(r=>r.id+":"+r.status).join(","),style:"--d:"+i},
+       stamp(e.id,nf(e.seats.total)),
+       h("div",null,h("h3",{class:"eh"},e.name),h("div",{class:"sub"},(nextShift(e)?"Next course, not notified yet (last: "+e.course+")":e.course)+" · "+e.commission+" commission"),ul,
+         c.best==="later"?h("p",{class:"note",style:"margin-top:6px"},"Each new course moves the birth-date window about six months later."):null,
+         h("button",{class:"link",onclick:()=>openEntry(e.id)},"Rules, seats and dates",icon("arrow"))),
+       h("div",{class:"side"},rstamp(c.best),w.live&&(c.best==="yes"||c.best==="check")?h("span",{class:"pmini"},miniPM(e.window[1])):null,h("div",{class:"win"+(w.live?" live":"")},h("b",null,w.t),w.s||"")));
+     const rsEl=row.querySelector(".rs");rsEl.style.animationDelay=(i*55)+"ms";
+     L.append(row);});
+  if(!L.children.length)L.append(h("li",{class:"lrow"},h("span"),h("p",{class:"muted"},"Nothing under this filter.")));
+  ageChart($("#ageChart"),state.p.dob,R);
+  if(scroll)setTimeout(()=>box.scrollIntoView({behavior:SMOOTH(),block:"start"}),60);}
+
+/* age chart */
+const STC={yes:"var(--yes)",check:"var(--check)",later:"var(--later)",no:"#c4bfae"};
+function ageLanes(){const L=[];const pj=(id,iso)=>{const e=ENTRY_OF[id]||EN(id),n=e&&nextShift(e);return iso&&n?OEN.addMonths(iso,n.months):iso;};
+  L.push({id:"NDA",label:"NDA & NA",from:NDAX.courses[0].dob_from,to:NDAX.courses[0].dob_to,ids:ndaIds});
+  L.push({id:"CDS-IMA",label:"CDS IMA / INA",from:UC("CDS-IMA").dob_from,to:UC("CDS-IMA").dob_to,ids:["CDS-IMA","CDS-INA"]});
+  const af=UC("CDS-AFA");L.push({id:"CDS-AFA",label:"CDS AFA",from:af.dob_from,to:af.dob_to,ext:af.dob_from_cpl,ids:["CDS-AFA"]});
+  L.push({id:"CDS-OTA",label:"CDS OTA",from:UC("CDS-OTA-M").dob_from,to:UC("CDS-OTA-M").dob_to,ids:["CDS-OTA-M","CDS-OTA-W"]});
+  ARMY.entries.forEach(a=>{if(a.id==="SSCT-W"||a.id==="NCC-W")return;L.push({id:a.id,label:a.id==="SSCT-M"?"SSC Tech":a.id==="NCC-M"?"NCC Special":a.short,from:a.latest.dob_from,to:a.latest.dob_to,ids:a.id==="SSCT-M"?["SSCT-M","SSCT-W"]:a.id==="NCC-M"?["NCC-M","NCC-W"]:[a.id]});});
+  const F=AFC.courses[0],G=AFC.courses[1];
+  L.push({id:"AFCAT",label:"AFCAT Flying",from:F.dob_from,to:F.dob_to,ext:F.dob_from_cpl,ids:["AFCAT-F"]});
+  L.push({id:"AFCAT",label:"AFCAT Ground",from:G.dob_from,to:G.dob_to,ids:["AFCAT-GT","AFCAT-GN"]});
+  L.forEach(l=>{const id=l.ids[0];l.from=pj(id,l.from);l.to=pj(id,l.to);l.ext=pj(id,l.ext);});
+  return L.sort((a,b)=>a.from<b.from?-1:1);}
+function yfrac(iso){const[y,m,d]=iso.split("-").map(Number);return y+(m-1)/12+(d-1)/365;}
+function ageChart(el,dob,R){el.innerHTML="";const W=Math.max(300,el.clientWidth||900),lanes=ageLanes(),lh=32,left=W<560?92:136,top=28,H=top+lanes.length*lh+30;
+  let x0=1999,x1=2012;if(dob){const y=yfrac(dob);x0=Math.min(x0,Math.floor(y)-1);x1=Math.max(x1,Math.ceil(y)+1);}
+  const X=v=>left+(v-x0)/(x1-x0)*(W-left-14);
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Birth-date windows by entry"});const step=W<480?3:W<700?2:1;
+  for(let y=x0;y<=x1;y+=step)svg.append(s("line",{x1:X(y),x2:X(y),y1:top-8,y2:H-24,stroke:"#e6dfca"}),s("text",{x:X(y),y:H-7,"text-anchor":"middle",class:"lab"},String(y)));
+  lanes.forEach((ln,i)=>{const y=top+i*lh;let st=null;if(R)st=ln.ids.map(id=>R[id].status).sort((a,b)=>RANK[a]-RANK[b])[0];
+    const col=R?STC[st]:"var("+FAM[ln.id][1]+")";
+    svg.append(s("text",{x:left-10,y:y+lh/2+4,"text-anchor":"end",class:"lab ink"},ln.label));
+    if(ln.ext)svg.append(s("rect",{x:X(yfrac(ln.ext)),y:y+8,width:Math.max(2,X(yfrac(ln.from))-X(yfrac(ln.ext))-2),height:lh-16,rx:3,fill:col,opacity:.35}));
+    svg.append(s("rect",{x:X(yfrac(ln.from)),y:y+8,width:Math.max(3,X(yfrac(ln.to))-X(yfrac(ln.from))),height:lh-16,rx:3,fill:col}));
+    const hit=s("rect",{class:"hit",x:0,y:y,width:W,height:lh});svg.append(hit);
+    hover(hit,()=>"<b>"+esc(ln.label)+"</b><br>Born "+fmt(ln.from)+" – "+fmt(ln.to)+(ln.ext?"<br>With a pilot licence: from "+fmt(ln.ext):"")+(R?"<br>"+ST[st].long:"")+"<br><span class=m>Click to open the entry</span>");
+    hit.addEventListener("click",()=>ln.go?go(ln.go):openEntry(ln.id));});
+  if(dob){const x=X(yfrac(dob));svg.append(s("line",{x1:x,x2:x,y1:top-14,y2:H-24,stroke:"var(--pm)","stroke-width":2.5}),s("text",{x:x,y:top-16,"text-anchor":x>W-90?"end":x<left+60?"start":"middle",class:"lab ink b",fill:"var(--pm)"},"You, "+fmt(dob)));}
+  el.append(svg);}
+
+/* entries */
+let eF={who:"all",lvl:"all",route:"all"};
+function renderEntries(){const fl=$("#efilters");fl.innerHTML="";
+  [["who",[["all","Everyone"],["female","Open to women"],["male","Open to men"]]],["lvl",[["all","Any stage"],["12th","After Class 12"],["degree","Graduates"]]],["route",[["all","Any route"],["upsc","UPSC exam"],["afcat","AFCAT"],["direct","No written exam"]]]].forEach(([k,opts])=>{const seg=h("div",{class:"seg"});opts.forEach(o=>seg.append(h("button",{"aria-pressed":String(eF[k]===o[0]),onclick:()=>{eF[k]=o[0];renderEntries();}},o[1])));fl.append(seg);});
+  const g=$("#egrid");g.innerHTML="";
+  ENTRIES.filter(e=>(eF.who==="all"||e.sexes.indexOf(eF.who)>=0)&&(eF.lvl==="all"||e.level===eF.lvl)&&(eF.route==="all"||e.route===eF.route)).forEach(e=>{const w=windowLine(e);
+    const on=CMP.indexOf(e.id)>=0;
+    g.append(h("div",{class:"entw"},h("button",{class:"ent","data-entry":e.id,onclick:()=>openEntry(e.id)},stamp(e.id,nf(e.seats.total),"SEATS"),
+      h("span",null,h("h3",{class:"eh"},e.name),h("p",null,e.tagline),h("span",{class:"kv"},h("span",null,h("b",null,routeLabel(e))),h("span",null,sexText(e.sexes)),h("span",null,e.commission),h("span",{style:w.live?"color:var(--red);font-weight:700":null},w.t)))),
+      h("button",{type:"button",class:"cmpbtn","data-id":e.id,"aria-pressed":String(on),disabled:!on&&CMP.length>=CMPMAX||null,"aria-label":"Compare "+e.short,onclick:()=>toggleCmp(e.id)},h("i",null),h("span",null,on?"Comparing":"Compare"))));});
+  if(!g.children.length)g.append(h("p",{class:"muted",style:"padding:20px"},"No entry matches all three filters."));}
+
+/* drawer */
+const drawer=$("#drawer");let lastFocus=null;
+function drawerOn(){drawer.classList.add("on");["main","header","footer"].forEach(s=>{const x=$(s);if(x)x.inert=true;});}
+function closeDrawer(){["main","header","footer"].forEach(s=>{const x=$(s);if(x)x.inert=false;});drawer.classList.remove("on");drawer.setAttribute("aria-hidden","true");document.body.style.overflow="";if(lastFocus)lastFocus.focus();}
+$(".bg",drawer).addEventListener("click",closeDrawer);$(".x",drawer).addEventListener("click",closeDrawer);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&drawer.classList.contains("on"))closeDrawer();});
+function bars(obj,col){const max=Math.max(...Object.values(obj));const w=h("div");Object.entries(obj).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>w.append(h("div",{class:"bar"},h("span",{style:"color:var(--ink2)"},k),h("div",null,h("div",{class:"b",style:"width:"+(v/max*100)+"%;background:"+col})),h("span",{class:"v"},nf(v)))));return w;}
+const uniq=a=>Array.from(new Set(a));
+function openEntry(id){const e=EN(id);if(!e)return;$(".panel",drawer).classList.remove("wide");lastFocus=document.activeElement;const b=$("#dBody");b.innerHTML="";const col="var("+FAM[id][1]+")";
+  const courses=allCourses().filter(c=>c.entry===id);const c0=courses[0];const w=windowLine(e);
+  b.append(h("div",{class:"dhead"+(id==="TES"?" dark":""),style:"--c:"+col},stamp(id,nf(e.seats.total),"SEATS"),h("div",null,h("h3",{id:"dTitle"},e.name),h("p",null,e.tagline),h("div",{class:"kv",style:"margin-top:10px"},h("span",null,h("b",null,routeLabel(e))),h("span",null,sexText(e.sexes)),h("span",null,e.commissionLong||e.commission+" commission")))));
+  const body=h("div",{class:"dbody"});b.append(body);
+  body.append(h("div",{class:"dfacts"},h("div",null,h("b",null,nf(e.seats.total)),h("span",null,"seats, "+(e.seatsCourse||e.course))),h("div",null,h("b",{style:w.live?"color:var(--red)":null},isOpen(e)?fmt(e.window[1]):w.t.replace(/^(Next|Expected):? /,"")),h("span",null,isOpen(e)?"applications close":e.route==="upsc"?"next window (UPSC calendar)":"next window, expected")),h("div",null,h("b",null,e.starts),h("span",null,"training starts"))));
+  body.append(h("h4",{class:"dh"},"Who can apply"),h("ul",null,
+    courses.length>1&&courses.every(c=>c.dob_from===c0.dob_from)?h("li",null,ageText(c0)):courses.map(c=>h("li",null,(courses.length>1?(c.short||c.name)+": ":"")+ageText(c)+(c.dob_from_cpl?"; from "+fmt(c.dob_from_cpl)+" with a DGCA Commercial Pilot Licence":""))),
+    h("li",null,sexText(e.sexes)),h("li",null,maritalText(c0)),
+    ...uniq(courses.map(c=>(courses.length>1&&new Set(courses.map(eduText)).size>1?(c.short||c.name)+": ":"")+eduText(c))).map(t=>h("li",null,t)),
+    e.special?h("li",null,e.special):null,h("li",null,e.citizen||"Indian citizen, subject of Nepal, or a listed person of Indian origin (non-citizens need a certificate of eligibility)")));
+  body.append(h("h4",{class:"dh"},"How selection works"),h("ul",null,h("li",null,"Shortlisting: "+e.shortlist),h("li",null,(e.board||"SSB")+": five days, two stages"+(e.cpss?"; flying candidates also take the Computerised Pilot Selection System":"")),h("li",null,"Medical examination"),h("li",null,"Merit: "+e.merit),h("li",null,"Training: "+e.academy)));
+  body.append(h("h4",{class:"dh"},"Seats in "+(e.seatsCourse||e.course)));
+  if(id==="NDA"){const o={};NDAX.courses.forEach(c=>o[c.short]=c.seats.total);body.append(bars(o,col),h("p",{class:"note"},"Women's seats included: "+NDAX.courses.map(c=>c.short+" "+c.seats.female).join(", ")+"."));}
+  else if(e.streams)body.append(bars(e.streams,col));
+  else if(id==="CDS-OTA")body.append(bars({"Men":UC("CDS-OTA-M").seats.total,"Women":UC("CDS-OTA-W").seats.total},col));
+  else body.append(h("p",{style:"margin:0;color:var(--ink2)"},nf(e.seats.total)+" seats"+(e.seats.note?" ("+e.seats.note+")":"")+(UC(id)&&UC(id).seats.ncc?", including "+UC(id).seats.ncc+" for NCC 'C' certificate holders"+(UC(id).seats.note?"; "+UC(id).seats.note:""):"")+"."));
+  const x=nextExpected(e);
+  body.append(h("h4",{class:"dh"},"Dates"),h("ul",null,h("li",null,"Latest window: "+fmt(e.window[0])+" – "+fmt(e.window[1])+(isOpen(e)?" (open now)":"")),e.exam?h("li",null,"Written exam: "+fmt(e.exam)):null,
+    e.route==="upsc"?h("li",null,"NDA & CDS (II) 2027: apply "+fmt(U27.window[0])+" – "+fmt(U27.window[1])+", exam "+fmt(U27.exam)+" (UPSC's 2027 calendar; tentative)"):null,
+    x?h("li",null,"Next window expected around "+fmtS(x[0])+" – "+fmt(x[1])+", where it fell in 2026. Not yet notified."):null,h("li",null,"Usually: "+e.cadence)));
+  if(e.army)body.append(h("h4",{class:"dh"},"Courses notified in 2026"),h("div",{class:"tblwrap",style:"margin-top:0"},h("table",null,h("thead",null,h("tr",null,h("th",null,"Course"),h("th",null,"Window"),h("th",null,"Seats"))),h("tbody",null,e.army.courses.map(c=>h("tr",null,h("td",null,c.course+" ("+c.starts+")"),h("td",null,fmtS(c.window[0])+" – "+fmt(c.window[1])),h("td",null,nf(c.seats))))))));
+  body.append(h("div",{class:"cite"},h("b",null,"Source: "),e.cite+(e.quirk?" Note: "+e.quirk:"")),h("div",{style:"margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"},h("button",{class:"btn sm",onclick:()=>{closeDrawer();go("check");}},"Check my eligibility"),trackBtn(id),e.route==="afcat"?null:h("button",{class:"btn line sm",onclick:()=>{closeDrawer();jRoute=routeFor(id);jStage=0;go("journey");}},"Selection stages")),h("p",{class:"note"},"Spotted something wrong or out of date in this entry? ",h("button",{type:"button",class:"link fbk",style:"margin:0",onclick:()=>openFeedback(e.name)},"Tell us")));
+  drawerOn();drawer.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$(".x",drawer).focus();$(".panel",drawer).scrollTop=0;}
+
+/* calendar */
+let calYear="2027";
+function calLanes(year){const L=[];
+  const up=year==="2027"?[{label:"NDA & CDS (I) 2027",w:[NDAX.notified,NDAX.last_date],kind:"conf",exam:NDAX.exam_date},{label:"NDA & CDS (II) 2027",w:U27.window,kind:"plan",exam:U27.exam}]
+    :ARMY.upsc_windows.filter(u=>u.label.indexOf("2027")<0).map(u=>({label:u.label,w:u.window,kind:"conf"})).concat([{label:"NDA & CDS (I) 2027",w:[NDAX.notified,NDAX.last_date],kind:"conf"}]);
+  const ex26=[{d:"2026-04-12",label:"NDA & CDS (I) 2026 exam"},{d:"2026-09-13",label:"NDA & CDS (II) 2026 exam"}];
+  L.push({id:"NDA",label:"NDA & NA",wins:up.map(u=>Object.assign({},u,{label:u.label.replace("NDA & CDS","NDA & NA")})),marks:year==="2027"?up.filter(u=>u.exam).map(u=>({d:u.exam,label:u.label.replace("NDA & CDS","NDA & NA")+" exam"})):ex26});
+  L.push({id:"CDS-IMA",label:"CDS",wins:up.map(u=>Object.assign({},u,{label:u.label.replace("NDA & CDS","CDS")})),marks:year==="2027"?up.filter(u=>u.exam).map(u=>({d:u.exam,label:u.label.replace("NDA & CDS","CDS")+" exam"})):ex26.map(x=>({d:x.d,label:x.label.replace("NDA & CDS","CDS")}))});
+  const H=AFC.history;const afW=year==="2027"?[{label:H[1].course,w:H[1].window,kind:"conf"}].concat(H.map(c=>({label:"Next AFCAT (expected)",w:[shiftY(c.window[0],1),shiftY(c.window[1],1)],kind:"exp",base:c}))).filter(x=>x.w[0]<="2027-12-31")
+      :H.map(c=>({label:c.course,w:c.window,kind:"conf",seats:c.seats}));
+    const afM=H.map(c=>({d:c.exam,label:c.course.replace(" *","")+" exam"})).filter(m=>m.d.slice(0,4)===year||(year==="2027"&&m.d>="2026-12-01"));
+  ARMY.entries.forEach(a=>{const wins=year==="2027"?a.courses.map(c=>({label:"Next "+a.short+" course (expected)",w:[shiftY(c.window[0],1),shiftY(c.window[1],1)],kind:"exp",base:c})).filter(x=>x.w[0]<="2027-12-31")
+      :a.courses.map(c=>({label:c.course,w:c.window,kind:"conf",seats:c.seats}));
+    const starts=a.courses.map(c=>{const[m,y]=c.starts.split(" ");return {d:y+"-"+String(MON.indexOf(m)+1).padStart(2,"0")+"-01",label:c.course+" training starts ("+c.starts+")",start:1};}).filter(x=>x.d.slice(0,4)===year);
+    L.push({id:a.id,label:a.short,short:{"SSCT-M":"SSC (men)","SSCT-W":"SSC (women)","NCC-M":"NCC (men)","NCC-W":"NCC (women)"}[a.id],wins,marks:starts});});
+  L.push({id:"AFCAT",label:"AFCAT",wins:afW,marks:afM});
+  const I=SOL.intakes;[["AGV-A","Army Agniveer",["army_ry2027"]],["AGV-N","Navy Agniveer *",["navy_inet2026"]],["AGV-V","Agniveervayu",["iaf_012027","iaf_022027"]]].forEach(([id,label,ks])=>{
+    const wins=ks.map(k=>I[k]).map(x=>year==="2027"?{label:"Next "+label.replace(" *","")+" window (expected)",w:[shiftY(x.open,1),shiftY(x.close,1)],kind:"exp",base:{course:x.name}}:{label:x.name,w:[x.open,x.close],kind:"conf"});
+    L.push({id,label,short:label.replace("Agniveervayu","IAF Agniveer"),wins,marks:[],go:"soldiers"});});
+  return L;}
+function renderCalendar(){$$("#calMode button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===calYear));b.onclick=()=>{calYear=b.dataset.v;renderCalendar();};});
+  $("#calH").textContent=calYear==="2027"?"December 2026 to December 2027":"What happened, December 2025 to December 2026";
+  const lg=$("#calLegend");lg.innerHTML="";
+  lg.append(h("span",null,h("i",{style:"background:var(--ink)"}),"Confirmed in a notice"),calYear==="2027"?h("span",null,h("i",{style:"background:#fff;border:2px solid var(--ink2)"}),"UPSC calendar (tentative)"):null,calYear==="2027"?h("span",null,h("i",{style:"background:repeating-linear-gradient(135deg,var(--ground2) 0 4px,#fff 4px 8px);border:1.5px dashed var(--ink3)"}),"Expected, from 2026 (entry colour)"):null,
+    h("span",null,h("i",{style:"background:var(--pm);border-radius:50%"}),"Exam day"),h("span",null,h("i",{style:"background:var(--yes);transform:rotate(45deg) scale(.8)"}),"Training starts"),h("span",null,h("i",{style:"background:var(--red)"}),"Open now"));
+  const el=$("#calChart");el.innerHTML="";const W=Math.max(300,el.clientWidth||900),lanes=calLanes(calYear),lh=W<560?38:42,left=W<560?96:150,top=34,H=top+lanes.length*lh+12;
+  const y0=calYear==="2027"?"2026-12-01":"2025-12-01",y1=calYear==="2027"?"2027-12-31":"2026-12-31";
+  const d0=Date.parse(y0),d1=Date.parse(y1),X=iso=>left+(Math.min(Math.max(Date.parse(iso),d0),d1)-d0)/(d1-d0)*(W-left-8);
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Application windows by entry, "+$("#calH").textContent});
+  const by=+y0.slice(0,4);for(let i=0;i<=13;i++){const y=by+Math.floor((11+i)/12),m=(11+i)%12;const iso=y+"-"+String(m+1).padStart(2,"0")+"-01";if(iso>y1)break;const x=X(iso),nx=X(m===11?(y+1)+"-01-01":y+"-"+String(m+2).padStart(2,"0")+"-01");
+    if(i%2===0)svg.append(s("rect",{x:x,y:top-6,width:nx-x,height:H-top,fill:"#f8f5ea"}));
+    svg.append(s("line",{x1:x,x2:x,y1:top-6,y2:H,stroke:m===0?"var(--ink3)":"#e6dfca","stroke-width":m===0?1.5:1}));
+    if(W>=700||(W>=480&&i%2===0)||i%3===0)svg.append(s("text",{x:x+(W<700?2:4),y:top-14,class:"lab"+(m===0?" ink b":"")},MON[m]+(m===0||i===0?" "+String(y).slice(2):"")));}
+  lanes.forEach((ln,i)=>{const y=top+i*lh;const col="var("+FAM[ln.id][1]+")";
+    svg.append(s("line",{x1:left,x2:W-8,y1:y+lh,y2:y+lh,stroke:"#e6dfca"}));
+    svg.append(s("text",{x:left-10,y:y+lh/2+5,"text-anchor":"end",class:"lab ink b"},W<560?(ln.short||ln.label):ln.label));
+    ln.wins.forEach(wn=>{if(wn.w[1]<y0||wn.w[0]>y1)return;const open=TODAY>=wn.w[0]&&TODAY<=wn.w[1];const x=X(wn.w[0]),w=Math.max(5,X(wn.w[1])-x+2);
+      const a={x:x,y:y+9,width:w,height:lh-18,rx:4};
+      if(wn.kind==="exp")svg.append(s("rect",Object.assign({},a,{fill:"url(#hatch)",stroke:col,"stroke-width":2,"stroke-dasharray":"5 3"})));
+      else if(wn.kind==="plan")svg.append(s("rect",Object.assign({},a,{fill:"#fff",stroke:col,"stroke-width":2.5})));
+      else svg.append(s("rect",Object.assign({},a,{fill:open?"var(--red)":col})));
+      const hit=s("rect",{class:"hit",x:x-5,y:y+3,width:w+10,height:lh-6});svg.append(hit);
+      hover(hit,"<b>"+esc(wn.label)+"</b><br>"+(wn.kind==="exp"?"Around ":"")+fmt(wn.w[0])+" – "+fmt(wn.w[1])+(wn.seats?"<br>"+nf(wn.seats)+" seats":"")+(open?"<br><b>Open now</b>":"")+(wn.kind==="exp"?"<br><span class=m>Same dates as "+esc(wn.base.course)+" in 2026. Not yet notified.</span>":wn.kind==="plan"?"<br><span class=m>UPSC's 2027 calendar; tentative until the notice</span>":""));
+      hit.addEventListener("click",()=>ln.go?go(ln.go):openEntry(ln.id));});
+    (ln.marks||[]).forEach(m=>{if(m.d<y0||m.d>y1)return;const x=X(m.d),cy=y+lh/2;const mk=m.start?s("rect",{x:x-5,y:cy-5,width:10,height:10,fill:"var(--yes)",stroke:"#fff","stroke-width":1.5,transform:"rotate(45 "+x+" "+cy+")"}):s("circle",{cx:x,cy:cy,r:6,fill:"var(--pm)",stroke:"#fff","stroke-width":2});
+      svg.append(mk);const hit=s("circle",{class:"hit",cx:x,cy:cy,r:12});svg.append(hit);hover(hit,"<b>"+esc(m.label)+"</b><br>"+(m.start?MON[+m.d.slice(5,7)-1]+" "+m.d.slice(0,4):fmt(m.d)));});});
+  const defs=s("defs",null,s("pattern",{id:"hatch",width:7,height:7,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},s("rect",{width:7,height:7,fill:"#fff"}),s("rect",{width:3,height:7,fill:"#e2d9bd"})));svg.prepend(defs);
+  if(TODAY>=y0&&TODAY<=y1){const tx=X(TODAY);svg.append(s("line",{x1:tx,x2:tx,y1:top-8,y2:H,stroke:"var(--pm)","stroke-width":2}),s("text",{x:tx-5,y:H-4,"text-anchor":"end",class:"lab b",fill:"var(--pm)"},"Today"));}
+  el.append(svg);
+  const t=$("#calTable");t.innerHTML="";const rows=[];lanes.forEach(ln=>{ln.wins.forEach(wn=>rows.push([wn.w[0],ln.label,wn.label,fmt(wn.w[0])+" – "+fmt(wn.w[1]),wn.kind==="exp"?"Expected":wn.kind==="plan"?"UPSC calendar":"Notice"]));(ln.marks||[]).forEach(m=>rows.push([m.d,ln.label,m.label,m.start?MON[+m.d.slice(5,7)-1]+" "+m.d.slice(0,4):fmt(m.d),"Notice"]));});
+  const seen={};t.append(h("table",null,h("thead",null,h("tr",null,["Date","Entry","What","When","Basis"].map(x=>h("th",{class:"l"},x)))),h("tbody",null,rows.filter(r=>r[0]>=y0&&r[0]<=y1).sort((a,b)=>a[0]<b[0]?-1:1).filter(r=>{const k=r.join("|");if(seen[k])return false;seen[k]=1;return true;}).map(r=>h("tr",null,r.slice(1).map((x,i)=>h("td",{class:"l"},i===0?h("b",null,x):x)))))));
+  t.querySelector("thead tr").firstChild.remove();
+  $("#calNote").textContent=calYear==="2027"?"NDA & CDS (II) 2027 dates are from "+U27.source:"Every 2026 date above is from the notices themselves.";}
+
+/* numbers */
+let nTab="seats",seatsMode="year",cgMode="nda",ndaMode="written",cdsMode="written",dbCycle="CDS I 2025",grade="B";
+$$("#ntabs .ntab").forEach(b=>b.addEventListener("click",()=>{nTab=b.dataset.n;renderNumbers();}));
+function segBind(id,get,set){$$("#"+id+" button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.v===get()));b.onclick=()=>{set(b.dataset.v);renderNumbers();};});}
+function renderNumbers(){$$("#ntabs .ntab").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.n===nTab)));$$("#npanels [data-np]").forEach(p=>p.hidden=p.dataset.np!==nTab);
+  if(nTab==="seats"){segBind("seatsMode",()=>seatsMode,v=>seatsMode=v);segBind("cgMode",()=>cgMode,v=>cgMode=v);seatsChart();changeGrid();}
+  if(nTab==="cutoffs"){segBind("ndaMode",()=>ndaMode,v=>ndaMode=v);segBind("cdsMode",()=>cdsMode,v=>cdsMode=v);ndaCut();cdsCut();}
+  if(nTab==="selection")selection();
+  if(nTab==="ncc")ncc();}
+const cyc=(arr,name)=>arr.find(c=>c.cycle===name);
+const FL=(c,g,k)=>{const f=c&&c.flags&&c.flags[g];if(!f)return "";return typeof f==="string"?f:(f[k]||"");};
+const nfF=(v,f)=>v==null?"–":nf(v)+(f||"");
+const IN=window.OENinsights;
+function means(id,lines){const el=document.getElementById(id);if(!el)return;el.innerHTML="";el.append(h("h4",null,"What this means"),h("ol",null,lines.map(t=>h("li",null,t))));}
+function flagNote(anchorId,used){let el=document.getElementById(anchorId+"Flags");if(!el){el=h("p",{class:"note flagnote",id:anchorId+"Flags"});const a=document.getElementById(anchorId);a.parentNode.insertBefore(el,a.nextSibling);}
+  const u=Array.from(new Set(used.filter(Boolean)));el.innerHTML=u.length?u.sort().map(f=>"<b>"+f+"</b> "+esc(CYC.flag_notes[f])).join("<br>"):"";el.hidden=!u.length;}
+function seatData(mode){const rows=[];
+  if(mode==="year"){const n1=cyc(CYC.nda,"NDA I 2026"),n2=cyc(CYC.nda,"NDA II 2026");let t=0,f=0;[n1,n2].forEach(n=>{t+=n.seats.total;Object.keys(n.seats).forEach(k=>{if(k!=="total")f+=n.seats[k][1];});});
+    rows.push({id:"NDA",label:"NDA & NA",m:t-f,w:f,c:0,src:"NDA I 2026 + NDA II 2026"});
+    const c1=cyc(CYC.cds,"CDS I 2026").seats,c2=cyc(CYC.cds,"CDS II 2026").seats;
+    rows.push({id:"CDS-IMA",label:"CDS IMA",m:c1.ima+c2.ima,w:0,c:0,src:"CDS I + II 2026"},{id:"CDS-INA",label:"CDS INA",m:c1.ina+c2.ina,w:0,c:0,src:"CDS I + II 2026"},{id:"CDS-AFA",label:"CDS AFA",m:c1.afa+c2.afa,w:0,c:0,src:"CDS I + II 2026"},{id:"CDS-OTA",label:"CDS OTA",m:c1.ota_m+c2.ota_m,w:c1.ota_w+c2.ota_w,c:0,src:"CDS I + II 2026"});
+    const A=id=>ARMY.entries.find(a=>a.id===id),sum=id=>A(id).courses.reduce((a,c)=>a+c.seats,0),src=id=>A(id).courses.map(c=>c.course).join(" + ");
+    rows.push({id:"TES",label:"TES",m:sum("TES"),w:0,c:0,src:src("TES")},{id:"TGC",label:"TGC",m:sum("TGC"),w:0,c:0,src:src("TGC")},
+      {id:"SSCT-M",label:"SSC Tech",m:sum("SSCT-M"),w:sum("SSCT-W"),c:0,src:src("SSCT-M")+"; "+src("SSCT-W")},{id:"NCC-M",label:"NCC Special",m:sum("NCC-M"),w:sum("NCC-W"),c:0,src:"NCC 124 + 125, men and women"},{id:"JAG",label:"JAG",m:0,w:0,c:sum("JAG"),src:src("JAG")});}
+  else{rows.push({id:"NDA",label:"NDA & NA",m:EN("NDA").seats.male,w:EN("NDA").seats.female,c:0,src:"NDA & NA (I) 2027"});
+    ["CDS-IMA","CDS-INA","CDS-AFA","CDS-OTA"].forEach(id=>{const e=EN(id);rows.push({id,label:e.short,m:e.seats.male,w:e.seats.female,c:0,src:"CDS (I) 2027"});});
+    const A=id=>ARMY.entries.find(a=>a.id===id).latest;
+    rows.push({id:"TES",label:"TES",m:A("TES").seats.total,w:0,c:0,src:A("TES").course},{id:"TGC",label:"TGC",m:A("TGC").seats.total,w:0,c:0,src:A("TGC").course},
+      {id:"SSCT-M",label:"SSC Tech",m:A("SSCT-M").seats.total,w:A("SSCT-W").seats.total,c:0,src:A("SSCT-M").course+"; "+A("SSCT-W").course},{id:"NCC-M",label:"NCC Special",m:A("NCC-M").seats.total,w:A("NCC-W").seats.total,c:0,src:"NCC Special 125"},{id:"JAG",label:"JAG",m:0,w:0,c:A("JAG").seats.total,src:A("JAG").course});}
+  return rows.sort((a,b)=>(b.m+b.w+b.c)-(a.m+a.w+a.c));}
+function hbar(el,rows,opt){el.innerHTML="";const W=Math.max(300,el.clientWidth||900),lh=36,left=W<560?92:124,right=56,H=rows.length*lh+8;
+  const max=Math.max(...rows.map(r=>r.m+r.w+r.c)),X=v=>v/max*(W-left-right);
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":opt.aria});
+  rows.forEach((r,i)=>{const y=i*lh+4;let x=left;svg.append(s("text",{x:left-12,y:y+lh/2+2,"text-anchor":"end",class:"lab ink"},r.label),s("rect",{x:left,y:y+7,width:W-left-right,height:lh-18,rx:(lh-18)/2,fill:"#f1ecdd"}));
+    [["m","var(--men)"],["w","var(--women)"],["c","var(--combined)"]].forEach(([k,col])=>{if(r[k]>0){const w=Math.max(2,X(r[k])-(x>left?2:0));svg.append(s("rect",{x:x>left?x+2:x,y:y+7,width:w,height:lh-18,rx:Math.min(w/2,(lh-18)/2),fill:col}));x+=X(r[k]);}});
+    const tot=r.m+r.w+r.c;svg.append(s("text",{x:x+8,y:y+lh/2+2,class:"lab ink b"},nf(tot)));
+    const hit=s("rect",{class:"hit",x:0,y:y,width:W,height:lh});svg.append(hit);
+    hover(hit,()=>"<b>"+esc(r.label)+"</b>, "+nf(tot)+" seats"+(r.m?"<br>Men: "+nf(r.m):"")+(r.w?"<br>Women: "+nf(r.w):"")+(r.c?"<br>Men or women: "+nf(r.c):"")+"<br><span class=m>"+esc(r.src)+"</span>");
+    hit.addEventListener("click",()=>openEntry(r.id));});
+  el.append(svg);}
+function seatsChart(){const rows=seatData(seatsMode),tot=rows.reduce((a,r)=>a+r.m+r.w+r.c,0),dir=rows.filter(r=>["TES","TGC","SSCT-M","NCC-M","JAG"].indexOf(r.id)>=0).reduce((a,r)=>a+r.m+r.w+r.c,0),wom=rows.reduce((a,r)=>a+r.w,0);
+  $("#seatsTitle").textContent=(seatsMode==="year"?"In 2026, ":"In the latest courses, ")+Math.round(dir/tot*100)+"% of officer seats needed no written exam";
+  $("#seatsSub").textContent=nf(tot)+" seats in all"+(seatsMode==="year"?" (NDA and CDS: both 2026 exams; Army direct entries: both courses notified in 2026)":"")+". "+nf(wom)+" are set aside for women, plus a share of JAG's combined seats. Click a bar to open the entry.";
+  hbar($("#seatsChart"),rows,{aria:"Seats by entry"});means("seatsMeans",IN.seats(rows).lines);
+  $("#seatsTable").innerHTML="";$("#seatsTable").append(h("table",null,h("thead",null,h("tr",null,h("th",null,"Entry"),h("th",null,"Men"),h("th",null,"Women"),h("th",null,"Combined"),h("th",null,"Total"),h("th",{class:"l"},"Courses"))),h("tbody",null,rows.map(r=>h("tr",null,h("td",null,r.label),h("td",null,nf(r.m)),h("td",null,nf(r.w)),h("td",null,nf(r.c)),h("td",null,nf(r.m+r.w+r.c)),h("td",{class:"l"},r.src))))));}
+function changeGrid(){const el=$("#cgTable");el.innerHTML="";let cols=[],rows=[],tipT="",used=[];
+  if(cgMode==="nda"){const C=CYC.nda.filter(c=>c.seats&&c.seats.army);cols=C.map(c=>c.cycle.replace("NDA ",""));
+    const af=c=>c.seats.af?c.seats.af[0]:c.seats.af_flying[0]+c.seats.af_gdt[0]+c.seats.af_gdnt[0];
+    const afw=c=>c.seats.af?null:c.seats.af_flying[1]+c.seats.af_gdt[1]+c.seats.af_gdnt[1];
+    const wtxt=v=>v==null?"women's seats not stated in this file":"including "+v+" for women";
+    rows=[{l:"Army",v:C.map(c=>c.seats.army[0]),sub:C.map(c=>wtxt(c.seats.army[1]))},{l:"Navy",v:C.map(c=>c.seats.navy[0]),sub:C.map(c=>wtxt(c.seats.navy[1]))},
+      {l:"Air Force (all)",v:C.map(af),sub:C.map(c=>c.seats.af?(c.seats.note||"not split by branch in this file"):"flying "+c.seats.af_flying[0]+", ground (tech) "+c.seats.af_gdt[0]+", ground (non-tech) "+c.seats.af_gdnt[0]+"; "+wtxt(afw(c)))},
+      {l:"Naval Academy 10+2",v:C.map(c=>c.seats.na[0]),sub:C.map(c=>wtxt(c.seats.na[1]))},{l:"Total",v:C.map(c=>c.seats.total),b:1}];
+    const wv=C.map(c=>{const ks=["army","navy","af_flying","af_gdt","af_gdnt","na"];return c.seats.af?null:ks.reduce((a,k)=>a+c.seats[k][1],0);});
+    rows.push({l:"of which for women",v:C.map((c,i)=>c.seats.af?(c.seats.army[1]==null?null:c.seats.army[1]+c.seats.navy[1]+c.seats.af[1]+c.seats.na[1]):wv[i]),fl:C.map(c=>FL(c,"seats")),sub:C.map((c,i)=>FL(c,"women")?"Women were first admitted to the NDA from NDA (II) 2021, after the Supreme Court's order of August 2021; earlier courses had no women's seats.":"across all wings")});
+    rows.forEach(r=>{if(!r.fl)r.fl=C.map(c=>FL(c,"seats"));});used=C.map(c=>FL(c,"seats"));tipT="<b>Worth knowing.</b> The Naval Academy 10+2 entry has swung from 50 seats (NDA I 2019) to 24 (2026). Seats set aside for women peaked at 35 in NDA II 2023 (12 Navy, 7 Naval Academy) and are 24 now.";}
+  else if(cgMode==="cds"){const C=CYC.cds.filter(c=>c.seats);cols=C.map(c=>c.cycle.replace("CDS ",""));const lab={ima:"IMA",ina:"INA",afa:"AFA",ota_m:"OTA men",ota_w:"OTA women"};
+    rows=Object.keys(lab).map(k=>({l:lab[k],v:C.map(c=>c.seats[k]==null?null:c.seats[k]),fl:C.map(c=>FL(c,"seats",k)),sub:C.map(c=>c.seats[k]==null?"not found in any source":(FL(c,"seats",k)?FL(c,"seats",k)+" "+CYC.flag_notes[FL(c,"seats",k)]:"from UPSC's notice"))}));
+    rows.push({l:"Total",v:C.map(c=>c.seats.total!=null?c.seats.total:(Object.keys(lab).every(k=>c.seats[k]!=null)?Object.keys(lab).reduce((a,k)=>a+c.seats[k],0):null)),b:1});
+    used=C.flatMap(c=>Object.keys(lab).map(k=>c.seats[k]!=null?FL(c,"seats",k):""));
+    tipT="<b>Worth knowing.</b> IMA had 150 seats a cycle up to CDS I 2017 and 100 ever since. UPSC's older CDS notices are no longer online, so seats before 2025 come from UPSC's final-result press notes (†) or, where those are missing too, from news and coaching sites (*). A dash means no source was found.";}
+  else{cols=["Early 2026 course","Late 2026 course"];rows=ARMY.entries.map(a=>({l:a.short,v:a.courses.map(c=>c.seats),sub:a.courses.map(c=>c.course)}));tipT="<b>Worth knowing.</b> Army direct-entry seats held steady through 2026; only JAG rose, from 8 to 10.";}
+  const t=h("table",null,h("thead",null,h("tr",null,h("th",null,cgMode==="army"?"Entry":"Seats"),cols.map(c=>h("th",null,c)))),h("tbody"));
+  rows.forEach(r=>t.lastChild.append(h("tr",null,h("td",{style:r.b?"font-weight:700":null},r.l),r.v.map((v,i)=>{const p=i?r.v[i-1]:v;const ok=v!=null&&p!=null;const td=h("td",{class:ok?(v>p?"up":v<p?"dn":""):"",style:r.b?"font-weight:700":null},nfF(v,r.fl?r.fl[i]:""));if(ok&&v!==p){td.setAttribute("aria-label",nf(v)+(v>p?", up ":", down ")+Math.abs(v-p));}
+      if(r.sub)hover(td,"<b>"+esc(r.l)+"</b><br>"+esc(cols[i])+": "+nf(v)+"<br>"+esc(r.sub[i])+(i&&v!=null&&p!=null&&v!==p?"<br>Change: "+(v>p?"+":"")+(v-p):""));return td;}))));
+  el.append(t);$("#cgTip").innerHTML=tipT;flagNote("cgTable",used);means("cgMeans",IN.changes(CYC,ARMY,cgMode).lines);}
+function columns(el,groups,opt){el.innerHTML="";const W=Math.max(300,el.clientWidth||900),H=opt.h||300,left=46,bottom=48,top=24;
+  const max=opt.max;const Y=v=>top+(H-top-bottom)*(1-v/max);
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":opt.aria});
+  svg.append(s("defs",null,s("pattern",{id:"hatchB",width:6,height:6,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},s("rect",{width:6,height:6,fill:"#ddd4b8"}),s("rect",{width:2.5,height:6,fill:"var(--men)"}))));
+  for(let i=0;i<=opt.ticks;i++){const v=max/opt.ticks*i;svg.append(s("line",{x1:left,x2:W,y1:Y(v),y2:Y(v),stroke:i?"#ece6d4":"var(--ink)"}),s("text",{x:left-8,y:Y(v)+4,"text-anchor":"end",class:"lab"},opt.tf?opt.tf(v):Math.round(v)));}
+  const gw=(W-left)/groups.length;
+  const tight=gw<34,tiny=gw<20;
+  groups.forEach((g,i)=>{const n=g.bars.length,bw=Math.max(3,Math.min(48,(tight?gw*0.62:gw-18)/Math.max(n,1)-(n>1?2:0))),gx=left+i*gw+(gw-(n*bw+(n-1)*2))/2;
+    g.bars.forEach((b,j)=>{const x=gx+j*(bw+2);{const rr=Math.min(4,bw/2),y0=Y(b.v),y1=Y(0);svg.append(s("path",{d:"M"+x+","+y1+"V"+(y0+rr)+"Q"+x+","+y0+" "+(x+rr)+","+y0+"H"+(x+bw-rr)+"Q"+(x+bw)+","+y0+" "+(x+bw)+","+(y0+rr)+"V"+y1+"Z",fill:b.c}));}
+      if(tiny&&i!==groups.length-1)return;
+      svg.append(s("text",{x:x+bw/2,y:Y(b.v)-7,"text-anchor":"middle",class:"lab ink b",style:"font-size:"+(tight?10.5:bw<32?11:13)+"px"},(tight&&opt.vfs?opt.vfs(b.v):opt.vf?opt.vf(b.v):nf(b.v))+(b.f||"")));});
+    const parts=g.label.split("\n"),cx=left+i*gw+gw/2;
+    if(tiny&&parts.length===2){if(parts[0]==="I"||i===0)svg.append(s("text",{x:cx+(parts[0]==="I"?gw/2:0),y:H-bottom+20,"text-anchor":"middle",class:"lab ink b"},"’"+parts[1].slice(2)));}
+    else parts.forEach((t,k)=>svg.append(s("text",{x:cx,y:H-bottom+20+k*15,"text-anchor":"middle",class:"lab"+(k?"":" ink b")},(k&&tight&&/^\d{4}$/.test(t))?"’"+t.slice(2):t)));
+    const hit=s("rect",{class:"hit",x:left+i*gw,y:top,width:gw,height:H-top-bottom+24});svg.append(hit);hover(hit,()=>g.tip);});
+  el.append(svg);}
+function ndaCut(){const C=CYC.nda.filter(c=>c.cutoff);const max=ndaMode==="written"?900:1800;
+  const el=$("#ndaChart");el.innerHTML="";const W=Math.max(300,el.clientWidth||900),H=330,left=48,right=W<560?14:96,top=24,bottom=W<560?46:42;
+  const val=(c,k)=>{const o=c.cutoff[ndaMode];return k==="w"?o.female:(o.all!=null?o.all:o.male);};
+  const all=C.flatMap(c=>[val(c,"m"),val(c,"w")]).filter(v=>v!=null);const lo=Math.floor((Math.min(...all)-20)/50)*50,hi=Math.ceil((Math.max(...all)+20)/50)*50;
+  const X=i=>left+12+(W-left-right-24)*(i/(C.length-1)),Y=v=>top+(H-top-bottom)*(1-(v-lo)/(hi-lo));
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"NDA "+ndaMode+" cut-offs, 2016 to 2026"});
+  for(let v=lo;v<=hi;v+=50)svg.append(s("line",{x1:left,x2:W-right,y1:Y(v),y2:Y(v),stroke:"#ece6d4"}),s("text",{x:left-8,y:Y(v)+4,"text-anchor":"end",class:"lab"},v));
+  const every=W<560?4:W<900?2:1;
+  C.forEach((c,i)=>{if(i%every&&i!==C.length-1)return;const[a,b]=c.cycle.replace("NDA ","").split(" ");svg.append(s("text",{x:X(i),y:H-bottom+18,"text-anchor":"middle",class:"lab ink b"},a),s("text",{x:X(i),y:H-bottom+32,"text-anchor":"middle",class:"lab"},W<560?"’"+b.slice(2):b));});
+  const split=C.findIndex(c=>c.cutoff[ndaMode].all==null);
+  if(split>0)svg.append(s("rect",{x:(X(split-1)+X(split))/2,y:top,width:W-right-(X(split-1)+X(split))/2,height:H-top-bottom,fill:"#f7efd8"}),s("text",{x:(X(split-1)+X(split))/2+6,y:top+14,class:"lab"},W<560?"split":"Separate cut-offs"));
+  const pm=C.map((c,i)=>[X(i),Y(val(c,"m"))]);
+  svg.append(s("defs",null,s("linearGradient",{id:"ndaFill",x1:0,y1:0,x2:0,y2:1},s("stop",{offset:"0%","stop-color":"#556b1f","stop-opacity":.22}),s("stop",{offset:"100%","stop-color":"#556b1f","stop-opacity":0}))));
+  svg.append(s("path",{d:"M"+pm[0][0]+","+(H-bottom)+"L"+pm.map(p=>p.join(",")).join("L")+"L"+pm[pm.length-1][0]+","+(H-bottom)+"Z",fill:"url(#ndaFill)"}));
+  svg.append(s("path",{d:"M"+pm.map(p=>p.join(",")).join("L"),fill:"none",stroke:"var(--men)","stroke-width":2.5,"stroke-linejoin":"round","stroke-linecap":"round"}));
+  pm.forEach((p,i)=>{const f=FL(C[i],"cutoff"),lst=i===pm.length-1;if(lst)svg.append(s("circle",{cx:p[0],cy:p[1],r:10,fill:"var(--men)",opacity:.15}));svg.append(s("circle",{cx:p[0],cy:p[1],r:f?4.5:(lst?5:3.5),fill:f?"#fff":"var(--men)",stroke:f?"var(--men)":"#fff","stroke-width":f?2:1.5}));});
+  const pw=C.map((c,i)=>val(c,"w")!=null?[X(i),Y(val(c,"w"))]:null).filter(Boolean);
+  if(pw.length){svg.append(s("path",{d:"M"+pw.map(p=>p.join(",")).join("L"),fill:"none",stroke:"var(--women)","stroke-width":2.5,"stroke-linejoin":"round","stroke-linecap":"round"}));pw.forEach(p=>svg.append(s("circle",{cx:p[0],cy:p[1],r:5,fill:"var(--women)",stroke:"#fff","stroke-width":2})));}
+  const last=C.length-1,lm=val(C[last],"m"),lw=val(C[last],"w");
+  const wide=W>=560,lx=wide?X(last)+12:X(last)-8,la=wide?"start":"end";
+  if(wide)svg.append(s("text",{x:lx,y:Y(lm)+4,"text-anchor":la,class:"lab ink b"},nf(lm)+" men"));
+  if(wide&&lw!=null)svg.append(s("text",{x:lx,y:Y(lw)+(wide?4:-10),"text-anchor":la,class:"lab b",fill:"var(--women)"},nf(lw)+" women"));
+  const mi=C.reduce((b,c,i)=>val(c,"m")<val(C[b],"m")?i:b,0),ma=C.reduce((b,c,i)=>val(c,"m")>val(C[b],"m")?i:b,0);
+  if(ma!==last)svg.append(s("text",{x:X(ma),y:Y(val(C[ma],"m"))-12,"text-anchor":"middle",class:"lab ink b"},"High "+nf(val(C[ma],"m"))));
+  const cross=s("line",{y1:top,y2:H-bottom,stroke:"var(--ink3)","stroke-dasharray":"3 3",opacity:0});svg.append(cross);
+  C.forEach((c,i)=>{const w=(W-left-right)/(C.length-1);const hit=s("rect",{class:"hit",x:X(i)-w/2,y:top,width:w,height:H-top-bottom});svg.append(hit);
+    hit.addEventListener("mouseenter",()=>{cross.setAttribute("x1",X(i));cross.setAttribute("x2",X(i));cross.setAttribute("opacity",1);});hit.addEventListener("mouseleave",()=>cross.setAttribute("opacity",0));
+    const o=c.cutoff[ndaMode];const f=FL(c,"cutoff");hover(hit,()=>"<b>"+c.cycle+", "+ndaMode+"</b><br>"+(f?"<span class=m>"+f+" "+esc(CYC.flag_notes[f])+"</span><br>":"")+(o.all!=null?"Everyone: "+nf(o.all)+f:"Men: "+nf(o.male)+"<br>Women: "+nf(o.female))+" out of "+nf(max)+"<br>Minimum "+c.cutoff.subject_min_pct+"% in each subject"+(c.recommended?"<br>"+nf(c.recommended.total)+" recommended":""));});
+  el.append(svg);
+  $("#ndaTable").innerHTML="";$("#ndaTable").append(h("table",null,h("thead",null,h("tr",null,h("th",null,"Cycle"),h("th",null,"Written /900"),h("th",null,"Final /1,800"),h("th",null,"Min. per subject"))),h("tbody",null,
+    C.map(c=>{const w=c.cutoff.written,f=c.cutoff.final,fl=FL(c,"cutoff");const t=o=>o.all!=null?nf(o.all)+fl:"Men "+nf(o.male)+" · Women "+nf(o.female);return h("tr",null,h("td",null,c.cycle),h("td",null,t(w)),h("td",null,t(f)),h("td",null,c.cutoff.subject_min_pct+"%"+fl));}))));
+  flagNote("ndaChart",C.map(c=>FL(c,"cutoff")));means("ndaMeans",IN.ndaCut(CYC).lines);}
+const CDSK=[["ima","IMA",300,600,"--l1"],["ina","INA",300,600,"--l2"],["afa","AFA",300,600,"--l3"],["ota_m","OTA men",200,400,"--s4"],["ota_w","OTA women",200,400,"--s5"]];
+let cdsHi=null;
+function cdsCut(){const el=$("#cdsChart");el.innerHTML="";const C=CYC.cds.filter(c=>c.cutoff);const W=Math.max(300,el.clientWidth||900),H=340,left=46,right=W<560?18:100,top=22,bottom=48;
+  const pct=(c,k)=>c.cutoff[cdsMode][k[0]]/(cdsMode==="written"?k[2]:k[3])*100;
+  const all=C.flatMap(c=>CDSK.map(k=>pct(c,k)));const lo=Math.floor((Math.min(...all)-3)/5)*5,hi=Math.ceil((Math.max(...all)+3)/5)*5;
+  const X=i=>left+18+(W-left-right-36)*(i/(C.length-1)),Y=v=>top+(H-top-bottom)*(1-(v-lo)/(hi-lo));
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"CDS cut-offs as percentage of maximum"});
+  for(let v=lo;v<=hi;v+=5)svg.append(s("line",{x1:left,x2:W-right+10,y1:Y(v),y2:Y(v),stroke:"#ece6d4"}),s("text",{x:left-8,y:Y(v)+4,"text-anchor":"end",class:"lab"},v+"%"));
+  const every=W<560?4:W<900?2:1;
+  C.forEach((c,i)=>{if(i%every&&i!==C.length-1)return;const[a,b]=c.cycle.replace("CDS ","").split(" ");svg.append(s("text",{x:X(i),y:H-20,"text-anchor":"middle",class:"lab ink b"},a),s("text",{x:X(i),y:H-6,"text-anchor":"middle",class:"lab"},W<560?"’"+b.slice(2):b));});
+  const ends=[];
+  CDSK.forEach(k=>{const col="var("+k[4]+")";const pts=C.map((c,i)=>[X(i),Y(pct(c,k))]);const op=cdsHi&&cdsHi!==k[0]?.15:1;
+    svg.append(s("path",{d:"M"+pts.map(p=>p.join(",")).join("L"),fill:"none",stroke:col,"stroke-width":cdsHi===k[0]?3.5:2.25,opacity:op,"stroke-linejoin":"round","stroke-linecap":"round"}));
+    pts.forEach((p,i)=>{const f=FL(C[i],"cutoff"),lst=i===pts.length-1;if(!f&&!lst&&cdsHi!==k[0])return;svg.append(s("circle",{cx:p[0],cy:p[1],r:f?4.5:(lst?4.5:3.5),fill:f?"#fff":col,stroke:f?col:"#fff","stroke-width":f?2:1.5,opacity:op}));});
+    ends.push({k,y:pts[pts.length-1][1],x:pts[pts.length-1][0]});});
+  if(W>=560){ends.sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<15)ends[i].y=ends[i-1].y+15;
+    ends.forEach(e=>svg.append(s("text",{x:e.x+12,y:e.y+4,class:"lab ink b",opacity:cdsHi&&cdsHi!==e.k[0]?.3:1},e.k[1])));}
+  const cross=s("line",{y1:top,y2:H-bottom,stroke:"var(--ink3)","stroke-dasharray":"3 3",opacity:0});svg.append(cross);
+  const hov=s("g",{opacity:0});svg.append(hov);
+  const cs=getComputedStyle(document.documentElement);
+  C.forEach((c,i)=>{const w=(W-left-right)/Math.max(1,C.length-1);const hit=s("rect",{class:"hit",x:X(i)-w/2,y:top,width:w,height:H-top-bottom});svg.append(hit);
+    hit.addEventListener("mouseenter",()=>{cross.setAttribute("x1",X(i));cross.setAttribute("x2",X(i));cross.setAttribute("opacity",1);hov.innerHTML="";CDSK.forEach(k=>hov.append(s("circle",{cx:X(i),cy:Y(pct(c,k)),r:4.5,fill:"var("+k[4]+")",stroke:"#fff","stroke-width":1.5})));hov.setAttribute("opacity",1);});hit.addEventListener("mouseleave",()=>{cross.setAttribute("opacity",0);hov.setAttribute("opacity",0);});
+    hover(hit,()=>"<b>"+c.cycle+", "+cdsMode+"</b><br>"+(FL(c,"cutoff")?"<span class=m>"+FL(c,"cutoff")+" "+esc(CYC.flag_notes[FL(c,"cutoff")])+"</span><br>":"")+CDSK.map(k=>"<span style='color:"+cs.getPropertyValue(k[4])+"'>●</span> "+k[1]+": "+nf(c.cutoff[cdsMode][k[0]])+" / "+(cdsMode==="written"?k[2]:k[3])+" ("+pct(c,k).toFixed(1)+"%)").join("<br>"));});
+  el.append(svg);
+  const lg=$("#cdsLegend");lg.innerHTML="";lg.classList.add("lgpills");CDSK.forEach(k=>lg.append(h("button",{type:"button","aria-pressed":String(cdsHi===k[0]),title:"Show only "+k[1],onclick:()=>{cdsHi=cdsHi===k[0]?null:k[0];cdsCut();}},h("i",{style:"background:var("+k[4]+")"}),k[1])));
+  if(cdsHi)lg.append(h("button",{type:"button",class:"clr",onclick:()=>{cdsHi=null;cdsCut();}},"Show all"));else lg.append(h("span",{class:"note",style:"margin:0 0 0 4px;align-self:center"},"Tap a name to show only that line"));
+  $("#cdsTable").innerHTML="";$("#cdsTable").append(h("table",null,h("thead",null,h("tr",null,h("th",null,"Cycle"),CDSK.map(k=>h("th",null,k[1]+" (W / F)")))),h("tbody",null,C.map(c=>h("tr",null,h("td",null,c.cycle+FL(c,"cutoff")),CDSK.map(k=>h("td",null,nf(c.cutoff.written[k[0]])+" / "+nf(c.cutoff.final[k[0]]))))))));
+  flagNote("cdsChart",C.map(c=>FL(c,"cutoff")));means("cdsMeans",IN.cdsCut(CYC).lines);}
+function selection(){const C=CYC.nda.filter(c=>c.recommended&&c.seats&&c.seats.total);
+  columns($("#ndaRatio"),C.map(c=>{const fr=FL(c,"recommended"),fs=FL(c,"seats"),fl=fr==="*"||fs==="*"?"*":(fr||fs);return {label:c.cycle.replace("NDA ","").replace(" ","\n"),bars:[{v:c.recommended.total/c.seats.total,c:fl==="*"?"url(#hatchB)":"var(--men)",f:fl}],tip:"<b>"+c.cycle+"</b><br>"+nfF(c.recommended.total,fr)+" recommended for "+nfF(c.seats.total,fs)+" seats"+(fl?"<br><span class=m>"+[fr,fs].filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).map(x=>x+" "+esc(CYC.flag_notes[x])).join("<br>")+"</span>":"")+(c.recommended.male?"<br>Men "+nf(c.recommended.male)+" · Women "+nf(c.recommended.female):"")};}),{aria:"NDA recommended per seat",max:2.5,ticks:5,tf:v=>v.toFixed(1)+"×",vf:v=>v.toFixed(2)+"×",vfs:v=>v.toFixed(1),h:290});
+  flagNote("ndaRatio",C.flatMap(c=>[FL(c,"recommended"),FL(c,"seats")]));means("ratioMeans",IN.ndaRatio(CYC).lines);means("ssbMeans",IN.ssb(CYC).lines);
+  {const d=IN.dumbbell(CYC,dbCycle);$("#dbTitle").textContent=d.title;means("dbMeans",d.lines);}
+  $("#ndaRatioTable").innerHTML="";$("#ndaRatioTable").append(h("table",null,h("thead",null,h("tr",null,h("th",null,"Cycle"),h("th",null,"Recommended"),h("th",null,"Seats"),h("th",null,"Per seat"))),h("tbody",null,C.map(c=>h("tr",null,h("td",null,c.cycle),h("td",null,nfF(c.recommended.total,FL(c,"recommended"))),h("td",null,nfF(c.seats.total,FL(c,"seats"))),h("td",null,(c.recommended.total/c.seats.total).toFixed(2)+"×"))))));
+  const c6=cyc(CYC.cds,"CDS I 2026");const wq=c6.written_qualified;
+  {const el=$("#ssbRatio");el.innerHTML="";const box=h("div",{class:"units",role:"img","aria-label":"SSB calls per seat, CDS I 2026"});
+    [["ima","IMA","--l1"],["ina","INA","--l2"],["afa","AFA","--l3"]].forEach(([k,l,cv])=>{const r=wq[k]/c6.seats[k],n=Math.round(r);
+      const row=h("div",{class:"urow"},h("div",{class:"ulab"},h("b",null,l),h("span",null,r.toFixed(1)+" called per seat")),h("div",{class:"udots",style:"--uc:var("+cv+")"},Array.from({length:n},(_,i)=>h("i",{class:i===0?"seat":""}))));
+      hover(row,"<b>CDS I 2026, "+l+"</b><br>"+nf(wq[k])+" called to SSB for "+nf(c6.seats[k])+" seats<br>"+nf(c6.recommended[k])+" finally recommended");box.append(row);});
+    box.append(h("div",{class:"legend",style:"margin:10px 0 0"},h("span",null,h("i",{style:"background:var(--ink)"}),"One seat"),h("span",null,h("i",{style:"background:#e3dbc3"}),"Each lighter dot: one more candidate called to SSB")));el.append(box);}
+  const both=c=>CDSK.filter(k=>c.recommended&&c.seats&&c.recommended[k[0]]!=null&&c.seats[k[0]]!=null);
+  const opts=CYC.cds.filter(c=>both(c).length>=2).map(c=>c.cycle);if(opts.indexOf(dbCycle)<0)dbCycle="CDS I 2025";
+  const seg=$("#dbMode");seg.innerHTML="";const sel=h("select",{class:"pick","aria-label":"Choose a CDS cycle",onchange:e=>{dbCycle=e.target.value;selection();}},opts.map(o=>h("option",{value:o,selected:o===dbCycle?true:null},o)));seg.append(sel);
+  const c=cyc(CYC.cds,dbCycle);const ks=both(c);
+  const el=$("#dbChart");el.innerHTML="";const W=Math.max(300,el.clientWidth||900),lh=42,left=W<560?82:110,right=72,H=ks.length*lh+36;
+  const max=Math.max(...ks.map(k=>Math.max(c.recommended[k[0]],c.seats[k[0]])))*1.05,X=v=>left+v/max*(W-left-right);
+  const svg=s("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Seats versus recommended, "+dbCycle});
+  const tk=max>300?100:50;for(let v=0;v<=max;v+=tk)svg.append(s("line",{x1:X(v),x2:X(v),y1:6,y2:H-26,stroke:"#ece6d4"}),s("text",{x:X(v),y:H-8,"text-anchor":"middle",class:"lab"},v));
+  ks.forEach((k,i)=>{const y=i*lh+lh/2+6,se=c.seats[k[0]],re=c.recommended[k[0]],col="var("+k[4]+")";
+    svg.append(s("text",{x:left-12,y:y+4,"text-anchor":"end",class:"lab ink"},k[1]),s("line",{x1:X(Math.min(se,re)),x2:X(Math.max(se,re)),y1:y,y2:y,stroke:col,"stroke-width":3,opacity:.45}),
+      s("circle",{cx:X(se),cy:y,r:7,fill:"#fff",stroke:col,"stroke-width":2.5}),s("circle",{cx:X(re),cy:y,r:7,fill:col,stroke:"#fff","stroke-width":2}),
+      s("text",{x:X(Math.max(se,re))+14,y:y+4,class:"lab ink b"},(re/se).toFixed(2)+"×"));
+    const fs=FL(c,"seats",k[0]),fr=FL(c,"recommended",k[0]);
+    if(fs||fr)svg.append(s("text",{x:left-12,y:y+18,"text-anchor":"end",class:"lab",style:"font-size:11px"},[fs?"seats "+fs:"",fr?"list "+fr:""].filter(Boolean).join(" · ")));
+    const hit=s("rect",{class:"hit",x:0,y:y-lh/2,width:W,height:lh});svg.append(hit);hover(hit,"<b>"+dbCycle+", "+k[1]+"</b><br>Seats: "+nfF(se,fs)+"<br>Recommended: "+nfF(re,fr)+"<br>"+(re/se).toFixed(2)+" per seat");});
+  el.append(svg);
+  $("#dbNote").textContent=dbCycle==="CDS I 2026"?"CDS I 2026: the OTA list was not out when this was built. IMA, INA and AFA lists are from UPSC's final result of 2 November 2026.":c.recommended.pc_unique?"Unique people on the IMA, INA and AFA lists in "+dbCycle+": "+nf(c.recommended.pc_unique)+"; on all five lists: "+nf(c.recommended.all_unique)+".":"Academies missing above have no seat or list count in any source found for "+dbCycle+".";
+  flagNote("dbChart",ks.flatMap(k=>[FL(c,"seats",k[0]),FL(c,"recommended",k[0])]));
+  $("#dbTable").innerHTML="";$("#dbTable").append(h("table",null,h("thead",null,h("tr",null,h("th",null,"Cycle"),CDSK.map(k=>h("th",null,k[1]+" rec. / seats")))),h("tbody",null,CYC.cds.filter(c=>c.recommended).map(c=>h("tr",null,h("td",null,c.cycle),CDSK.map(k=>h("td",null,(c.recommended[k[0]]==null?"–":nfF(c.recommended[k[0]],FL(c,"recommended",k[0])))+" / "+(c.seats&&c.seats[k[0]]!=null?nfF(c.seats[k[0]],FL(c,"seats",k[0])):"–"))))))));}
+function nccBonus(pct,g){let gm=0;for(const[t,m]of ARMY.ncc_bonus.grad_bands){if(pct>=t){gm=m;break;}}return {g:ARMY.ncc_bonus.grade[g],gm};}
+function ncc(){const inp=$("#gradPct"),rg=$("#gradRange");segBind("gradeSeg",()=>grade,v=>grade=v);
+  const upd=()=>{let p=parseFloat(inp.value);if(isNaN(p))p=0;p=Math.max(0,Math.min(100,p));const b=nccBonus(p,grade);
+    $("#gauge").innerHTML=(b.g+b.gm)+"<small> / 100</small>";$("#gaugeSplit").textContent="NCC '"+grade+"' grade "+b.g+" + graduation "+b.gm+" = "+(b.g+b.gm)+" bonus marks";
+    const bd=$("#bands");bd.innerHTML="";const bands=[["< 60",0]].concat(ARMY.ncc_bonus.grad_bands.slice().reverse().map(x=>[x[0]+"%+",x[1]]));
+    bands.forEach((x,i)=>{const nxt=bands[i+1];const lo=i===0?0:parseFloat(x[0]);const hi=nxt?parseFloat(nxt[0]):101;bd.append(h("div",{class:p>=lo&&p<hi?"on":""},h("b",null,"+"+x[1]),x[0]));});};
+  inp.oninput=()=>{rg.value=inp.value;upd();};rg.oninput=()=>{inp.value=rg.value;upd();};upd();
+  means("nccMeans",IN.ncc(ARMY).lines);$("#nccNote").textContent=ARMY.ncc_bonus.note+" Source: "+ARMY.ncc_bonus.cite+".";}
+
+/* selection route */
+const ROUTES=[["nda","NDA & NA"],["cds","CDS: IMA, INA, AFA"],["ota","CDS: OTA"],["tes","TES"],["tech","TGC & SSC Tech"],["ncc","NCC Special"],["jag","JAG"]];
+function routeFor(id){return id==="NDA"?"nda":id==="CDS-OTA"?"ota":id.indexOf("CDS")===0?"cds":id==="TES"?"tes":id==="TGC"||id.indexOf("SSCT")===0?"tech":id.indexOf("NCC")===0?"ncc":"jag";}
+let jRoute="nda",jStage=0;
+function stagesFor(r){const S=[];const upsc=r==="nda"||r==="cds"||r==="ota";
+  const win={nda:EN("NDA"),cds:EN("CDS-IMA"),ota:EN("CDS-OTA"),tes:EN("TES"),tech:EN("SSCT-M"),ncc:EN("NCC-M"),jag:EN("JAG")}[r];const wl=windowLine(win);
+  S.push({n:"Apply",sub:upsc?"upsc.gov.in":"joinindianarmy.nic.in",t:"Notice and application",pts:[upsc?"UPSC publishes the examination notice; you apply online within about three weeks.":"The Army publishes the course notification; you apply online within about a month.",
+    "Latest window: "+fmt(win.window[0])+" – "+fmt(win.window[1])+(isOpen(win)?" (open now)":""),wl.t+(wl.s?" ("+wl.s+")":"")]});
+  if(r==="nda")S.push({n:"Written exam",sub:"Maths 300 + GAT 600",t:"UPSC written examination",pts:["Mathematics: 300 marks, 2½ hours","General Ability Test: 600 marks, 2½ hours","A minimum in each subject (20–25% in recent cycles), plus an overall cut-off set after the exam","Written cut-offs: 334 in NDA I 2025, then 207.83 for men and 287.01 for women in NDA I 2026"]});
+  else if(upsc)S.push({n:"Written exam",sub:r==="ota"?"English + GK":"English + GK + Maths",t:"UPSC written examination",pts:r==="ota"?["English: 100 marks","General Knowledge: 100 marks","No Mathematics paper for OTA","Separate cut-offs for men and women"]:["English, General Knowledge and Elementary Mathematics: 100 marks each","Each academy has its own cut-off: IMA 124.11 and INA 109.23 written in CDS II 2025"]});
+  else S.push({n:"Shortlisting",sub:{tes:"JEE Main rank",tech:"Degree % cut-off",ncc:"Bonus marks",jag:"CLAT PG score"}[r],t:"Shortlisting for SSB (no written exam)",pts:{
+    tes:["Shortlisted on the JEE Main Common Rank List, with a cut-off fixed by Army headquarters","At least 60% in Physics, Chemistry and Maths to apply"],
+    tech:["Cut-off percentage of engineering marks, fixed for each stream","Final-year students are judged on marks up to the 6th semester and must stay above the cut-off at the end"],
+    ncc:["Bonus marks out of 100: NCC 'C' grade (A = 50, B = 25) plus graduation marks (up to 50)","A merit list on bonus marks decides who is called","Try the calculator under Numbers"],
+    jag:["Shortlisted on CLAT PG score","CLAT PG result is verified at the selection centre before SSB"]}[r]});
+  S.push({n:"SSB stage I",sub:"Day 1",t:"Services Selection Board, Stage I",pts:["Officer Intelligence Rating tests and the Picture Perception & Description Test","Shortlisting on the two combined","Candidates who do not clear Stage I go home the same day"]});
+  S.push({n:"SSB stage II",sub:"4 days",t:"Services Selection Board, Stage II",pts:["Interview, Group Testing Officer tasks and psychology tests, then the conference","Three assessors judge the whole performance; no test has a separate weight","Result: Recommended or Not Recommended",(r==="nda"||r==="cds")?"Air Force flying candidates also take the Computerised Pilot Selection System (CPSS), once in a lifetime":null].filter(Boolean)});
+  S.push({n:"Medical",sub:"Military hospital",t:"Medical examination",pts:["Recommended candidates are examined by a medical board","This site does not check medical or physical standards; see the notice"]});
+  S.push({n:"Merit list",sub:upsc?"Written + SSB":"SSB marks",t:"Final merit",pts:upsc?[r==="nda"?"Written 900 + SSB 900 = 1,800":r==="ota"?"Written 200 + SSB 200 = 400":"Written 300 + SSB 300 = 600","UPSC's final list is longer than the seats in most cycles; joining goes by merit and medical fitness"]:["Merit on SSB marks only"+(r==="tech"?", ranked within each engineering stream":""),"Joining letters go out in merit order up to the number of seats"]});
+  S.push({n:"Academy",sub:{nda:"NDA Khadakwasla",cds:"IMA / INA / AFA",ota:"OTA Chennai",tes:"CTW, then IMA",tech:"IMA / OTA Gaya",ncc:"OTA Chennai",jag:"OTA Chennai"}[r],t:"Training",pts:{nda:["Three years at the National Defence Academy, then the service academy","Naval Academy 10+2 cadets: four-year B.Tech at INA Ezhimala"],cds:["IMA Dehradun: 18 months","INA Ezhimala: Naval Orientation Course, commission after about 18 months","AFA Hyderabad: about 74 weeks for pilots"],ota:["OTA Chennai: about 49 weeks"],tes:["Three years at a Cadet Training Wing, then one year at IMA Dehradun","Engineering degree on completion"],tech:["TGC: about 12 months at IMA Dehradun","SSC Tech: 49 weeks at OTA Gaya"],ncc:["49 weeks at OTA Chennai"],jag:["49 weeks at OTA Chennai"]}[r]});
+  S.push({n:"Commission",sub:{nda:"Permanent",cds:"Permanent",ota:"Short Service",tes:"Permanent",tech:"TGC permanent; SSC short service",ncc:"Short Service",jag:"Short Service"}[r],t:"Commissioned as an officer",pts:[r==="ota"||r==="ncc"||r==="jag"||r==="tech"?"Short Service Commission: 10 years, extendable to 14; option for permanent commission after 10 years (TGC gives a permanent commission)":"Permanent Commission","Army: Lieutenant · Navy: Sub-Lieutenant · Air Force: Flying Officer"]});
+  return S;}
+const RCOL={nda:["var(--c-nda)","#fff"],cds:["var(--c-cds)","#fff"],ota:["var(--c-cds)","#fff"],tes:["var(--c-tes)","var(--ink)"],tech:["var(--c-ssc)","#fff"],ncc:["var(--c-ncc)","#fff"],jag:["var(--c-jag)","#fff"]};
+function stageCounts(r){const f=IN.funnel(r,CYC,ARMY),c=f.counts,o={};
+  if(c.ssb!=null)o["SSB stage I"]=[nf(c.ssb),"SSB call-ups"];
+  if(c.rec!=null)o["Merit list"]=[nf(c.rec),"on the final list"];
+  if(c.seats!=null)o["Academy"]=[nf(c.seats),"seats"];return {f,o};}
+function per100(f,col){if(!f.per100)return null;const p=f.per100,box=h("div",{class:"per100"});
+  const head=p.base==="IMA"?"Of every 100 candidates called to SSB for IMA in "+f.cycle:"Of every 100 candidates on the final list in "+f.cycle;
+  const svg=s("svg",{viewBox:"0 0 210 210",role:"img","aria-label":head+": "+p.rec+" on the final list, "+p.seats+" seats"});
+  for(let i=0;i<100;i++){const x=10+(i%10)*21,y=10+Math.floor(i/10)*21,k=i<p.seats?"seat":i<p.rec?"rec":"out";
+    svg.append(s("circle",{cx:x,cy:y,r:8,fill:k==="seat"?col:k==="rec"?"#fff":"#ebe5d2",stroke:k==="out"?"none":col,"stroke-width":2.5}));}
+  const leg=h("ul",{class:"plg"});
+  if(p.base==="IMA"){leg.append(h("li",null,h("i",{style:"background:#ebe5d2"}),h("b",null,String(100-p.rec)),"not recommended at SSB"));
+    leg.append(h("li",null,h("i",{style:"background:#fff;border:2.5px solid "+col}),h("b",null,String(p.rec-p.seats)),"recommended, beyond the seats"));}
+  else leg.append(h("li",null,h("i",{style:"background:#fff;border:2.5px solid "+col}),h("b",null,String(100-p.seats)),"on the list, beyond the seats"));
+  leg.append(h("li",null,h("i",{style:"background:"+col}),h("b",null,String(p.seats)),"seats"));
+  box.append(h("div",{class:"fh"},head),h("div",{class:"pgrid"},svg,leg));return box;}
+function renderJourney(){const rc=$("#routeChips");rc.innerHTML="";const seg=h("div",{class:"seg rseg"});
+  ROUTES.forEach(([k,l])=>seg.append(h("button",{"data-r":k,"aria-pressed":String(jRoute===k),onclick:()=>{jRoute=k;jStage=0;renderJourney();}},h("i",{class:"rdot",style:"background:"+RCOL[k][0]}),l)));rc.append(seg);
+  {const ab=seg.querySelector('[aria-pressed="true"]');if(ab&&seg.scrollWidth>seg.clientWidth)seg.scrollLeft=ab.offsetLeft-(seg.clientWidth-ab.offsetWidth)/2;}
+  const S=stagesFor(jRoute);if(jStage>=S.length)jStage=0;const fun=$("#funnel");fun.innerHTML="";
+  const [col,tx]=RCOL[jRoute],{f,o}=stageCounts(jRoute);
+  const narrow=fun.clientWidth&&fun.clientWidth<480,minW=narrow?58:40,n=S.length,step=(100-minW)/(n-1),W=i=>100-i*step;
+  fun.style.setProperty("--rc",col);fun.style.setProperty("--rt",tx);
+  S.forEach((st,i)=>{const w=W(i),nw=w-step,d=((w-nw)/2)/w*100;const cnt=o[st.n];
+    fun.append(h("button",{class:"fband"+(i===jStage?" on":"")+(i<jStage?" done":""),"data-i":String(i),"aria-current":i===jStage?"step":null,style:"width:"+w+"%;clip-path:polygon(0 0,100% 0,"+(100-d)+"% 100%,"+d+"% 100%)",onclick:()=>{jStage=i;renderJourney();}},
+      h("span",{class:"fn1"},h("b",null,(i+1)+"  "+st.n),h("small",null,st.sub)),cnt?h("span",{class:"fcount"},h("b",null,cnt[0])," "+cnt[1]):null));});
+  fun.append(h("p",{class:"note fcap"},"Band widths show the order of the stages, not head-counts."+(f.counts.rec!=null||f.counts.ssb!=null?" Numbers: "+f.cycle+(jRoute==="cds"?"; SSB call-ups add up the IMA, INA and AFA lists, so one person can count more than once":"")+".":" Seats: "+f.cycle+". The Army publishes no applicant, SSB or merit-list counts for its direct entries.")));
+  const st=S[jStage],d=$("#sdetail");d.innerHTML="";d.style.setProperty("--rc",col);
+  d.append(h("div",{class:"sdn"},"Stage "+(jStage+1)),h("h3",null,st.t),h("ul",null,st.pts.map(p=>h("li",null,p))));
+  const pc=per100(f,col);if(pc)d.append(pc);
+  d.append(h("div",{style:"display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"},jStage>0?h("button",{class:"btn line sm",onclick:()=>{jStage--;renderJourney();}},"Previous"):null,jStage<S.length-1?h("button",{class:"btn sm",onclick:()=>{jStage++;renderJourney();}},"Next stage",icon("arrow")):null));}
+
+/*ART*/
+/*VIEWS2*/
+
+/* sources */
+function renderSources(){const rows=allCourses().map(c=>{const e=EN(c.entry);return [e.short+(e.ids.length>1?", "+(c.short||c.name):""),fmt(c.dob_from)+" – "+fmt(c.dob_to)+(c.dob_from_cpl?"; from "+fmt(c.dob_from_cpl)+" with a CPL":""),sexText(c.sexes),maritalText(c),eduText(c),(e.route==="upsc"&&c.cite)?(c.entry==="NDA"?"NDA (I) 2027 notice, ":"CDS (I) 2027 notice, ")+c.cite:e.cite];});
+  const tw=$("#ruleTable");const draw=q=>{tw.innerHTML="";const t=h("table",null,h("thead",null,h("tr",null,["Course","Born between (inclusive)","Who","Marital status","Education","Source"].map(x=>h("th",{class:"l"},x)))),h("tbody"));
+    rows.filter(r=>!q||r.join(" ").toLowerCase().indexOf(q.toLowerCase())>=0).forEach(r=>t.lastChild.append(h("tr",null,r.map((x,i)=>h("td",{class:"l",style:["min-width:120px;font-weight:700","min-width:130px","min-width:70px","min-width:110px","min-width:200px","min-width:160px;font-size:13px;color:var(--ink3);word-break:break-word"][i]},x)))));tw.append(t);};
+  draw("");$("#ruleSearch").addEventListener("input",e=>draw(e.target.value));
+  $("#docList").innerHTML="<p>UPSC (upsc.gov.in): examination notices for NDA &amp; NA and CDS from 2025 to 2027 (2024 notices are no longer online); recommendation details and cut-off marks, and marks of recommended candidates, for every cycle from NDA/CDS I 2024 to NDA I 2026 and CDS II 2025; NDA cut-off files for 2016 and 2018 to 2023 and CDS cut-off files for 2016 to 2023 (UPSC has no NDA 2017 or CDS (I) 2016–2017 files online), with marks lists for 2021 to 2023 matched row by row to the recommended counts; the CDS I 2026 final-result press note.</p><p>UPSC Annual Calendar 2027 for the NDA &amp; CDS (II) 2027 dates: "+esc(U27.source)+"</p><p>Indian Army (joinindianarmy.nic.in): course notifications published in 2026 for TES-56 and 57, TGC-144 and 145, SSC (Tech) 67 and 68 for men and women, NCC Special Entry 124 and 125 for men and women, and JAG Entry 124 and 125. Earlier notifications are not kept on the site.</p><p>Data last checked "+UPDATED+".</p>";
+  $("#solDocs").innerHTML="<p><b>Indian Army (joinindianarmy.nic.in and Army Recruiting Offices):</b> the Agniveer notifications for General Duty (Class 10 and Class 8), Technical, Clerk/Store Keeper Technical, Tradesmen (Class 10 and Class 8) and Women Military Police; the ARO Cuttack notification of 11 March 2025 (pay, Seva Nidhi, insurance, exam and bonus rules); the Agniveer rally notification template (regular cadre, pension and gratuity clauses); the RY 2027 Women Military Police notification (HQ Recruiting Zone Jaipur) and the ARO Secunderabad RY 2027 notification (official copy on telangana.gov.in); the regular-cadre notices for Soldier Technical Nursing Assistant, Sepoy Pharma, Havildar Surveyor Automated Cartographer, Havildar Education, JCO Religious Teacher and JCO Catering; the sportsmen bonus-marks table; and the medical standards and procedure (January 2024). Scanned notices were read with OCR and checked against the page images.</p><p><b>Navy (joinindiannavy.gov.in):</b> Agniveer SSR and MR selection procedure and eligibility pages, and the ranks and insignia page. <b>Air Force:</b> 'Advt Agniveervayu 01 of 27' (copy on meghalaya.gov.in), 'Advt Agniveervayu 02 of 27', the Information Brochure for Agniveervayu Non-Combatant Intake 01/2027, and the eligibility, musician-rally and medical-standards pages on iafrecruitment.edcil.co.in; the AFCAT 02/2026 notification and the medical-standards page on afcat.edcil.co.in.</p><p><b>Pay:</b> Army, Navy and Air Force Pay Rules 2017 for officers and for JCOs/other ranks (Part B pay tables), and the Department of Expenditure's DA order of 29 October 2026. <b>RR and Assam Rifles:</b> PIB releases of the Ministry of Defence (30 September 2015) and the Ministry of Home Affairs, and the MHA reply to Lok Sabha Unstarred Question 348 of 21 July 2026.</p><p><b>Ranks, promotion, retirement, pension and the services:</b> DESW and CGDA pension rules and the Navy's officer pension page (official); promotion timings and retirement ages from Doon Defence Academy, Testbook, staffnews.in and finance guides (*); service chiefs from PIB, All India Radio News and news reports of Ministry of Defence announcements.</p><p>Marked * on those pages: the Navy INET 2026 dates, AFCAT 01/2027 dates and its derived birth-date limits, the Second Tour of Duty pay, and the Assam Rifles control and rally details.</p>";
+  $("#scope").innerHTML="<ul><li>Checked: age (using the date-of-birth window in each notice), sex, marital status, education level and subjects, PCM percentage and JEE Main for TES, engineering stream for technical entries, NCC 'C' certificate grade, LLB percentage and CLAT PG for JAG, and the pilot-licence age extension for the Air Force Academy.</li><li>Not checked: nationality certificates, medical and physical standards, past withdrawal from a defence academy, the special categories for wards of battle casualties and widows of defence personnel, and the exact list of engineering streams (choose 'Other branch' to be reminded to check it).</li><li>Army direct entries are checked against their latest notified course, whose windows have closed. The next course usually moves the birth-date window six months later, and its 2027 window is shown as expected, not confirmed.</li><li>The checker was tested against 91 hand-worked profiles, including people born on and one day either side of every age limit.</li></ul>";
+  $("#webSrc").innerHTML="<p><b>*</b> "+esc(CYC.flag_notes["*"])+"</p><p><b>†</b> "+esc(CYC.flag_notes["†"])+"</p><p>Every PIB figure that overlaps a UPSC marks list (CDS 2021 to 2025) matches the count taken from the list, row for row.</p><ul>"+CYC.web_sources.map(w=>"<li><a href='"+esc(w[1])+"' target='_blank' rel='noopener'>"+esc(w[0])+"</a></li>").join("")+"</ul>";
+  $("#quirks").innerHTML="<ul><li>SSC (Tech)-67 Men: the age limit ends on '31 Sep 2006', a date that does not exist. The women's notice for the same course says 30 Sep 2006.</li><li>TES-57: the notice's title line says the course starts in July 2026; its highlights, age limit and course name say July 2027.</li><li>CDS I 2026 result: the PDF's text layer gives 610 candidates for the Air Force Academy, but the printed page says 640. The site uses 640.</li><li>NCC Special Entry 124 (men and women): one bonus-mark band is printed as '65.00 to 69/99%'; the 125 notices print 69.99%.</li></ul>";}
+
+$("#updated").textContent="Data last checked "+UPDATED;
+$("footer .fbk").addEventListener("click",()=>openFeedback(""));
+window.OENapp={setProfile:p=>{state={p:Object.assign({},p),step:0,done:true};state.step=active().length-1;save();go("check");renderResults();},evaluateAll:()=>evaluateAll()};
+renderTicker();
+go(location.hash.slice(1)||"check",false);
+})();
+</script>
+</body>
+</html>
